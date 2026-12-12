@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ree_Raa · Tribute</title>
+<style>
+  :root {
+    --gold: #d4af37;
+    --gold-soft: #e9d48a;
+    --bg: #0d0b08;
+    --panel: #17130e;
+    --line: #3a3022;
+    --text: #e8dfcf;
+    --muted: #9c8f7a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.45 Georgia, "Times New Roman", serif;
+  }
+  header { padding: 18px 24px 8px; display: flex; align-items: baseline; gap: 14px; }
+  header h1 { margin: 0; font-weight: normal; color: var(--gold); letter-spacing: .08em; }
+  header span { color: var(--muted); }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 20px; padding: 12px 24px 24px; }
+  @media (max-width: 960px) { main { grid-template-columns: 1fr; } }
+  .stage { position: relative; background: #000; border: 1px solid var(--line); }
+  canvas { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+  .drop-hint {
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    flex-direction: column; gap: 8px; color: var(--muted); text-align: center; pointer-events: none;
+  }
+  .drop-hint strong { color: var(--gold-soft); font-weight: normal; font-size: 20px; }
+  .stage.dragging { outline: 2px dashed var(--gold); outline-offset: -8px; }
+  .bar { display: flex; align-items: center; gap: 10px; padding: 10px 0; flex-wrap: wrap; }
+  .progress { flex: 1; min-width: 160px; height: 6px; background: var(--line); cursor: pointer; position: relative; }
+  .progress > div { position: absolute; inset: 0 auto 0 0; width: 0; background: var(--gold); }
+  .time { color: var(--muted); font-variant-numeric: tabular-nums; min-width: 92px; text-align: right; }
+  aside { background: var(--panel); border: 1px solid var(--line); padding: 16px; align-self: start; }
+  aside h2 { margin: 0 0 10px; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); font-weight: normal; }
+  aside section + section { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
+  label { display: block; margin: 8px 0 3px; color: var(--muted); font-size: 13px; }
+  input[type=text], input[type=number], select {
+    width: 100%; padding: 6px 8px; background: #0f0c08; color: var(--text);
+    border: 1px solid var(--line); font: inherit;
+  }
+  input[type=range] { width: 100%; accent-color: var(--gold); }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  button, .btn {
+    background: #241c12; color: var(--gold-soft); border: 1px solid #5a4828;
+    padding: 7px 14px; font: inherit; cursor: pointer; text-decoration: none; display: inline-block;
+  }
+  button:hover:not(:disabled), .btn:hover { background: #33281a; }
+  button:disabled { opacity: .45; cursor: default; }
+  button.primary { background: var(--gold); color: #1a1408; border-color: var(--gold); }
+  button.rec { border-color: #8a3b2b; color: #f0b5a6; }
+  button.rec.on { background: #8a3b2b; color: #fff; }
+  .thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 6px; margin-top: 10px; max-height: 260px; overflow: auto; }
+  .thumbs figure { margin: 0; position: relative; cursor: pointer; }
+  .thumbs img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; filter: sepia(.7); border: 1px solid transparent; }
+  .thumbs figure.current img { border-color: var(--gold); filter: none; }
+  .thumbs figcaption { position: absolute; left: 3px; top: 1px; font-size: 11px; color: #fff; text-shadow: 0 0 3px #000; }
+  .status { margin-top: 10px; color: var(--muted); font-size: 13px; min-height: 1.4em; }
+  .status a { color: var(--gold); }
+  .hidden { display: none !important; }
+  small.note { color: var(--muted); display: block; margin-top: 6px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Ree_Raa</h1>
+  <span>tribute slideshow</span>
+</header>
+
+<main>
+  <div>
+    <div class="stage" id="stage">
+      <canvas id="screen" width="1920" height="1080"></canvas>
+      <div class="drop-hint" id="dropHint">
+        <strong>Drop photos here</strong>
+        <span>or use “Choose photos” on the right</span>
+      </div>
+    </div>
+    <div class="bar">
+      <button class="primary" id="playBtn" disabled>Play</button>
+      <button id="restartBtn" disabled>Restart</button>
+      <div class="progress" id="progress"><div></div></div>
+      <span class="time" id="time">0:00 / 0:00</span>
+      <button class="rec" id="recBtn" disabled>Export .webm</button>
+      <button id="fsBtn">Fullscreen</button>
+    </div>
+    <div class="status" id="status"></div>
+  </div>
+
+  <aside>
+    <section>
+      <h2>Photos</h2>
+      <button id="pickBtn">Choose photos…</button>
+      <input type="file" id="fileInput" accept="image/*" multiple class="hidden">
+      <small class="note">Played in filename order. Click a thumbnail to jump to it.</small>
+      <div class="thumbs" id="thumbs"></div>
+    </section>
+
+    <section>
+      <h2>Titles</h2>
+      <label for="titleText">Title</label>
+      <input type="text" id="titleText" value="Ree_Raa">
+      <label for="subtitleText">Subtitle (optional)</label>
+      <input type="text" id="subtitleText" value="" placeholder="e.g. a few words or dates">
+    </section>
+
+    <section>
+      <h2>Timing</h2>
+      <div class="row">
+        <div>
+          <label for="perPhoto">Seconds per photo</label>
+          <input type="number" id="perPhoto" min="1.5" max="20" step="0.5" value="5">
+        </div>
+        <div>
+          <label for="fade">Crossfade (s)</label>
+          <input type="number" id="fade" min="0.2" max="4" step="0.1" value="1.2">
+        </div>
+      </div>
+      <label for="sepia">Sepia strength</label>
+      <input type="range" id="sepia" min="0" max="1" step="0.05" value="0.85">
+      <label for="grain">Film grain</label>
+      <input type="range" id="grain" min="0" max="0.4" step="0.02" value="0.14">
+    </section>
+
+    <section>
+      <h2>Export</h2>
+      <label for="resolution">Resolution</label>
+      <select id="resolution">
+        <option value="1920x1080" selected>1080p (1920×1080)</option>
+        <option value="1280x720">720p (1280×720)</option>
+      </select>
+      <label for="musicInput">Music (optional, mixed into the export)</label>
+      <input type="file" id="musicInput" accept="audio/*">
+      <small class="note">Export records in real time, so it takes as long as the video. Keep this tab visible until it finishes.</small>
+    </section>
+  </aside>
+</main>
+
+<!-- Optional: photos/playlist.js (generated by make_playlist.py) sets window.TRIBUTE_PHOTOS
+     so the page loads photos/ automatically when served over http. -->
+<script src="photos/playlist.js" onerror="void 0"></script>
+<script>
+(() => {
+  'use strict';
+
+  // ---------- DOM ----------
+  const $ = (id) => document.getElementById(id);
+  const canvas = $('screen');
+  const ctx = canvas.getContext('2d');
+  const ui = {
+    stage: $('stage'), dropHint: $('dropHint'), playBtn: $('playBtn'), restartBtn: $('restartBtn'),
+    progress: $('progress'), progressFill: $('progress').firstElementChild, time: $('time'),
+    recBtn: $('recBtn'), fsBtn: $('fsBtn'), status: $('status'), pickBtn: $('pickBtn'),
+    fileInput: $('fileInput'), thumbs: $('thumbs'), titleText: $('titleText'),
+    subtitleText: $('subtitleText'), perPhoto: $('perPhoto'), fade: $('fade'),
+    sepia: $('sepia'), grain: $('grain'), resolution: $('resolution'), musicInput: $('musicInput'),
+  };
+
+  // ---------- State ----------
+  let W = canvas.width, H = canvas.height;
+  let sources = [];      // { name, url, img }
+  let clips = [];        // processed: { name, fg, bg, fit, motion }
+  let playing = false;
+  let t = 0;             // timeline position in seconds
+  let lastTick = 0;
+  let recorder = null;
+  let musicEl = null, audioCtx = null, musicNode = null, musicDest = null;
+  let processToken = 0;
+
+  const INTRO = 4.5;     // seconds of title card before first photo is fully in
+  const OUTRO = 5;       // seconds of closing title after last photo
+
+  const cfg = () => ({
+    D: clamp(parseFloat(ui.perPhoto.value) || 5, 1.5, 20),
+    T: clamp(parseFloat(ui.fade.value) || 1.2, 0.2, 4),
+    grain: parseFloat(ui.grain.value),
+  });
+
+  function clamp(v, a, b) { return Math.min(b, Math.max(a, v)); }
+  function ease(x) { return x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; }
+  function fmt(s) { s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
+  function setStatus(html) { ui.status.innerHTML = html; }
+
+  // ---------- Timeline ----------
+  // Photo i starts fading in at start(i) and is on screen for D seconds.
+  // Consecutive photos overlap by T (the crossfade).
+  function start(i) { const { D, T } = cfg(); return INTRO - T + i * (D - T); }
+  function totalDuration() {
+    if (!clips.length) return 0;
+    const { D } = cfg();
+    return start(clips.length - 1) + D + OUTRO;
+  }
+
+  // ---------- Image processing ----------
+  function loadImage(url) {
+    return new Promise((res, rej) => {
+      const img = new Image();
+      img.decoding = 'async';
+      img.onload = () => res(img);
+      img.onerror = () => rej(new Error('Could not load ' + url));
+      img.src = url;
+    });
+  }
+
+  // Warm sepia grade with lifted blacks (faded print look), done once per photo.
+  function gradeCanvas(c, strength) {
+    const g = c.getContext('2d');
+    const d = g.getImageData(0, 0, c.width, c.height);
+    const p = d.data, s = strength, k = 1 - s;
+    for (let i = 0; i < p.length; i += 4) {
+      const r = p[i], gg = p[i + 1], b = p[i + 2];
+      let sr = r * 0.393 + gg * 0.769 + b * 0.189;
+      let sg = r * 0.349 + gg * 0.686 + b * 0.168;
+      let sb = r * 0.272 + gg * 0.534 + b * 0.131;
+      let nr = sr * s + r * k, ng = sg * s + gg * k, nb = sb * s + b * k;
+      // gentle contrast curve + lifted blacks
+      nr = 14 + nr * 0.9; ng = 11 + ng * 0.9; nb = 8 + nb * 0.88;
+      p[i] = nr > 255 ? 255 : nr; p[i + 1] = ng > 255 ? 255 : ng; p[i + 2] = nb > 255 ? 255 : nb;
+    }
+    g.putImageData(d, 0, 0);
+  }
+
+  function makeCanvas(w, h) {
+    const c = document.createElement('canvas');
+    c.width = Math.max(1, Math.round(w)); c.height = Math.max(1, Math.round(h));
+    return c;
+  }
+
+  function processImage(img, index) {
+    const iw = img.naturalWidth, ih = img.naturalHeight;
+    const aspect = iw / ih, screenAspect = W / H;
+    // Landscape photos fill the frame; portrait/square ones sit on a blurred copy of themselves.
+    const fit = aspect >= 1.2 ? 'cover' : 'contain';
+    const headroom = 1.2; // room for the Ken Burns zoom
+    let scale = fit === 'cover'
+      ? Math.max(W / iw, H / ih) * headroom
+      : Math.min(W / iw, H / ih) * headroom;
+    scale = Math.min(scale, 1.5);
+    const fg = makeCanvas(iw * scale, ih * scale);
+    fg.getContext('2d').drawImage(img, 0, 0, fg.width, fg.height);
+    const strength = parseFloat(ui.sepia.value);
+    gradeCanvas(fg, strength);
+
+    let bg = null;
+    if (fit === 'contain') {
+      // cheap blur: shrink a lot, then let drawImage smooth it back up
+      const small = makeCanvas(48, 48 / screenAspect);
+      const sg = small.getContext('2d');
+      const cs = Math.max(small.width / iw, small.height / ih);
+      sg.drawImage(img, (small.width - iw * cs) / 2, (small.height - ih * cs) / 2, iw * cs, ih * cs);
+      gradeCanvas(small, strength);
+      bg = makeCanvas(W / 4, H / 4);
+      const bgc = bg.getContext('2d');
+      bgc.imageSmoothingQuality = 'high';
+      bgc.drawImage(small, 0, 0, bg.width, bg.height);
+      bgc.fillStyle = 'rgba(0,0,0,0.45)';
+      bgc.fillRect(0, 0, bg.width, bg.height);
+    }
+
+    // Alternate zoom direction and pan so consecutive photos feel different.
+    const zoomIn = index % 2 === 0;
+    const ang = (index * 2.399) % (Math.PI * 2); // golden-angle spread
+    const motion = {
+      z0: zoomIn ? 1.0 : (fit === 'cover' ? 1.16 : 1.08),
+      z1: zoomIn ? (fit === 'cover' ? 1.16 : 1.08) : 1.0,
+      dx: Math.cos(ang), dy: Math.sin(ang),
+    };
+    return { fg, bg, fit, motion };
+  }
+
+  async function setSources(list) {
+    sources.forEach((s) => s.revoke && URL.revokeObjectURL(s.url));
+    sources = list.sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }));
+    renderThumbs();
+    await processAll();
+  }
+
+  async function processAll() {
+    const token = ++processToken;
+    pause();
+    clips = [];
+    updateButtons();
+    if (!sources.length) { ui.dropHint.classList.remove('hidden'); draw(0); return; }
+    ui.dropHint.classList.add('hidden');
+    const out = [];
+    for (let i = 0; i < sources.length; i++) {
+      if (token !== processToken) return;
+      setStatus(`Preparing photo ${i + 1} of ${sources.length}…`);
+      try {
+        const s = sources[i];
+        if (!s.img) s.img = await loadImage(s.url);
+        out.push({ name: s.name, ...processImage(s.img, i) });
+      } catch (e) { console.warn(e); }
+      await new Promise((r) => setTimeout(r, 0)); // keep the UI responsive
+    }
+    if (token !== processToken) return;
+    clips = out;
+    t = 0;
+    setStatus(`${clips.length} photos ready · ${fmt(totalDuration())} long. Press Play, or Export .webm to save a video.`);
+    updateButtons();
+    draw(t);
+  }
+
+  function renderThumbs() {
+    ui.thumbs.innerHTML = '';
+    sources.forEach((s, i) => {
+      const f = document.createElement('figure');
+      f.title = s.name;
+      f.innerHTML = `<img alt="" loading="lazy"><figcaption>${i + 1}</figcaption>`;
+      f.firstChild.src = s.url;
+      f.onclick = () => { if (!recorder && clips.length) { t = Math.max(0, start(i) + cfg().T); draw(t); } };
+      ui.thumbs.appendChild(f);
+    });
+  }
+
+  // ---------- Overlays: vignette + grain ----------
+  let vignette = null, grainTiles = [];
+  function buildOverlays() {
+    vignette = makeCanvas(W, H);
+    const v = vignette.getContext('2d');
+    const r = Math.hypot(W, H) / 2;
+    const grad = v.createRadialGradient(W / 2, H / 2, r * 0.35, W / 2, H / 2, r);
+    grad.addColorStop(0, 'rgba(0,0,0,0)');
+    grad.addColorStop(0.65, 'rgba(10,6,2,0.35)');
+    grad.addColorStop(1, 'rgba(5,3,0,0.85)');
+    v.fillStyle = grad;
+    v.fillRect(0, 0, W, H);
+
+    grainTiles = [];
+    for (let n = 0; n < 4; n++) {
+      const c = makeCanvas(256, 256);
+      const g = c.getContext('2d');
+      const d = g.createImageData(256, 256);
+      for (let i = 0; i < d.data.length; i += 4) {
+        const val = 128 + (Math.random() - 0.5) * 255;
+        d.data[i] = d.data[i + 1] = d.data[i + 2] = val;
+        d.data[i + 3] = 255;
+      }
+      g.putImageData(d, 0, 0);
+      grainTiles.push(ctx.createPattern(c, 'repeat'));
+    }
+  }
+
+  // ---------- Drawing ----------
+  function drawClip(c, local, alpha) {
+    const { D } = cfg();
+    const p = ease(clamp(local / D, 0, 1));
+    const m = c.motion;
+    const z = m.z0 + (m.z1 - m.z0) * p;
+    ctx.globalAlpha = alpha;
+
+    if (c.fit === 'contain' && c.bg) {
+      const bz = 1.05 + 0.05 * p;
+      ctx.drawImage(c.bg, (W - W * bz) / 2, (H - H * bz) / 2, W * bz, H * bz);
+    }
+
+    const iw = c.fg.width, ih = c.fg.height;
+    let base = c.fit === 'cover' ? Math.max(W / iw, H / ih) : Math.min(W / iw, H / ih) * 0.94;
+    const dw = iw * base * z, dh = ih * base * z;
+    // pan within the slack the zoom creates
+    const slackX = Math.max(0, (dw - W) / 2), slackY = Math.max(0, (dh - H) / 2);
+    const pan = (p - 0.5) * 2; // -1 .. 1
+    const x = (W - dw) / 2 + m.dx * slackX * pan * 0.9;
+    const y = (H - dh) / 2 + m.dy * slackY * pan * 0.9;
+
+    if (c.fit === 'contain') {
+      ctx.save();
+      ctx.shadowColor = 'rgba(0,0,0,0.6)';
+      ctx.shadowBlur = 40;
+      ctx.drawImage(c.fg, x, y, dw, dh);
+      ctx.restore();
+    } else {
+      ctx.drawImage(c.fg, x, y, dw, dh);
+    }
+    ctx.globalAlpha = 1;
+  }
+
+  function drawTitle(alpha, scale) {
+    if (alpha <= 0) return;
+    const title = ui.titleText.value.trim();
+    const sub = ui.subtitleText.value.trim();
+    if (!title && !sub) return;
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    const size = Math.round(H * 0.12 * scale);
+    ctx.font = `italic ${size}px Georgia, "Times New Roman", serif`;
+    const cy = sub ? H * 0.46 : H * 0.5;
+    if (title) {
+      const grad = ctx.createLinearGradient(0, cy - size / 2, 0, cy + size / 2);
+      grad.addColorStop(0, '#f7e7a1');
+      grad.addColorStop(0.45, '#d4af37');
+      grad.addColorStop(0.55, '#b8901f');
+      grad.addColorStop(1, '#f1d77a');
+      ctx.shadowColor = 'rgba(0,0,0,0.85)';
+      ctx.shadowBlur = size * 0.25;
+      ctx.fillStyle = grad;
+      ctx.fillText(title, W / 2, cy);
+      ctx.shadowBlur = 0;
+      ctx.lineWidth = Math.max(1, size / 70);
+      ctx.strokeStyle = 'rgba(255,240,190,0.35)';
+      ctx.strokeText(title, W / 2, cy);
+      // thin gold rule under the title
+      const tw = Math.min(ctx.measureText(title).width, W * 0.8);
+      ctx.fillStyle = 'rgba(212,175,55,0.8)';
+      ctx.fillRect(W / 2 - tw * 0.3, cy + size * 0.62, tw * 0.6, Math.max(1, H / 540));
+    }
+    if (sub) {
+      ctx.font = `${Math.round(H * 0.035)}px Georgia, "Times New Roman", serif`;
+      ctx.fillStyle = '#e9d48a';
+      ctx.shadowColor = 'rgba(0,0,0,0.9)';
+      ctx.shadowBlur = 12;
+      ctx.fillText(sub, W / 2, cy + size * 0.95);
+    }
+    ctx.restore();
+  }
+
+  function draw(time) {
+    const { D, T, grain } = cfg();
+    ctx.globalCompositeOperation = 'source-over';
+    ctx.fillStyle = '#000';
+    ctx.fillRect(0, 0, W, H);
+
+    if (clips.length) {
+      const total = totalDuration();
+      const lastEnd = start(clips.length - 1) + D;
+      for (let i = 0; i < clips.length; i++) {
+        const s = start(i), local = time - s;
+        if (local < 0 || local > D) continue;
+        let a = clamp(local / T, 0, 1);              // fade in over the previous photo
+        if (i === clips.length - 1) a *= clamp((lastEnd - time) / T, 0, 1); // last fades to black
+        if (a > 0) drawClip(clips[i], local, a);
+      }
+
+      // gentle projector flicker
+      const flick = 0.03 * Math.sin(time * 23.1) * Math.sin(time * 7.3);
+      if (flick > 0) { ctx.fillStyle = `rgba(255,240,210,${flick})`; ctx.fillRect(0, 0, W, H); }
+      else { ctx.fillStyle = `rgba(0,0,0,${-flick})`; ctx.fillRect(0, 0, W, H); }
+
+      // intro title: fades in, holds, fades out as the first photo arrives
+      const introA = clamp(time / 1.2, 0, 1) * clamp((INTRO + 0.8 - time) / 1.3, 0, 1);
+      drawTitle(introA, 1 + time * 0.01);
+      // closing title
+      const outroT = time - lastEnd + 0.3;
+      const outroA = clamp(outroT / 1.4, 0, 1) * clamp((total - time) / 1.2, 0, 1);
+      if (outroT > 0) drawTitle(outroA, 1 + outroT * 0.01);
+    }
+
+    ctx.drawImage(vignette, 0, 0);
+
+    if (grain > 0) {
+      ctx.save();
+      ctx.globalCompositeOperation = 'overlay';
+      ctx.globalAlpha = grain;
+      ctx.fillStyle = grainTiles[(Math.random() * grainTiles.length) | 0];
+      ctx.translate((Math.random() * 256) | 0, (Math.random() * 256) | 0);
+      ctx.fillRect(-256, -256, W + 256, H + 256);
+      ctx.restore();
+      // the odd dust speck / scratch
+      if (Math.random() < 0.06) {
+        ctx.save();
+        ctx.globalAlpha = 0.25 + Math.random() * 0.25;
+        ctx.strokeStyle = Math.random() < 0.5 ? '#f3e6c8' : '#1a1208';
+        ctx.lineWidth = 1 + Math.random() * 1.5;
+        const x = Math.random() * W;
+        ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x + (Math.random() - 0.5) * 12, H); ctx.stroke();
+        ctx.restore();
+      }
+    }
+
+    // progress UI
+    const total = totalDuration();
+    ui.progressFill.style.width = total ? (100 * clamp(time / total, 0, 1)) + '%' : '0';
+    ui.time.textContent = `${fmt(time)} / ${fmt(total)}`;
+    if (clips.length) {
+      const { D: d, T: tt } = cfg();
+      const idx = clamp(Math.floor((time - INTRO + tt) / (d - tt)), 0, clips.length - 1);
+      [...ui.thumbs.children].forEach((f, i) => f.classList.toggle('current', i === idx && time >= INTRO - tt));
+    }
+  }
+
+  // ---------- Playback loop ----------
+  function tick(now) {
+    if (!playing) return;
+    const dt = Math.min(0.1, (now - lastTick) / 1000);
+    lastTick = now;
+    t += dt;
+    const total = totalDuration();
+    if (t >= total) {
+      t = total;
+      draw(t);
+      finish();
+      return;
+    }
+    draw(t);
+    requestAnimationFrame(tick);
+  }
+
+  function play() {
+    if (!clips.length) return;
+    if (t >= totalDuration()) t = 0;
+    playing = true;
+    lastTick = performance.now();
+    if (musicEl) { musicEl.currentTime = t % (musicEl.duration || Infinity); musicEl.play().catch(() => {}); }
+    requestAnimationFrame(tick);
+    updateButtons();
+  }
+  function pause() {
+    playing = false;
+    if (musicEl) musicEl.pause();
+    updateButtons();
+  }
+  function finish() {
+    playing = false;
+    if (musicEl) musicEl.pause();
+    if (recorder && recorder.state === 'recording') recorder.stop();
+    updateButtons();
+  }
+
+  function updateButtons() {
+    const ready = clips.length > 0;
+    const rec = !!recorder;
+    ui.playBtn.disabled = !ready || rec;
+    ui.restartBtn.disabled = !ready || rec;
+    ui.recBtn.disabled = !ready;
+    ui.playBtn.textContent = playing ? 'Pause' : 'Play';
+    ui.recBtn.textContent = rec ? 'Stop export' : 'Export .webm';
+    ui.recBtn.classList.toggle('on', rec);
+    [ui.perPhoto, ui.fade, ui.sepia, ui.resolution, ui.pickBtn, ui.musicInput].forEach((el) => el.disabled = rec);
+  }
+
+  // ---------- Export ----------
+  function pickMime() {
+    const options = ['video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm;codecs=vp9', 'video/webm;codecs=vp8', 'video/webm'];
+    return options.find((m) => window.MediaRecorder && MediaRecorder.isTypeSupported(m)) || '';
+  }
+
+  function startExport() {
+    if (!window.MediaRecorder || !canvas.captureStream) {
+      setStatus('This browser cannot record the canvas. Please use Chrome, Edge or Firefox.');
+      return;
+    }
+    const mime = pickMime();
+    if (!mime) { setStatus('This browser cannot record .webm video. Please use Chrome, Edge or Firefox.'); return; }
+
+    const stream = canvas.captureStream(30);
+    if (musicEl && musicDest) musicDest.stream.getAudioTracks().forEach((tr) => stream.addTrack(tr));
+
+    const chunks = [];
+    recorder = new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: W >= 1920 ? 12e6 : 6e6 });
+    recorder.ondataavailable = (e) => { if (e.data && e.data.size) chunks.push(e.data); };
+    recorder.onstop = () => {
+      const blob = new Blob(chunks, { type: 'video/webm' });
+      const url = URL.createObjectURL(blob);
+      const name = (ui.titleText.value.trim() || 'tribute').replace(/[^\w-]+/g, '_') + '_tribute.webm';
+      const a = document.createElement('a');
+      a.href = url; a.download = name; a.textContent = `Download ${name}`;
+      setStatus(`Export finished (${(blob.size / 1048576).toFixed(1)} MB). `);
+      ui.status.appendChild(a);
+      a.click();
+      window.__lastExport = { size: blob.size, url, name };
+      stream.getTracks().forEach((tr) => tr.stop());
+      recorder = null;
+      updateButtons();
+    };
+    t = 0;
+    draw(0);
+    recorder.start(1000);
+    setStatus(`Recording… this takes ${fmt(totalDuration())}. Keep this tab visible.`);
+    play();
+    updateButtons();
+  }
+
+  // ---------- Inputs ----------
+  function filesToSources(files) {
+    return [...files].filter((f) => f.type.startsWith('image/') || /\.(jpe?g|png|webp|heic)$/i.test(f.name))
+      .map((f) => ({ name: f.name, url: URL.createObjectURL(f), revoke: true }));
+  }
+
+  ui.pickBtn.onclick = () => ui.fileInput.click();
+  ui.fileInput.onchange = () => { if (ui.fileInput.files.length) setSources(filesToSources(ui.fileInput.files)); };
+
+  ['dragenter', 'dragover'].forEach((ev) => ui.stage.addEventListener(ev, (e) => { e.preventDefault(); ui.stage.classList.add('dragging'); }));
+  ['dragleave', 'drop'].forEach((ev) => ui.stage.addEventListener(ev, (e) => { e.preventDefault(); ui.stage.classList.remove('dragging'); }));
+  ui.stage.addEventListener('drop', (e) => { const s = filesToSources(e.dataTransfer.files); if (s.length) setSources(s); });
+
+  ui.playBtn.onclick = () => (playing ? pause() : play());
+  ui.restartBtn.onclick = () => { t = 0; draw(0); if (!playing) play(); };
+  ui.recBtn.onclick = () => {
+    if (recorder) { t = totalDuration(); finish(); } else { pause(); startExport(); }
+  };
+  ui.fsBtn.onclick = () => (document.fullscreenElement ? document.exitFullscreen() : ui.stage.requestFullscreen());
+  ui.progress.onclick = (e) => {
+    if (recorder || !clips.length) return;
+    const r = ui.progress.getBoundingClientRect();
+    t = clamp((e.clientX - r.left) / r.width, 0, 1) * totalDuration();
+    draw(t);
+  };
+  document.addEventListener('keydown', (e) => {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+    if (e.code === 'Space') { e.preventDefault(); if (!recorder) ui.playBtn.click(); }
+    if (e.key === 'f') ui.fsBtn.click();
+  });
+
+  [ui.perPhoto, ui.fade].forEach((el) => el.addEventListener('change', () => { if (!playing) draw(t); setStatus(`${clips.length} photos · ${fmt(totalDuration())} long.`); }));
+  [ui.titleText, ui.subtitleText, ui.grain].forEach((el) => el.addEventListener('input', () => { if (!playing) draw(t); }));
+  ui.sepia.addEventListener('change', processAll);
+  ui.resolution.addEventListener('change', () => {
+    const [w, h] = ui.resolution.value.split('x').map(Number);
+    canvas.width = W = w; canvas.height = H = h;
+    buildOverlays();
+    processAll();
+  });
+
+  ui.musicInput.onchange = () => {
+    const f = ui.musicInput.files[0];
+    if (musicEl) { musicEl.pause(); URL.revokeObjectURL(musicEl.src); }
+    if (!f) { musicEl = null; return; }
+    musicEl = new Audio(URL.createObjectURL(f));
+    musicEl.loop = true;
+    audioCtx = audioCtx || new AudioContext();
+    musicNode = audioCtx.createMediaElementSource(musicEl);
+    musicDest = audioCtx.createMediaStreamDestination();
+    musicNode.connect(musicDest);
+    musicNode.connect(audioCtx.destination);
+    setStatus(`Music added: ${f.name}`);
+  };
+
+  // ---------- Boot ----------
+  buildOverlays();
+  draw(0);
+  if (Array.isArray(window.TRIBUTE_PHOTOS) && window.TRIBUTE_PHOTOS.length && location.protocol.startsWith('http')) {
+    setSources(window.TRIBUTE_PHOTOS.map((p) => ({ name: p.split('/').pop(), url: p })));
+  }
+
+  // hooks for automated testing
+  window.tribute = { setSources, totalDuration, startExport, get time() { return t; }, seek(x) { t = x; draw(t); } };
+})();
+</script>
+</body>
+</html>
