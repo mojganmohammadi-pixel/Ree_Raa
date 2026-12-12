@@ -1,0 +1,4 @@
+# Personal photos stay on your computer, never in the repository.
+photos/*
+!photos/.gitkeep
+*.webm
