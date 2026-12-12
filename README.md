@@ -3,7 +3,7 @@
 A browser-based tribute slideshow. `tribute.html` plays a set of photos in sequence with a
 slow Ken Burns zoom and pan, a warm sepia grade, vignette, film grain and an occasional
 projector flicker, opening and closing on a gold **Ree_Raa** title. It can save the whole
-thing as a `.webm` video.
+thing as a video (MP4, or `.webm` in browsers that cannot record MP4).
 
 Everything runs in the browser. Nothing is uploaded anywhere.
 
@@ -42,23 +42,21 @@ With the 25 photos and the defaults the video is about 1 minute 44 seconds long.
 Landscape photos fill the frame. Portrait and square photos sit centred on a soft,
 blurred copy of themselves, so nothing important gets cropped.
 
-## Export a .webm
+## Export a video
 
 1. Set things up as you like (title, timing, music, resolution).
-2. Click **Export .webm**. The video restarts and records in real time, so it takes
+2. Click **Export video**. The video restarts and records in real time, so it takes
    as long as the video itself. Keep the tab visible while it records: browsers slow down
    hidden tabs, which makes the recording stutter.
-3. When it finishes, the file (`Ree_Raa_tribute.webm`) downloads automatically, and a
-   download link also appears under the player. Click **Stop export** to end early.
+3. When it finishes, the file downloads automatically, and a download link also appears
+   under the player. Click **Stop export** to end early.
 
-Recording works in Chrome, Edge and Firefox. Safari can play the slideshow but cannot
-export `.webm`.
+The page saves an **MP4** (H.264) wherever the browser can record one: current Chrome,
+Edge and Safari. MP4 plays on iPhone, Mac (QuickTime, Photos) and Windows. Browsers that
+cannot record MP4, such as Firefox, save a **.webm** instead.
 
-Browser recordings do not store their total length, so some players show no duration or
-cannot seek. If you have [ffmpeg](https://ffmpeg.org/), this fixes it, or converts to MP4
-for phones and social media:
+To turn a `.webm` into an MP4 with [ffmpeg](https://ffmpeg.org/):
 
 ```sh
-ffmpeg -i Ree_Raa_tribute.webm -c copy Ree_Raa_tribute_fixed.webm
-ffmpeg -i Ree_Raa_tribute.webm -c:v libx264 -crf 18 -pix_fmt yuv420p Ree_Raa_tribute.mp4
+ffmpeg -i Ree_Raa_tribute.webm -c:v libx264 -crf 20 -pix_fmt yuv420p -movflags +faststart Ree_Raa_tribute.mp4
 ```

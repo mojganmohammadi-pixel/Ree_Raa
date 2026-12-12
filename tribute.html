@@ -86,7 +86,7 @@
       <button id="restartBtn" disabled>Restart</button>
       <div class="progress" id="progress"><div></div></div>
       <span class="time" id="time">0:00 / 0:00</span>
-      <button class="rec" id="recBtn" disabled>Export .webm</button>
+      <button class="rec" id="recBtn" disabled>Export video</button>
       <button id="fsBtn">Fullscreen</button>
     </div>
     <div class="status" id="status"></div>
@@ -301,7 +301,7 @@
     if (token !== processToken) return;
     clips = out;
     t = 0;
-    setStatus(`${clips.length} photos ready · ${fmt(totalDuration())} long. Press Play, or Export .webm to save a video.`);
+    setStatus(`${clips.length} photos ready · ${fmt(totalDuration())} long. Press Play, or Export video to save it.`);
     updateButtons();
     draw(t);
   }
@@ -530,24 +530,27 @@
     ui.restartBtn.disabled = !ready || rec;
     ui.recBtn.disabled = !ready;
     ui.playBtn.textContent = playing ? 'Pause' : 'Play';
-    ui.recBtn.textContent = rec ? 'Stop export' : 'Export .webm';
+    ui.recBtn.textContent = rec ? 'Stop export' : 'Export video';
     ui.recBtn.classList.toggle('on', rec);
     [ui.perPhoto, ui.fade, ui.sepia, ui.resolution, ui.pickBtn, ui.musicInput].forEach((el) => el.disabled = rec);
   }
 
   // ---------- Export ----------
   function pickMime() {
-    const options = ['video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm;codecs=vp9', 'video/webm;codecs=vp8', 'video/webm'];
+    // MP4 (H.264) first: it plays everywhere, including iPhone, Mac Photos and QuickTime.
+    const options = ['video/mp4;codecs=avc1.640028,mp4a.40.2', 'video/mp4;codecs=avc1,mp4a', 'video/mp4;codecs=avc1', 'video/mp4',
+      'video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm;codecs=vp9', 'video/webm;codecs=vp8', 'video/webm'];
     return options.find((m) => window.MediaRecorder && MediaRecorder.isTypeSupported(m)) || '';
   }
 
   function startExport() {
     if (!window.MediaRecorder || !canvas.captureStream) {
-      setStatus('This browser cannot record the canvas. Please use Chrome, Edge or Firefox.');
+      setStatus('This browser cannot record the canvas. Please use Chrome, Edge, Safari or Firefox.');
       return;
     }
     const mime = pickMime();
-    if (!mime) { setStatus('This browser cannot record .webm video. Please use Chrome, Edge or Firefox.'); return; }
+    if (!mime) { setStatus('This browser cannot record video. Please use Chrome, Edge, Safari or Firefox.'); return; }
+    const ext = mime.startsWith('video/mp4') ? 'mp4' : 'webm';
 
     const stream = canvas.captureStream(30);
     if (musicEl && musicDest) musicDest.stream.getAudioTracks().forEach((tr) => stream.addTrack(tr));
@@ -556,9 +559,9 @@
     recorder = new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: W >= 1920 ? 12e6 : 6e6 });
     recorder.ondataavailable = (e) => { if (e.data && e.data.size) chunks.push(e.data); };
     recorder.onstop = () => {
-      const blob = new Blob(chunks, { type: 'video/webm' });
+      const blob = new Blob(chunks, { type: mime.split(';')[0] });
       const url = URL.createObjectURL(blob);
-      const name = (ui.titleText.value.trim() || 'tribute').replace(/[^\w-]+/g, '_') + '_tribute.webm';
+      const name = (ui.titleText.value.trim() || 'tribute').replace(/[^\w-]+/g, '_') + '_tribute.' + ext;
       const a = document.createElement('a');
       a.href = url; a.download = name; a.textContent = `Download ${name}`;
       setStatus(`Export finished (${(blob.size / 1048576).toFixed(1)} MB). `);
