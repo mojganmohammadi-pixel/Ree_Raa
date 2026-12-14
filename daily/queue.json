@@ -157,12 +157,13 @@
   "column": "middle"
  },
  {
-  "day": 58,
-  "file": "d58_rain_reel.mp4",
+  "day": "poem01",
+  "dir": "poems",
+  "file": "poem01_imaginary_number.mp4",
+  "cover": "poem01_cover.jpg",
   "posted": false,
-  "cover": "covers/d58.jpg",
+  "caption": "Imaginary Number\nThe Alchemy of Being · Book I · Blackness\n\nI am the root of minus one.\nOn your line\nI have no place:\nnot before,\nnot after.\nI am vertical.\nWhen everyone stares at the street\nI fall\nupward.\nMultiplied by myself\nI become less than nothing,\nand with that very less\nthey calculate the wave,\nthe light,\nthe electricity of this house.\n\nThe painter\nplaces a single point\noutside of everywhere,\nand the street\nopens its mouth\nto the horizon.\nThat point\nis me.\nWithout me\nyour world\nis flat.\n\n— Reera, The Alchemy of Being (Kimiya-ye Boodan), Vol. 4\n♪ music: Beneath the Skin · ree_raa\n#silenceinframes #poetry #persianpoetry #alchemy #philosophy #antonioni #blackandwhite #reels",
   "planned_date": "2026-12-24",
-  "caption": "The hills wait for the night.\n\nRain Road · 4/4\n\nWhat are you waiting for tonight?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #blackandwhite #rain #arizona #desert #cinematic #filmstill #reels",
   "set": 4,
   "column": "right"
  },
@@ -177,13 +178,12 @@
   "column": "middle"
  },
  {
-  "day": "e3",
-  "dir": "encore",
-  "file": "enc3_still_water.mp4",
-  "cover": "enc3_still_water_cover.jpg",
+  "day": 58,
+  "file": "d58_rain_reel.mp4",
   "posted": false,
-  "caption": "Still water remembers everything.\n\nSelected · 3/8\n\nWhat would still water remember about you?\n\n♪ music: Rain Until Morning · ree_raa\n\n#silenceinframes #sokout #silence #cinematic #filmstill #moodygram #slowcinema #reels",
+  "cover": "covers/d58.jpg",
   "planned_date": "2026-12-27",
+  "caption": "The hills wait for the night.\n\nRain Road · 4/4\n\nWhat are you waiting for tonight?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #blackandwhite #rain #arizona #desert #cinematic #filmstill #reels",
   "set": 5,
   "column": "right"
  },
@@ -199,11 +199,12 @@
   "column": "middle"
  },
  {
-  "day": 15,
-  "file": "bw/d15_bw.mp4",
-  "caption": "A path lit for no one.\n\nNight Roads · 1/6\n\nWould you walk this path alone?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "day": "e3",
+  "dir": "encore",
+  "file": "enc3_still_water.mp4",
+  "cover": "enc3_still_water_cover.jpg",
   "posted": false,
-  "cover": "bw/d15_bw.jpg",
+  "caption": "Still water remembers everything.\n\nSelected · 3/8\n\nWhat would still water remember about you?\n\n♪ music: Rain Until Morning · ree_raa\n\n#silenceinframes #sokout #silence #cinematic #filmstill #moodygram #slowcinema #reels",
   "planned_date": "2026-12-30",
   "set": 6,
   "column": "right"
@@ -219,12 +220,11 @@
   "column": "middle"
  },
  {
-  "day": "e4",
-  "dir": "encore",
-  "file": "enc4_street.mp4",
-  "cover": "enc4_street_cover.jpg",
+  "day": 15,
+  "file": "bw/d15_bw.mp4",
+  "caption": "A path lit for no one.\n\nNight Roads · 1/6\n\nWould you walk this path alone?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
   "posted": false,
-  "caption": "The street holds its breath.\n\nSelected · 4/8\n\nWhat is the street waiting for?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #cinematic #filmstill #moodygram #slowcinema #reels",
+  "cover": "bw/d15_bw.jpg",
   "planned_date": "2027-01-02",
   "set": 7,
   "column": "right"
@@ -243,11 +243,12 @@
   "column": "middle"
  },
  {
-  "day": 8,
-  "file": "bw/d08_bw.mp4",
-  "caption": "Glass and heat.\n\nConcrete & Sky · 1/7\n\nDo you feel the heat in the glass?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "day": "e4",
+  "dir": "encore",
+  "file": "enc4_street.mp4",
+  "cover": "enc4_street_cover.jpg",
   "posted": false,
-  "cover": "bw/d08_bw.jpg",
+  "caption": "The street holds its breath.\n\nSelected · 4/8\n\nWhat is the street waiting for?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #cinematic #filmstill #moodygram #slowcinema #reels",
   "planned_date": "2027-01-05",
   "set": 8,
   "column": "right"
@@ -263,11 +264,11 @@
   "column": "middle"
  },
  {
-  "day": 16,
-  "file": "bw/d16_bw.mp4",
-  "caption": "“All of humanity's problems stem from man's inability to sit quietly in a room alone.” — Blaise Pascal\n\nNight Roads · 2/6\n\nCan you sit quietly with yourself?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "day": 8,
+  "file": "bw/d08_bw.mp4",
+  "caption": "Glass and heat.\n\nConcrete & Sky · 1/7\n\nDo you feel the heat in the glass?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
   "posted": false,
-  "cover": "bw/d16_bw.jpg",
+  "cover": "bw/d08_bw.jpg",
   "planned_date": "2027-01-08",
   "set": 9,
   "column": "right"
@@ -284,12 +285,11 @@
   "column": "middle"
  },
  {
-  "day": "e8",
-  "dir": "encore",
-  "file": "enc8_loneliness.mp4",
-  "cover": "enc8_loneliness_cover.jpg",
+  "day": 16,
+  "file": "bw/d16_bw.mp4",
+  "caption": "“All of humanity's problems stem from man's inability to sit quietly in a room alone.” — Blaise Pascal\n\nNight Roads · 2/6\n\nCan you sit quietly with yourself?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
   "posted": false,
-  "caption": "Loneliness is not a point. It is a direction.\n\nSelected · 8/8\n\nWhich way does your loneliness point?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #cinematic #filmstill #moodygram #slowcinema #reels",
+  "cover": "bw/d16_bw.jpg",
   "planned_date": "2027-01-11",
   "set": 10,
   "column": "right"
@@ -305,11 +305,12 @@
   "column": "middle"
  },
  {
-  "day": 9,
-  "file": "bw/d09_bw.mp4",
-  "caption": "“The most political decision you make is where you direct people's eyes.” — Wim Wenders\n\nConcrete & Sky · 2/7\n\nWhere did your eyes go first?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "day": "e8",
+  "dir": "encore",
+  "file": "enc8_loneliness.mp4",
+  "cover": "enc8_loneliness_cover.jpg",
   "posted": false,
-  "cover": "bw/d09_bw.jpg",
+  "caption": "Loneliness is not a point. It is a direction.\n\nSelected · 8/8\n\nWhich way does your loneliness point?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #cinematic #filmstill #moodygram #slowcinema #reels",
   "planned_date": "2027-01-14",
   "set": 11,
   "column": "right"
@@ -325,11 +326,11 @@
   "column": "middle"
  },
  {
-  "day": 17,
-  "file": "bw/d17_bw.mp4",
-  "caption": "Fence lines at night.\n\nNight Roads · 3/6\n\nWhat waits on the other side of the fence?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "day": 9,
+  "file": "bw/d09_bw.mp4",
+  "caption": "“The most political decision you make is where you direct people's eyes.” — Wim Wenders\n\nConcrete & Sky · 2/7\n\nWhere did your eyes go first?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
   "posted": false,
-  "cover": "bw/d17_bw.jpg",
+  "cover": "bw/d09_bw.jpg",
   "planned_date": "2027-01-17",
   "set": 12,
   "column": "right"
@@ -346,11 +347,11 @@
   "column": "middle"
  },
  {
-  "day": 10,
-  "file": "bw/d10_bw.mp4",
-  "caption": "Office hours are over.\n\nConcrete & Sky · 3/7\n\nWhat do buildings dream of after hours?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "day": 17,
+  "file": "bw/d17_bw.mp4",
+  "caption": "Fence lines at night.\n\nNight Roads · 3/6\n\nWhat waits on the other side of the fence?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
   "posted": false,
-  "cover": "bw/d10_bw.jpg",
+  "cover": "bw/d17_bw.jpg",
   "planned_date": "2027-01-20",
   "set": 13,
   "column": "right"
@@ -369,11 +370,11 @@
   "column": "middle"
  },
  {
-  "day": 18,
-  "file": "bw/d18_bw.mp4",
-  "caption": "Somewhere a TV is on.\n\nNight Roads · 4/6\n\nWhat do you think they are watching?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "day": 10,
+  "file": "bw/d10_bw.mp4",
+  "caption": "Office hours are over.\n\nConcrete & Sky · 3/7\n\nWhat do buildings dream of after hours?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
   "posted": false,
-  "cover": "bw/d18_bw.jpg",
+  "cover": "bw/d10_bw.jpg",
   "planned_date": "2027-01-23",
   "set": 14,
   "column": "right"
@@ -389,11 +390,11 @@
   "column": "middle"
  },
  {
-  "day": 11,
-  "file": "bw/d11_bw.mp4",
-  "caption": "A long day, folded into windows.\n\nConcrete & Sky · 4/7\n\nWhich window would be yours?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "day": 18,
+  "file": "bw/d18_bw.mp4",
+  "caption": "Somewhere a TV is on.\n\nNight Roads · 4/6\n\nWhat do you think they are watching?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
   "posted": false,
-  "cover": "bw/d11_bw.jpg",
+  "cover": "bw/d18_bw.jpg",
   "planned_date": "2027-01-26",
   "set": 15,
   "column": "right"
@@ -409,11 +410,11 @@
   "column": "middle"
  },
  {
-  "day": 19,
-  "file": "bw/d19_bw.mp4",
-  "caption": "“The camera is an instrument that teaches people how to see without a camera.” — Dorothea Lange\n\nNight Roads · 5/6\n\nWhat has a camera taught you to see?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "day": 11,
+  "file": "bw/d11_bw.mp4",
+  "caption": "A long day, folded into windows.\n\nConcrete & Sky · 4/7\n\nWhich window would be yours?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
   "posted": false,
-  "cover": "bw/d19_bw.jpg",
+  "cover": "bw/d11_bw.jpg",
   "planned_date": "2027-01-29",
   "set": 16,
   "column": "right"
@@ -429,11 +430,11 @@
   "column": "middle"
  },
  {
-  "day": 12,
-  "file": "bw/d12_bw.mp4",
-  "caption": "Roofline, last light.\n\nConcrete & Sky · 5/7\n\nDo you like the last light or the first?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "day": 19,
+  "file": "bw/d19_bw.mp4",
+  "caption": "“The camera is an instrument that teaches people how to see without a camera.” — Dorothea Lange\n\nNight Roads · 5/6\n\nWhat has a camera taught you to see?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
   "posted": false,
-  "cover": "bw/d12_bw.jpg",
+  "cover": "bw/d19_bw.jpg",
   "planned_date": "2027-02-01",
   "set": 17,
   "column": "right"
@@ -452,11 +453,11 @@
   "column": "middle"
  },
  {
-  "day": 20,
-  "file": "bw/d20_bw.mp4",
-  "caption": "The watchtower sleeps.\n\nNight Roads · 6/6\n\nWhat is the watchtower guarding?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "day": 12,
+  "file": "bw/d12_bw.mp4",
+  "caption": "Roofline, last light.\n\nConcrete & Sky · 5/7\n\nDo you like the last light or the first?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
   "posted": false,
-  "cover": "bw/d20_bw.jpg",
+  "cover": "bw/d12_bw.jpg",
   "planned_date": "2027-02-04",
   "set": 18,
   "column": "right"
@@ -472,11 +473,11 @@
   "column": "middle"
  },
  {
-  "day": 13,
-  "file": "bw/d13_bw.mp4",
-  "caption": "“Life can only be understood backwards; but it must be lived forwards.” — Søren Kierkegaard\n\nConcrete & Sky · 6/7\n\nWhat do you understand now that you did not before?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "day": 20,
+  "file": "bw/d20_bw.mp4",
+  "caption": "The watchtower sleeps.\n\nNight Roads · 6/6\n\nWhat is the watchtower guarding?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
   "posted": false,
-  "cover": "bw/d13_bw.jpg",
+  "cover": "bw/d20_bw.jpg",
   "planned_date": "2027-02-07",
   "set": 19,
   "column": "right"
@@ -492,11 +493,11 @@
   "column": "middle"
  },
  {
-  "day": 14,
-  "file": "bw/d14_bw.mp4",
-  "caption": "Trees growing in the shadow of glass.\n\nConcrete & Sky · 7/7\n\nWho wins in the end, glass or trees?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "day": 13,
+  "file": "bw/d13_bw.mp4",
+  "caption": "“Life can only be understood backwards; but it must be lived forwards.” — Søren Kierkegaard\n\nConcrete & Sky · 6/7\n\nWhat do you understand now that you did not before?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
   "posted": false,
-  "cover": "bw/d14_bw.jpg",
+  "cover": "bw/d13_bw.jpg",
   "planned_date": "2027-02-10",
   "set": 20,
   "column": "right"
@@ -512,13 +513,23 @@
   "column": "middle"
  },
  {
+  "day": 14,
+  "file": "bw/d14_bw.mp4",
+  "caption": "Trees growing in the shadow of glass.\n\nConcrete & Sky · 7/7\n\nWho wins in the end, glass or trees?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "posted": false,
+  "cover": "bw/d14_bw.jpg",
+  "planned_date": "2027-02-13",
+  "set": 21,
+  "column": "right"
+ },
+ {
   "day": 37,
   "file": "d37_IMG_5753_reel.mp4",
   "posted": false,
   "caption": "The railing keeps us from the water, not from the sky.\n\nColour Field · 4/20\n\nWhat keeps you at a distance?\n\n♪ music: Ocean at Sunset · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
   "cover": "covers_col/d37.jpg",
-  "planned_date": "needs-bw-partner",
-  "set": null,
+  "planned_date": "2027-02-13",
+  "set": 21,
   "column": "middle"
  },
  {
