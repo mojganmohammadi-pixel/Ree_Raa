@@ -226,12 +226,12 @@
   "set": 5
  },
  {
-  "day": "e3",
-  "dir": "encore",
-  "file": "enc3_still_water.mp4",
-  "cover": "enc3_still_water_cover.jpg",
+  "day": "abs01",
+  "dir": "absence",
+  "file": "abs01.mp4",
+  "cover": "abs01_cover.jpg",
   "posted": false,
-  "caption": "Still water remembers everything.\n\nSelected · 3/8\n\nWhat would still water remember about you?\n\n♪ music: Rain Until Morning · ree_raa\n\n#silenceinframes #sokout #silence #cinematic #filmstill #moodygram #slowcinema #reels",
+  "caption": "The chairs remember.\n\nAbsence · 1/3\n\nWho sat here last?\n\n♪ music: Beneath the Skin · ree_raa\n\n#silenceinframes #sokout #silence #absence #antonioni #blackandwhite #cinematic #filmstill #slowcinema #reels",
   "planned_date": "2026-12-30",
   "set": 6,
   "column": "right"
@@ -269,12 +269,12 @@
   "set": 7
  },
  {
-  "day": "e4",
-  "dir": "encore",
-  "file": "enc4_street.mp4",
-  "cover": "enc4_street_cover.jpg",
+  "day": "abs02",
+  "dir": "absence",
+  "file": "abs02.mp4",
+  "cover": "abs02_cover.jpg",
   "posted": false,
-  "caption": "The street holds its breath.\n\nSelected · 4/8\n\nWhat is the street waiting for?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #cinematic #filmstill #moodygram #slowcinema #reels",
+  "caption": "The bridge forgets who crossed.\n\nAbsence · 2/3\n\nWhat have you crossed and forgotten?\n\n♪ music: The Weight of Absence · ree_raa\n\n#silenceinframes #sokout #silence #absence #antonioni #blackandwhite #cinematic #filmstill #slowcinema #reels",
   "planned_date": "2027-01-05",
   "set": 8,
   "column": "right"
@@ -333,26 +333,25 @@
   "set": 10
  },
  {
-  "day": "e8",
-  "dir": "encore",
-  "file": "enc8_loneliness.mp4",
-  "cover": "enc8_loneliness_cover.jpg",
+  "day": "abs04",
+  "dir": "absence",
+  "file": "abs04.mp4",
+  "cover": "abs04_cover.jpg",
   "posted": false,
-  "caption": "Loneliness is not a point. It is a direction.\n\nSelected · 8/8\n\nWhich way does your loneliness point?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #cinematic #filmstill #moodygram #slowcinema #reels",
+  "caption": "The hill keeps its shadow.\n\nAbsence · 3/3\n\nWhat do you keep after the light goes?\n\n♪ music: Beneath the Skin · ree_raa\n\n#silenceinframes #sokout #silence #absence #antonioni #blackandwhite #cinematic #filmstill #slowcinema #reels",
   "planned_date": "2027-01-14",
   "set": 11,
   "column": "right"
  },
  {
-  "day": "e2",
-  "dir": "encore",
-  "file": "enc2_tower_palm.mp4",
-  "cover": "enc2_tower_palm_cover.jpg",
+  "day": 5,
+  "file": "d05_IMG_0179_wenders_reel.mp4",
+  "caption": "A lake that keeps the sky.\n\nDesert Light · 5/7\n\nDo you see the lake or the sky first?\n\n♪ music: Beneath the Skin · ree_raa\n\n#silenceinframes #sokout #silence #wimwenders #cinematic #americana #desert #filmstill #moodygram #reels",
   "posted": false,
-  "caption": "A tower, a palm, and the end of the day.\n\nSelected · 2/8\n\nWhat do you keep from the end of a day?\n\n♪ music: Autumn Tea · ree_raa\n\n#silenceinframes #sokout #silence #cinematic #filmstill #moodygram #slowcinema #reels",
+  "cover": "covers_col/d05.jpg",
   "planned_date": "2027-01-14",
-  "set": 11,
-  "column": "middle"
+  "column": "middle",
+  "set": 11
  },
  {
   "day": 9,
@@ -385,15 +384,14 @@
   "column": "right"
  },
  {
-  "day": "e5",
-  "dir": "encore",
-  "file": "enc5_one_lamp.mp4",
-  "cover": "enc5_one_lamp_cover.jpg",
+  "day": 42,
+  "file": "d42_IMG_5723_reel.mp4",
   "posted": false,
-  "caption": "One lamp, a whole sky.\n\nSelected · 5/8\n\nIs one light enough?\n\n♪ music: Beneath the Skin · ree_raa\n\n#silenceinframes #sokout #silence #cinematic #filmstill #moodygram #slowcinema #reels",
+  "caption": "A saguaro guarding the edge of the city.\n\nColour Field · 8/20\n\nWhat would you guard?\n\n♪ music: Ocean at Sunset · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
+  "cover": "covers_col/d42.jpg",
   "planned_date": "2027-01-20",
-  "set": 13,
-  "column": "middle"
+  "column": "middle",
+  "set": 13
  },
  {
   "day": 10,
@@ -469,15 +467,14 @@
   "column": "right"
  },
  {
-  "day": "e6",
-  "dir": "encore",
-  "file": "enc6_kerouac.mp4",
-  "cover": "enc6_kerouac_cover.jpg",
+  "day": 48,
+  "file": "d48_IMG_5727_reel.mp4",
   "posted": false,
-  "caption": "“Nothing behind me, everything ahead of me, as is ever so on the road.” — Jack Kerouac\n\nSelected · 6/8\n\nWhere is your road going?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #sokout #silence #cinematic #filmstill #moodygram #slowcinema #reels",
+  "caption": "A bench saved for someone.\n\nColour Field · 14/20\n\nWho would you sit here with?\n\n♪ music: Dust on the Cobblestones · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
+  "cover": "covers_col/d48.jpg",
   "planned_date": "2027-02-01",
-  "set": 17,
-  "column": "middle"
+  "column": "middle",
+  "set": 17
  },
  {
   "day": 12,
@@ -530,15 +527,14 @@
   "column": "right"
  },
  {
-  "day": "e7",
-  "dir": "encore",
-  "file": "enc7_night_arrives.mp4",
-  "cover": "enc7_night_arrives_cover.jpg",
+  "day": 52,
+  "file": "d52_IMG_5738_reel.mp4",
   "posted": false,
-  "caption": "Night arrives from the side of the road.\n\nSelected · 7/8\n\nWhere would this road take you?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #cinematic #filmstill #moodygram #slowcinema #reels",
+  "caption": "The road keeps going after the sky gives up.\n\nColour Field · 18/20\n\nWhere does this road end for you?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
+  "cover": "covers_col/d52.jpg",
   "planned_date": "2027-02-10",
-  "set": 20,
-  "column": "middle"
+  "column": "middle",
+  "set": 20
  },
  {
   "day": 14,
@@ -561,15 +557,6 @@
   "song": "Empty Architecture",
   "dir": "palette",
   "set": 21,
-  "column": "middle"
- },
- {
-  "day": 5,
-  "file": "d05_IMG_0179_wenders_reel.mp4",
-  "caption": "A lake that keeps the sky.\n\nDesert Light · 5/7\n\nDo you see the lake or the sky first?\n\n♪ music: Beneath the Skin · ree_raa\n\n#silenceinframes #sokout #silence #wimwenders #cinematic #americana #desert #filmstill #moodygram #reels",
-  "posted": false,
-  "cover": "covers_col/d05.jpg",
-  "planned_date": "needs-bw-partner",
   "column": "middle"
  },
  {
@@ -687,15 +674,6 @@
   "column": "middle"
  },
  {
-  "day": 42,
-  "file": "d42_IMG_5723_reel.mp4",
-  "posted": false,
-  "caption": "A saguaro guarding the edge of the city.\n\nColour Field · 8/20\n\nWhat would you guard?\n\n♪ music: Ocean at Sunset · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
-  "cover": "covers_col/d42.jpg",
-  "planned_date": "needs-bw-partner",
-  "column": "middle"
- },
- {
   "day": 43,
   "file": "d43_IMG_5742_reel.mp4",
   "posted": false,
@@ -753,15 +731,6 @@
   "column": "middle"
  },
  {
-  "day": 48,
-  "file": "d48_IMG_5727_reel.mp4",
-  "posted": false,
-  "caption": "A bench saved for someone.\n\nColour Field · 14/20\n\nWho would you sit here with?\n\n♪ music: Dust on the Cobblestones · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
-  "cover": "covers_col/d48.jpg",
-  "planned_date": "needs-bw-partner",
-  "column": "middle"
- },
- {
   "day": 49,
   "file": "d49_IMG_5743_reel.mp4",
   "posted": false,
@@ -797,15 +766,6 @@
   "posted": false,
   "caption": "Steel forest, quiet current.\n\nColour Field · 17/20\n\nDo you find beauty in machines?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
   "cover": "covers_col/d51.jpg",
-  "planned_date": "needs-bw-partner",
-  "column": "middle"
- },
- {
-  "day": 52,
-  "file": "d52_IMG_5738_reel.mp4",
-  "posted": false,
-  "caption": "The road keeps going after the sky gives up.\n\nColour Field · 18/20\n\nWhere does this road end for you?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
-  "cover": "covers_col/d52.jpg",
   "planned_date": "needs-bw-partner",
   "column": "middle"
  },
