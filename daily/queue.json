@@ -141,16 +141,15 @@
   "posted_at": "2026-12-14T20:24:00Z"
  },
  {
-  "day": "tfo",
-  "dir": "cafe",
-  "file": "table_for_one.mp4",
-  "cover": "shelf/table_for_one.jpg",
-  "posted": false,
   "column": "right",
-  "caption": "4:10 p.m. a table for two.\none chair is enough.\n\nTable for One\n\nDo you ever sit alone on purpose?\n\n♪ music: Coffee & Cigarettes · ree_raa\n\n#silenceinframes #sokout #silence #jimjarmusch #coffeeandcigarettes #blackandwhite #cafe #cinematic #filmstill #slowcinema #reels",
+  "dir": "godard",
+  "file": "godard_ch4_on_waiting.mp4",
+  "cover": "shelf/ch4.jpg",
+  "caption": "Nothing happens. Everything happens slowly.\n\nIV. On Waiting\nTo wait is to look at time. The sun is late. The road also waits.\n\nWhat are you waiting for?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #godard #nouvellevague #philosophy #time #blackandwhite #cinematic #arthouse #jumpcut #road",
+  "posted": false,
+  "godard_chapter": 4,
   "planned_date": "2026-12-18",
-  "set": 2,
-  "cover_old": "table_for_one.jpg"
+  "set": 2
  },
  {
   "day": "tc1",
@@ -165,15 +164,16 @@
   "cover_old": "tc01.jpg"
  },
  {
-  "day": 57,
-  "file": "d57_rain_reel.mp4",
+  "day": "tfo",
+  "dir": "cafe",
+  "file": "table_for_one.mp4",
+  "cover": "shelf/table_for_one.jpg",
   "posted": false,
-  "cover": "shelf/d57_rain_reel.jpg",
-  "planned_date": "2026-12-21",
-  "caption": "After the rain, the light stays.\n\nRain Road · 3/4\n\nWhat stays with you after a storm?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #blackandwhite #rain #arizona #desert #cinematic #filmstill #reels",
-  "set": 3,
   "column": "right",
-  "cover_old": "covers/d57.jpg"
+  "caption": "4:10 p.m. a table for two.\none chair is enough.\n\nTable for One\n\nDo you ever sit alone on purpose?\n\n♪ music: Coffee & Cigarettes · ree_raa\n\n#silenceinframes #sokout #silence #jimjarmusch #coffeeandcigarettes #blackandwhite #cafe #cinematic #filmstill #slowcinema #reels",
+  "planned_date": "2026-12-21",
+  "set": 3,
+  "cover_old": "table_for_one.jpg"
  },
  {
   "day": "tc2",
@@ -188,15 +188,15 @@
   "cover_old": "tc02.jpg"
  },
  {
-  "day": 32,
-  "file": "d32_two_lights_teaser.mp4",
-  "posted": false,
-  "caption": "Two lights. A horizon. An absence.\n\nA new abstract film in five movements, made with my own music.\nWatch the full film on YouTube: search \"Two Lights Silence in Frames\" (link in bio).\n\nWhich light are you?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #abstractfilm #experimentalfilm #deleuze #philosophy #minimalism #cinematic #reels",
-  "cover": "shelf/d32_two_lights_teaser.jpg",
-  "planned_date": "2026-12-24",
-  "set": 4,
   "column": "right",
-  "cover_old": "covers/d32.jpg"
+  "dir": "godard",
+  "file": "godard_ch5_nothing_behind_me.mp4",
+  "cover": "shelf/ch5.jpg",
+  "caption": "I am leaving. I am arriving.\n\nV. Nothing Behind Me\nEvery road has two directions. I know only one. They say: don't look back. I looked. Nothing.\n\nWhich way is your road going?\n\n♪ music: Dust on the Cobblestones · ree_raa\n\n#silenceinframes #godard #nouvellevague #philosophy #road #blackandwhite #cinematic #arthouse #jumpcut #poetry",
+  "posted": false,
+  "godard_chapter": 5,
+  "planned_date": "2026-12-24",
+  "set": 4
  },
  {
   "day": "tc3",
@@ -211,15 +211,15 @@
   "cover_old": "tc03.jpg"
  },
  {
-  "day": 58,
-  "file": "d58_rain_reel.mp4",
+  "day": 57,
+  "file": "d57_rain_reel.mp4",
   "posted": false,
-  "cover": "shelf/d58_rain_reel.jpg",
+  "cover": "shelf/d57_rain_reel.jpg",
   "planned_date": "2026-12-27",
-  "caption": "The hills wait for the night.\n\nRain Road · 4/4\n\nWhat are you waiting for tonight?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #blackandwhite #rain #arizona #desert #cinematic #filmstill #reels",
+  "caption": "After the rain, the light stays.\n\nRain Road · 3/4\n\nWhat stays with you after a storm?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #blackandwhite #rain #arizona #desert #cinematic #filmstill #reels",
   "set": 5,
   "column": "right",
-  "cover_old": "covers/d58.jpg"
+  "cover_old": "covers/d57.jpg"
  },
  {
   "day": "tc4",
@@ -234,16 +234,18 @@
   "cover_old": "tc04.jpg"
  },
  {
-  "day": "abs01",
-  "dir": "absence",
-  "file": "abs01.mp4",
-  "cover": "shelf/abs01.jpg",
-  "posted": false,
-  "caption": "The chairs remember.\n\nAbsence · 1/3\n\nWho sat here last?\n\n♪ music: Beneath the Skin · ree_raa\n\n#silenceinframes #sokout #silence #absence #antonioni #blackandwhite #cinematic #filmstill #slowcinema #reels",
-  "planned_date": "2026-12-30",
-  "set": 6,
   "column": "right",
-  "cover_old": "abs01_cover.jpg"
+  "dir": "godard",
+  "file": "godard_ch6_geometry_of_longing.mp4",
+  "cover": "shelf/ch6.jpg",
+  "caption": "The Mathematics of Being\nII. The Geometry of Longing\nFirst Movement: The Curvature of Time\n\nLonging\nis not a line\nthat begins in me\nand reaches you.\nIf it were,\ndistance could be measured,\na road could be found,\nand one day we would reach its end.\nBut longing\nhas another geometry.\n\nSometimes a street,\nwith all its length and breadth,\nsuddenly turns into an old afternoon.\nThere is the smell of rain,\nand years\ncollapse in the space of a breath.\nI am still there,\nbut not with the same body,\nnot with the same gaze,\nnot even with the same meaning\nI gave the world that day.\n\nSo what has returned?\nPerhaps the past\nnever entirely left.\nBergson said\nlived time\nis not a row of separate moments;\nthe past seeps into the present,\nmingles with it,\nand makes something\nthat did not exist before.\nThat is why,\nwhen I remember,\nI do not return to a fixed point.\nI change,\nand memory too,\nin this change,\ntakes on another shape.\n\nSometimes I miss someone\nwho no longer exists;\nbut perhaps it is truer to say:\nI miss a world\nthat was possible\nonly in their presence.\nA world with its own light,\nwith sounds that will not come again,\nwith a meaning none of us\nknew of in those days.\n\nAnd here\nthe geometry of longing\ndeparts from the line.\nMemory\nbends space.\nOne small moment\ncan gather the weight of years\ninto itself.\nOne glance\ncan turn the course of a life\ntoward a direction\nwe are still passing through.\n\nPerhaps no two people\ntruly live\nin the same time.\nEven side by side,\neach lives in a world\nthat meets the other's\nonly at certain points.\nAnd love\nmay be the art of making these intersections.\nNot erasing distance,\nnot possessing another's world,\nbut bringing into being a space\nwhere\ntwo worlds\ncan change each other.\n\nDeleuze opens a place for difference\nin the heart of repetition.\nPerhaps longing, too,\nis not the return of the same past;\nit is the return of something\nthat, each time,\nhappens in us in a new way.\n\n(continued in the first comment)\n\n♪ music: Empty Architecture · ree_raa\n\n#poetry #philosophy #bergson #deleuze #longing #memory #silenceinframes #cinema #blackandwhite",
+  "posted": false,
+  "godard_chapter": 6,
+  "first_comment": [
+   "I no longer ask\nhow far I have gone from you.\nDistance\nis not always measured in kilometres.\nSometimes someone\nis a few steps away from me\nand I have no road\ninto their world.\nAnd sometimes someone\nleft this world years ago,\nyet is still\npresent in the way I see.\n\nPerhaps longing\nis not the wish to return to the past,\nbut the awareness of this truth:\nsome encounters,\nafter they end,\nonly then begin to change us.\nAnd time,\nin the geometry of memory,\nnever moves\nonly forward.\n\n— Reera"
+  ],
+  "planned_date": "2026-12-30",
+  "set": 6
  },
  {
   "day": "tc5",
@@ -258,15 +260,15 @@
   "cover_old": "tc05.jpg"
  },
  {
-  "day": 15,
-  "file": "bw/d15_bw.mp4",
-  "caption": "A path lit for no one.\n\nNight Roads · 1/6\n\nWould you walk this path alone?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "day": 32,
+  "file": "d32_two_lights_teaser.mp4",
   "posted": false,
-  "cover": "shelf/d15_bw.jpg",
+  "caption": "Two lights. A horizon. An absence.\n\nA new abstract film in five movements, made with my own music.\nWatch the full film on YouTube: search \"Two Lights Silence in Frames\" (link in bio).\n\nWhich light are you?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #abstractfilm #experimentalfilm #deleuze #philosophy #minimalism #cinematic #reels",
+  "cover": "shelf/d32_two_lights_teaser.jpg",
   "planned_date": "2027-01-02",
   "set": 7,
   "column": "right",
-  "cover_old": "bw/d15_bw.jpg"
+  "cover_old": "covers/d32.jpg"
  },
  {
   "day": "tc6",
@@ -281,366 +283,18 @@
   "cover_old": "tc06.jpg"
  },
  {
-  "day": "abs02",
-  "dir": "absence",
-  "file": "abs02.mp4",
-  "cover": "shelf/abs02.jpg",
+  "column": "right",
+  "dir": "godard",
+  "file": "godard_ch7_derivative_of_pain.mp4",
+  "cover": "shelf/ch7.jpg",
+  "caption": "The Mathematics of Being\nIII. The Derivative of Pain\nFirst Movement: Rate of Change\n\nPain\ndoes not always begin with an event.\nSometimes nothing in particular happens;\nonly something,\nlittle by little,\nmoves from its place.\nFirst,\na change in the tone of a voice.\nThen,\na glance that passes through you\na little sooner than before.\nA message that grows shorter,\na wait that grows longer,\nand a silence that\nslowly becomes part of life.\nNone of them alone\nis enough to break anything.\nBut time\ndoes not only set moments side by side;\nit carries them into one another.\nWhat we ignore today\nmay return tomorrow\nin another form.\nPerhaps pain\nis not change itself,\nbut our inability\nto move with change.\n\nIn calculus,\nthe derivative shows\nat what rate\na quantity changes\nat each moment.\nBut in life,\nwe do not always know\nwhich small change\nwill finally reshape the whole equation.\nSometimes for years\nnothing seems to happen.\nWe work,\nwe laugh,\nwe make plans,\nwe come home.\nBut beneath this repetition,\nsomething quietly\ntakes away from our power to be.\nUntil one day\nan ordinary sentence,\na familiar voice,\nor even the soft closing of a door\nbrings all those hidden changes\nto the surface.\nAnd we think\nwe broke in that moment,\nwhen perhaps\nthe breaking\nbegan long ago.\n\nThe body sometimes understands before the mind.\nBefore we find a name for suffering,\nthe shoulders grow heavy,\nthe breath grows short,\nand the world\nslips a little out of reach.\nPain is not only something\nthat happens inside us;\nsometimes it changes\nthe way we are present in the world.\nWe no longer see the same street\nthe same way.\nThe same voice\ntakes on another meaning.\nEven silence\nis no longer the silence it was.\n\n(continued in the comments)\n\n♪ music: Empty Architecture · ree_raa\n\n#poetry #philosophy #spinoza #calculus #pain #change #silenceinframes #cinema",
   "posted": false,
-  "caption": "The bridge forgets who crossed.\n\nAbsence · 2/3\n\nWhat have you crossed and forgotten?\n\n♪ music: The Weight of Absence · ree_raa\n\n#silenceinframes #sokout #silence #absence #antonioni #blackandwhite #cinematic #filmstill #slowcinema #reels",
+  "godard_chapter": 7,
+  "first_comment": [
+   "But does every change\nlead us toward wearing down?\nNo.\nSometimes a meeting,\na thought,\nor a moment of being understood\nchanges the direction of change.\nPerhaps life\nis not an equation that seeks balance,\nbut a play of forces\nthat endlessly\nlessen or increase\nour power to go on.\nSpinoza brought this power into thought\nas the power of being.\nAnd perhaps freedom\nbegins where\nwe no longer spend all our energy\nbringing back the past.\nWhere we accept\nthat some things have changed,\nyet there is still\nthe possibility of another form of life.\n\nI do not want\nto turn pain into a number.\nI do not want to give each wound\na value,\nor find for each loss\na final answer.\nI only know\nthat sometimes what changes us\nis the very thing\nwe spent years\ntrying not to change.\nAnd perhaps a person\nbegins again at exactly this point:\nnot in the moment when the pain stops,\nbut in the moment when\npain is no longer\nthe only force deciding where we go.\n\n— Reera"
+  ],
   "planned_date": "2027-01-05",
-  "set": 8,
-  "column": "right",
-  "cover_old": "abs02_cover.jpg"
- },
- {
-  "day": "cc1",
-  "dir": "cafe",
-  "file": "cc1.mp4",
-  "cover": "cc1.jpg",
-  "posted": false,
-  "column": "middle",
-  "caption": "an afternoon with no plans.\nthe ashtray waits, too.\n\nCoffee & Cigarettes · 1/3\n\nWhat does an empty afternoon hold?\n\n♪ music: Coffee & Cigarettes · ree_raa\n\n#silenceinframes #sokout #silence #claudesautet #coffee #cafe #cinematic #filmstill #moodygram #slowcinema #reels",
-  "planned_date": "needs-bw-partner",
-  "note": "repeats Two Cups photo; do not schedule"
- },
- {
-  "day": 8,
-  "file": "bw/d08_bw.mp4",
-  "caption": "Glass and heat.\n\nConcrete & Sky · 1/7\n\nDo you feel the heat in the glass?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
-  "posted": false,
-  "cover": "shelf/d08_bw.jpg",
-  "planned_date": "2027-01-08",
-  "set": 9,
-  "column": "right",
-  "cover_old": "bw/d08_bw.jpg"
- },
- {
-  "day": "cc2",
-  "dir": "cafe",
-  "file": "cc2.mp4",
-  "cover": "cc2.jpg",
-  "posted": false,
-  "column": "middle",
-  "caption": "two cups.\none of them is getting cold.\n\nCoffee & Cigarettes · 2/3\n\nWho is the second cup for?\n\n♪ music: Coffee & Cigarettes · ree_raa\n\n#silenceinframes #sokout #silence #claudesautet #coffee #cafe #cinematic #filmstill #moodygram #slowcinema #reels",
-  "planned_date": "needs-bw-partner",
-  "note": "repeats Two Cups photo; do not schedule"
- },
- {
-  "day": 16,
-  "file": "bw/d16_bw.mp4",
-  "caption": "“All of humanity's problems stem from man's inability to sit quietly in a room alone.” — Blaise Pascal\n\nNight Roads · 2/6\n\nCan you sit quietly with yourself?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
-  "posted": false,
-  "cover": "shelf/d16_bw.jpg",
-  "planned_date": "2027-01-11",
-  "set": 10,
-  "column": "right",
-  "cover_old": "bw/d16_bw.jpg"
- },
- {
-  "day": "cc3",
-  "dir": "cafe",
-  "file": "cc3.mp4",
-  "cover": "cc3.jpg",
-  "posted": false,
-  "column": "middle",
-  "caption": "the café closes at midnight.\nwe stay until it doesn't.\n\nCoffee & Cigarettes · 3/3\n\nWhere do you stay until it closes?\n\n♪ music: Coffee & Cigarettes · ree_raa\n\n#silenceinframes #sokout #silence #claudesautet #coffee #cafe #cinematic #filmstill #moodygram #slowcinema #reels",
-  "planned_date": "needs-bw-partner",
-  "note": "repeats Two Cups photo; do not schedule"
- },
- {
-  "day": "abs04",
-  "dir": "absence",
-  "file": "abs04.mp4",
-  "cover": "shelf/abs04.jpg",
-  "posted": false,
-  "caption": "The hill keeps its shadow.\n\nAbsence · 3/3\n\nWhat do you keep after the light goes?\n\n♪ music: Beneath the Skin · ree_raa\n\n#silenceinframes #sokout #silence #absence #antonioni #blackandwhite #cinematic #filmstill #slowcinema #reels",
-  "planned_date": "2027-01-14",
-  "set": 11,
-  "column": "right",
-  "cover_old": "abs04_cover.jpg"
- },
- {
-  "day": 5,
-  "file": "d05_IMG_0179_wenders_reel.mp4",
-  "caption": "A lake that keeps the sky.\n\nDesert Light · 5/7\n\nDo you see the lake or the sky first?\n\n♪ music: Beneath the Skin · ree_raa\n\n#silenceinframes #sokout #silence #wimwenders #cinematic #americana #desert #filmstill #moodygram #reels",
-  "posted": false,
-  "cover": "shelf/d05_IMG_0179_wenders_reel.jpg",
-  "planned_date": "2027-01-14",
-  "column": "middle",
-  "set": 11,
-  "cover_old": "covers_col/d05.jpg"
- },
- {
-  "day": 9,
-  "file": "bw/d09_bw.mp4",
-  "caption": "“The most political decision you make is where you direct people's eyes.” — Wim Wenders\n\nConcrete & Sky · 2/7\n\nWhere did your eyes go first?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
-  "posted": false,
-  "cover": "shelf/d09_bw.jpg",
-  "planned_date": "2027-01-17",
-  "set": 12,
-  "column": "right",
-  "cover_old": "bw/d09_bw.jpg"
- },
- {
-  "day": 2,
-  "file": "d02_IMG_0121_wenders_reel.mp4",
-  "caption": "Evening drives slowly here.\n\nDesert Light · 2/7\n\nWhere would you drive tonight?\n\n♪ music: Beneath the Skin · ree_raa\n\n#silenceinframes #sokout #silence #wimwenders #cinematic #americana #desert #filmstill #moodygram #reels",
-  "posted": false,
-  "cover": "shelf/d02_IMG_0121_wenders_reel.jpg",
-  "planned_date": "2027-01-17",
-  "set": 12,
-  "column": "middle",
-  "cover_old": "covers_col/d02.jpg"
- },
- {
-  "day": 17,
-  "file": "bw/d17_bw.mp4",
-  "caption": "Fence lines at night.\n\nNight Roads · 3/6\n\nWhat waits on the other side of the fence?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
-  "posted": false,
-  "cover": "shelf/d17_bw.jpg",
-  "planned_date": "2027-01-20",
-  "set": 13,
-  "column": "right",
-  "cover_old": "bw/d17_bw.jpg"
- },
- {
-  "day": 42,
-  "file": "d42_IMG_5723_reel.mp4",
-  "posted": false,
-  "caption": "A saguaro guarding the edge of the city.\n\nColour Field · 8/20\n\nWhat would you guard?\n\n♪ music: Ocean at Sunset · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
-  "cover": "shelf/d42_IMG_5723_reel.jpg",
-  "planned_date": "2027-01-20",
-  "column": "middle",
-  "set": 13,
-  "cover_old": "covers_col/d42.jpg"
- },
- {
-  "day": 10,
-  "file": "bw/d10_bw.mp4",
-  "caption": "Office hours are over.\n\nConcrete & Sky · 3/7\n\nWhat do buildings dream of after hours?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
-  "posted": false,
-  "cover": "shelf/d10_bw.jpg",
-  "planned_date": "2027-01-23",
-  "set": 14,
-  "column": "right",
-  "cover_old": "bw/d10_bw.jpg"
- },
- {
-  "day": 31,
-  "file": "d31_IMG_5716_wenders_reel.mp4",
-  "caption": "The sea keeps its distance.\n\nDo you prefer the sea near or far?\n\n♪ music: Ocean at Sunset · ree_raa\n\n#silenceinframes #sokout #silence #wimwenders #cinematic #sea #balcony #filmstill #moodygram #reels",
-  "posted": false,
-  "cover": "shelf/d31_IMG_5716_wenders_reel.jpg",
-  "planned_date": "2027-01-23",
-  "set": 14,
-  "column": "middle",
-  "cover_old": "covers_col/d31.jpg"
- },
- {
-  "day": 18,
-  "file": "bw/d18_bw.mp4",
-  "caption": "Somewhere a TV is on.\n\nNight Roads · 4/6\n\nWhat do you think they are watching?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
-  "posted": false,
-  "cover": "shelf/d18_bw.jpg",
-  "planned_date": "2027-01-26",
-  "set": 15,
-  "column": "right",
-  "cover_old": "bw/d18_bw.jpg"
- },
- {
-  "week": 1,
-  "file": "palette_IMG_0175_grey-dusk_reel.mp4",
-  "planned_date": "needs-bw-partner",
-  "posted": false,
-  "caption": "One lamp is enough to keep a house awake.\n\nPalette · Grey Dusk · 1/8\n\nWhat colour is your evening?\n\n♪ music: Autumn Tea · ree_raa\n\n#silenceinframes #colorpalette #cinematicphotography #slowcinema #arizona #colourstudy #reels",
-  "image": "palette_IMG_0175_grey-dusk.jpg",
-  "cover": "palette_IMG_0175_grey-dusk.jpg",
-  "song": "Autumn Tea",
-  "dir": "palette",
-  "column": "middle"
- },
- {
-  "day": 11,
-  "file": "bw/d11_bw.mp4",
-  "caption": "A long day, folded into windows.\n\nConcrete & Sky · 4/7\n\nWhich window would be yours?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
-  "posted": false,
-  "cover": "shelf/d11_bw.jpg",
-  "planned_date": "2027-01-29",
-  "set": 16,
-  "column": "right",
-  "cover_old": "bw/d11_bw.jpg"
- },
- {
-  "day": 3,
-  "file": "d03_IMG_1368_wenders_reel.mp4",
-  "caption": "“Whereof one cannot speak, thereof one must be silent.” — Ludwig Wittgenstein\n\nDesert Light · 3/7\n\nWhat do you keep silent about?\n\n♪ music: Ocean at Sunset · ree_raa\n\n#silenceinframes #sokout #silence #wimwenders #cinematic #americana #desert #filmstill #moodygram #reels",
-  "posted": false,
-  "cover": "shelf/d03_IMG_1368_wenders_reel.jpg",
-  "planned_date": "2027-01-29",
-  "set": 16,
-  "column": "middle",
-  "cover_old": "covers_col/d03.jpg"
- },
- {
-  "day": 19,
-  "file": "bw/d19_bw.mp4",
-  "caption": "“The camera is an instrument that teaches people how to see without a camera.” — Dorothea Lange\n\nNight Roads · 5/6\n\nWhat has a camera taught you to see?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
-  "posted": false,
-  "cover": "shelf/d19_bw.jpg",
-  "planned_date": "2027-02-01",
-  "set": 17,
-  "column": "right",
-  "cover_old": "bw/d19_bw.jpg"
- },
- {
-  "day": 48,
-  "file": "d48_IMG_5727_reel.mp4",
-  "posted": false,
-  "caption": "A bench saved for someone.\n\nColour Field · 14/20\n\nWho would you sit here with?\n\n♪ music: Dust on the Cobblestones · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
-  "cover": "shelf/d48_IMG_5727_reel.jpg",
-  "planned_date": "2027-02-01",
-  "column": "middle",
-  "set": 17,
-  "cover_old": "covers_col/d48.jpg"
- },
- {
-  "day": 12,
-  "file": "bw/d12_bw.mp4",
-  "caption": "Roofline, last light.\n\nConcrete & Sky · 5/7\n\nDo you like the last light or the first?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
-  "posted": false,
-  "cover": "shelf/d12_bw.jpg",
-  "planned_date": "2027-02-04",
-  "set": 18,
-  "column": "right",
-  "cover_old": "bw/d12_bw.jpg"
- },
- {
-  "day": 33,
-  "file": "d33_weight_of_absence_teaser.mp4",
-  "posted": false,
-  "caption": "From afternoon to night, a city slowly empties.\n\nThe Weight of Absence, a short film in my own music.\nWatch the full film on YouTube: search \"The Weight of Absence Silence in Frames\" (link in bio).\n\nWhat does absence feel like to you?\n\n♪ music: The Weight of Absence · ree_raa\n\n#silenceinframes #sokout #shortfilm #deleuze #philosophy #cinematic #wimwenders #filmstill #reels",
-  "cover": "shelf/d33_weight_of_absence_teaser.jpg",
-  "planned_date": "2027-02-04",
-  "set": 18,
-  "column": "middle",
-  "cover_old": "covers_col/d33.jpg"
- },
- {
-  "day": 20,
-  "file": "bw/d20_bw.mp4",
-  "caption": "The watchtower sleeps.\n\nNight Roads · 6/6\n\nWhat is the watchtower guarding?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
-  "posted": false,
-  "cover": "shelf/d20_bw.jpg",
-  "planned_date": "2027-02-07",
-  "set": 19,
-  "column": "right",
-  "cover_old": "bw/d20_bw.jpg"
- },
- {
-  "day": 4,
-  "file": "d04_IMG_0182_wenders_reel.mp4",
-  "caption": "Rooftops burning out.\n\nDesert Light · 4/7\n\nWhich rooftop would you climb?\n\n♪ music: Beneath the Skin · ree_raa\n\n#silenceinframes #sokout #silence #wimwenders #cinematic #americana #desert #filmstill #moodygram #reels",
-  "posted": false,
-  "cover": "shelf/d04_IMG_0182_wenders_reel.jpg",
-  "planned_date": "2027-02-07",
-  "set": 19,
-  "column": "middle",
-  "cover_old": "covers_col/d04.jpg"
- },
- {
-  "day": 13,
-  "file": "bw/d13_bw.mp4",
-  "caption": "“Life can only be understood backwards; but it must be lived forwards.” — Søren Kierkegaard\n\nConcrete & Sky · 6/7\n\nWhat do you understand now that you did not before?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
-  "posted": false,
-  "cover": "shelf/d13_bw.jpg",
-  "planned_date": "2027-02-10",
-  "set": 20,
-  "column": "right",
-  "cover_old": "bw/d13_bw.jpg"
- },
- {
-  "day": 52,
-  "file": "d52_IMG_5738_reel.mp4",
-  "posted": false,
-  "caption": "The road keeps going after the sky gives up.\n\nColour Field · 18/20\n\nWhere does this road end for you?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
-  "cover": "shelf/d52_IMG_5738_reel.jpg",
-  "planned_date": "2027-02-10",
-  "column": "middle",
-  "set": 20,
-  "cover_old": "covers_col/d52.jpg"
- },
- {
-  "day": 14,
-  "file": "bw/d14_bw.mp4",
-  "caption": "Trees growing in the shadow of glass.\n\nConcrete & Sky · 7/7\n\nWho wins in the end, glass or trees?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
-  "posted": false,
-  "cover": "shelf/d14_bw.jpg",
-  "planned_date": "2027-02-13",
-  "set": 21,
-  "column": "right",
-  "cover_old": "bw/d14_bw.jpg"
- },
- {
-  "week": 2,
-  "file": "palette_IMG_0168_blue-tower_reel.mp4",
-  "planned_date": "needs-bw-partner",
-  "posted": false,
-  "caption": "Steel, sky, and the blue between them.\n\nPalette · Blue Tower · 2/8\n\nWhich colour would you keep?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #colorpalette #cinematicphotography #slowcinema #arizona #colourstudy #reels",
-  "image": "palette_IMG_0168_blue-tower.jpg",
-  "cover": "palette_IMG_0168_blue-tower.jpg",
-  "song": "Empty Architecture",
-  "dir": "palette",
-  "column": "middle"
- },
- {
-  "day": 6,
-  "file": "d06_IMG_0178_wenders_reel.mp4",
-  "caption": "“No man ever steps in the same river twice.” — Heraclitus\n\nDesert Light · 6/7\n\nWhat has changed in you this year?\n\n♪ music: Autumn Tea · ree_raa\n\n#silenceinframes #sokout #silence #wimwenders #cinematic #americana #desert #filmstill #moodygram #reels",
-  "posted": false,
-  "cover": "shelf/d06_IMG_0178_wenders_reel.jpg",
-  "planned_date": "2027-01-11",
-  "column": "middle",
-  "set": 10,
-  "cover_old": "covers_col/d06.jpg"
- },
- {
-  "day": 34,
-  "file": "d34_IMG_5748_reel.mp4",
-  "posted": false,
-  "caption": "Wires carrying the last of the sun.\n\nColour Field · 1/20\n\nWhat message would you send down these wires?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
-  "cover": "covers_col/d34.jpg",
-  "planned_date": "needs-bw-partner",
-  "column": "middle"
- },
- {
-  "week": 3,
-  "file": "palette_IMG_5731_rail-lines_reel.mp4",
-  "planned_date": "needs-bw-partner",
-  "posted": false,
-  "caption": "The tracks remember every train that left.\n\nPalette · Rail Lines · 3/8\n\nWhere would you go from here?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #colorpalette #cinematicphotography #slowcinema #arizona #colourstudy #reels",
-  "image": "palette_IMG_5731_rail-lines.jpg",
-  "cover": "palette_IMG_5731_rail-lines.jpg",
-  "song": "I Became the Road",
-  "dir": "palette",
-  "column": "middle"
- },
- {
-  "day": 7,
-  "file": "d07_IMG_0160_wenders_reel.mp4",
-  "caption": "Palms against the fading heat.\n\nDesert Light · 7/7\n\nDo you love the heat, or the moment it fades?\n\n♪ music: Beneath the Skin · ree_raa\n\n#silenceinframes #sokout #silence #wimwenders #cinematic #americana #desert #filmstill #moodygram #reels",
-  "posted": false,
-  "cover": "covers_col/d07.jpg",
-  "planned_date": "needs-bw-partner",
-  "column": "middle"
- },
- {
-  "day": 35,
-  "file": "d35_IMG_5745_reel.mp4",
-  "posted": false,
-  "caption": "Grey afternoon, the city exhales.\n\nColour Field · 2/20\n\nColour or black and white?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
-  "cover": "covers_col/d35.jpg",
-  "planned_date": "needs-bw-partner",
-  "column": "middle"
+  "set": 8
  },
  {
   "day": 36,
@@ -654,70 +308,15 @@
   "cover_old": "covers_col/d36.jpg"
  },
  {
-  "day": 37,
-  "file": "d37_IMG_5753_reel.mp4",
+  "day": 58,
+  "file": "d58_rain_reel.mp4",
   "posted": false,
-  "caption": "The railing keeps us from the water, not from the sky.\n\nColour Field · 4/20\n\nWhat keeps you at a distance?\n\n♪ music: Ocean at Sunset · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
-  "cover": "covers_col/d37.jpg",
-  "planned_date": "needs-bw-partner",
-  "column": "middle"
- },
- {
-  "day": 38,
-  "file": "d38_IMG_5744_reel.mp4",
-  "posted": false,
-  "caption": "Palms waiting for a bus that never comes.\n\nColour Field · 5/20\n\nWhere would you go if it came?\n\n♪ music: Dust on the Cobblestones · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
-  "cover": "covers_col/d38.jpg",
-  "planned_date": "needs-bw-partner",
-  "column": "middle"
- },
- {
-  "day": 39,
-  "file": "d39_IMG_5728_reel.mp4",
-  "posted": false,
-  "caption": "“Friendship is measured not by how long it lasts, but by how freely it keeps reshaping itself within.”\n\nWith Levinas, friendship begins where the “I” lets go of its self-love and receives the other as infinite.\nWith Blanchot, it is a distance without distance: being beside someone who is never fully present.\nWith Derrida, it rests on a “perhaps”: perhaps you, perhaps me, perhaps even now, in each other's absence.\n\nPerhaps this is what makes friendship the only possible shelter from the dogmatism of love.\n\nWho is the friend you still carry in silence?\n\n♪ music: The Weight of Absence · ree_raa\n\n#silenceinframes #sokout #philosophy #friendship #levinas #blanchot #derrida #cinematic #reels",
-  "cover": "covers_col/d39.jpg",
-  "planned_date": "needs-bw-partner",
-  "column": "middle"
- },
- {
-  "day": 40,
-  "file": "d40_IMG_5746_reel.mp4",
-  "posted": false,
-  "caption": "Towers seen from underneath.\n\nColour Field · 6/20\n\nWhich floor would you live on?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
-  "cover": "covers_col/d40.jpg",
-  "planned_date": "needs-bw-partner",
-  "column": "middle"
- },
- {
-  "day": 41,
-  "file": "d41_IMG_5749_reel.mp4",
-  "posted": false,
-  "caption": "The world tilts at sunset.\n\nColour Field · 7/20\n\nDo you drive toward the sun or away from it?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
-  "cover": "covers_col/d41.jpg",
-  "planned_date": "needs-bw-partner",
-  "column": "middle"
- },
- {
-  "week": 4,
-  "file": "palette_IMG_5738_evening-road_reel.mp4",
-  "planned_date": "needs-bw-partner",
-  "posted": false,
-  "caption": "The road turns pink just before it forgets the day.\n\nPalette · Evening Road · 4/8\n\nWhat does your road look like tonight?\n\n♪ music: Ocean at Sunset · ree_raa\n\n#silenceinframes #colorpalette #cinematicphotography #slowcinema #arizona #colourstudy #reels",
-  "image": "palette_IMG_5738_evening-road.jpg",
-  "cover": "palette_IMG_5738_evening-road.jpg",
-  "song": "Ocean at Sunset",
-  "dir": "palette",
-  "column": "middle"
- },
- {
-  "day": 43,
-  "file": "d43_IMG_5742_reel.mp4",
-  "posted": false,
-  "caption": "White on white, and a little blue.\n\nColour Field · 9/20\n\nDo you see the cloud or the building first?\n\n♪ music: Autumn Tea · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
-  "cover": "covers_col/d43.jpg",
-  "planned_date": "needs-bw-partner",
-  "column": "middle"
+  "cover": "shelf/d58_rain_reel.jpg",
+  "planned_date": "2027-01-08",
+  "caption": "The hills wait for the night.\n\nRain Road · 4/4\n\nWhat are you waiting for tonight?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #blackandwhite #rain #arizona #desert #cinematic #filmstill #reels",
+  "set": 9,
+  "column": "right",
+  "cover_old": "covers/d58.jpg"
  },
  {
   "day": 44,
@@ -731,6 +330,133 @@
   "cover_old": "covers_col/d44.jpg"
  },
  {
+  "column": "right",
+  "dir": "godard",
+  "file": "godard_ch8_integral_of_the_self.mp4",
+  "cover": "shelf/ch8.jpg",
+  "caption": "The Integral of the Self\nfrom the series \"The Mathematics of Being\"\n\nI am integrating myself.\nNot to know who I have been,\nbut to understand\nwhat, from the sum of all that has passed through me,\nstill remains in me.\n\nFor years\nI have been piling moments on top of one another;\nmoments that seemed\nto have nothing to do with each other.\nThe sound of a door that closed,\nthe smell of coffee on a distant morning,\na glance that left the room\nbefore a sentence was finished,\nand a hand that never again\nreached mine.\nEach of them\ntook some of me away\nand left some other part\nsomewhere unknown.\n\nI do not know\nwhich of these moments\nweighs more in my final definition.\nPerhaps what made me\nwas not the great events,\nbut these small, continuous changes;\nchanges whose presence\nI did not even notice as they happened.\n\nI am not a constant function.\nMy value\nchanges with every experience.\nSometimes I move away from myself,\nsometimes I come closer to something\nI still have no name for.\nOn some days\nthe derivative of my being is positive;\nsomething grows in me,\na new force\nfinds a new direction.\nAnd on other days\nthe slope of life approaches zero.\nNo movement,\nno decision,\nnot even a wish to change.\nBut a derivative of zero\ndoes not mean not being.\nPerhaps only\nin that moment\nchange\nhas chosen another form of being.\n\nI do not live in time\nthe way the hands of a clock\npass by the numbers.\nTime settles in me.\nThe past\nhas not stayed somewhere behind me.\nIn the movement of my hands,\nin the pause of my voice,\nin the way I look at the window,\nit still goes on.\nWhat I have been\nhas not separated from me;\nonly the form of its presence has changed.\nBergson might have said\nI am not a collection of separate moments;\nI am the continuity of something\nthat is always changing.\n\n(continued in the comments)\n\n♪ music: Empty Architecture · ree_raa\n\n#poetry #philosophy #bergson #deleuze #becoming #mathematics #silenceinframes #cinema",
+  "posted": false,
+  "godard_chapter": 8,
+  "first_comment": [
+   "And I\nfeel this continuity\nin my body.\nIn shoulders\nthat remember the weight of years,\nin feet\nthat know the way to walk\nbefore the mind decides,\nin a breath that sometimes,\nwithout my knowing why,\ngrows deeper.\nMy body\nis not a logbook of events;\nit is the very place where they happen.\nI do not watch the world\nfrom outside.\nI stand inside the world,\nwith a skin that is my border\nand, at the same time,\nmy way of reaching another.\n\nSometimes someone enters my life\nand the coordinates of my being change.\nNot in the sense\nthat they have added something to me;\nbut from then on\nI see the world from another point.\nSome people\ndo not pass through our lives;\nthey remain in the way we see.\nEven after they are gone,\nsomething in our way of perceiving\nnever returns to how it was.\n\nPerhaps that is why\nmy integral\nnever reaches a final answer.\nBecause each experience\ndoes not only add a value to the past;\nit also changes the meaning of the values before it.\nWhat was suffering yesterday\nmay be understanding today.\nWhat once looked like loss\nmay later\nappear as a kind of freedom.\n\nBut I do not want\nto translate everything into growth.\nSome wounds\nhold no wisdom.\nSome losses\nare never made up for.\nSome silences\nare only silence.\nLife does not always\nmove toward getting better.\nSometimes it only\nmoves toward other possibilities.\n\nAnd here\nI come to a harder question:\nif I have changed through all these years,\nif none of my earlier versions\nis exactly who I am now,\nthen what turns all this change\ninto one single life?\nAm I the sum of my experiences?\nOr is there something\nbeyond any sum?\n\nPerhaps Deleuze would look for the answer\nnot in identity,\nbut in becoming.\nI am not a finished being\nwhose qualities merely change.\nI am this change itself;\na relation of forces\nthat at every moment\nfind a new arrangement.\nSometimes a force in me\ninvites me to stillness,\nanother\nto movement.\nSometimes the wish to stay\ncollides with the wish to leave.\nAnd I,\namong these forces,\nam not a fixed centre\nbut a field of possibilities.",
+   "Perhaps integrating the self\nis not a search for an answer;\nperhaps it is the practice of accepting this truth:\nthat I will never\nbe limited\nto a final definition of myself.\n\nSo I go on.\nFrom mornings that have not yet come,\nfrom streets I have not yet walked,\nfrom faces I have not yet seen,\nfrom thoughts that have not yet\nbeen born in my language.\nI add them all\nto myself\nalong this path.\n\nBut one thing I know:\nI do not want,\nby adding up the past,\nto reach a point\nwhere I no longer need to change.\nI do not want\nto be a closed set of memories;\na set with fixed borders\nand a final answer for being.\nI want\nto stay open\nbetween what I have been\nand what I can still become.\n\nPerhaps in the end\nno number will come out.\nPerhaps the result of this integral\nis not an exact value,\na fixed identity,\nor even a measurable definition.\nPerhaps all that remains\nis my awareness of going on.\n\nI am integrating myself.\nAnd the further I go,\nthe less I search to find myself.\nBecause little by little I understand:\nI am not what remains of my life;\nI am what life is still becoming in me.\n\n— Reera"
+  ],
+  "planned_date": "2027-01-11",
+  "set": 10
+ },
+ {
+  "day": 6,
+  "file": "d06_IMG_0178_wenders_reel.mp4",
+  "caption": "“No man ever steps in the same river twice.” — Heraclitus\n\nDesert Light · 6/7\n\nWhat has changed in you this year?\n\n♪ music: Autumn Tea · ree_raa\n\n#silenceinframes #sokout #silence #wimwenders #cinematic #americana #desert #filmstill #moodygram #reels",
+  "posted": false,
+  "cover": "shelf/d06_IMG_0178_wenders_reel.jpg",
+  "planned_date": "2027-01-11",
+  "column": "middle",
+  "set": 10,
+  "cover_old": "covers_col/d06.jpg"
+ },
+ {
+  "day": "abs01",
+  "dir": "absence",
+  "file": "abs01.mp4",
+  "cover": "shelf/abs01.jpg",
+  "posted": false,
+  "caption": "The chairs remember.\n\nAbsence · 1/3\n\nWho sat here last?\n\n♪ music: Beneath the Skin · ree_raa\n\n#silenceinframes #sokout #silence #absence #antonioni #blackandwhite #cinematic #filmstill #slowcinema #reels",
+  "planned_date": "2027-01-14",
+  "set": 11,
+  "column": "right",
+  "cover_old": "abs01_cover.jpg"
+ },
+ {
+  "day": 5,
+  "file": "d05_IMG_0179_wenders_reel.mp4",
+  "caption": "A lake that keeps the sky.\n\nDesert Light · 5/7\n\nDo you see the lake or the sky first?\n\n♪ music: Beneath the Skin · ree_raa\n\n#silenceinframes #sokout #silence #wimwenders #cinematic #americana #desert #filmstill #moodygram #reels",
+  "posted": false,
+  "cover": "shelf/d05_IMG_0179_wenders_reel.jpg",
+  "planned_date": "2027-01-14",
+  "column": "middle",
+  "set": 11,
+  "cover_old": "covers_col/d05.jpg"
+ },
+ {
+  "day": 15,
+  "file": "bw/d15_bw.mp4",
+  "caption": "A path lit for no one.\n\nNight Roads · 1/6\n\nWould you walk this path alone?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "posted": false,
+  "cover": "shelf/d15_bw.jpg",
+  "planned_date": "2027-01-17",
+  "set": 12,
+  "column": "right",
+  "cover_old": "bw/d15_bw.jpg"
+ },
+ {
+  "day": 2,
+  "file": "d02_IMG_0121_wenders_reel.mp4",
+  "caption": "Evening drives slowly here.\n\nDesert Light · 2/7\n\nWhere would you drive tonight?\n\n♪ music: Beneath the Skin · ree_raa\n\n#silenceinframes #sokout #silence #wimwenders #cinematic #americana #desert #filmstill #moodygram #reels",
+  "posted": false,
+  "cover": "shelf/d02_IMG_0121_wenders_reel.jpg",
+  "planned_date": "2027-01-17",
+  "set": 12,
+  "column": "middle",
+  "cover_old": "covers_col/d02.jpg"
+ },
+ {
+  "day": "abs02",
+  "dir": "absence",
+  "file": "abs02.mp4",
+  "cover": "shelf/abs02.jpg",
+  "posted": false,
+  "caption": "The bridge forgets who crossed.\n\nAbsence · 2/3\n\nWhat have you crossed and forgotten?\n\n♪ music: The Weight of Absence · ree_raa\n\n#silenceinframes #sokout #silence #absence #antonioni #blackandwhite #cinematic #filmstill #slowcinema #reels",
+  "planned_date": "2027-01-20",
+  "set": 13,
+  "column": "right",
+  "cover_old": "abs02_cover.jpg"
+ },
+ {
+  "day": 42,
+  "file": "d42_IMG_5723_reel.mp4",
+  "posted": false,
+  "caption": "A saguaro guarding the edge of the city.\n\nColour Field · 8/20\n\nWhat would you guard?\n\n♪ music: Ocean at Sunset · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
+  "cover": "shelf/d42_IMG_5723_reel.jpg",
+  "planned_date": "2027-01-20",
+  "column": "middle",
+  "set": 13,
+  "cover_old": "covers_col/d42.jpg"
+ },
+ {
+  "day": 8,
+  "file": "bw/d08_bw.mp4",
+  "caption": "Glass and heat.\n\nConcrete & Sky · 1/7\n\nDo you feel the heat in the glass?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "posted": false,
+  "cover": "shelf/d08_bw.jpg",
+  "planned_date": "2027-01-23",
+  "set": 14,
+  "column": "right",
+  "cover_old": "bw/d08_bw.jpg"
+ },
+ {
+  "day": 31,
+  "file": "d31_IMG_5716_wenders_reel.mp4",
+  "caption": "The sea keeps its distance.\n\nDo you prefer the sea near or far?\n\n♪ music: Ocean at Sunset · ree_raa\n\n#silenceinframes #sokout #silence #wimwenders #cinematic #sea #balcony #filmstill #moodygram #reels",
+  "posted": false,
+  "cover": "shelf/d31_IMG_5716_wenders_reel.jpg",
+  "planned_date": "2027-01-23",
+  "set": 14,
+  "column": "middle",
+  "cover_old": "covers_col/d31.jpg"
+ },
+ {
+  "day": 16,
+  "file": "bw/d16_bw.mp4",
+  "caption": "“All of humanity's problems stem from man's inability to sit quietly in a room alone.” — Blaise Pascal\n\nNight Roads · 2/6\n\nCan you sit quietly with yourself?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "posted": false,
+  "cover": "shelf/d16_bw.jpg",
+  "planned_date": "2027-01-26",
+  "set": 15,
+  "column": "right",
+  "cover_old": "bw/d16_bw.jpg"
+ },
+ {
   "day": 45,
   "file": "d45_IMG_5725_reel.mp4",
   "posted": false,
@@ -742,43 +468,126 @@
   "cover_old": "covers_col/d45.jpg"
  },
  {
-  "day": 46,
-  "file": "d46_IMG_5741_reel.mp4",
+  "day": "abs04",
+  "dir": "absence",
+  "file": "abs04.mp4",
+  "cover": "shelf/abs04.jpg",
   "posted": false,
-  "caption": "A wall holding up the sky.\n\nColour Field · 12/20\n\nWhat would you write on this wall?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
-  "cover": "covers_col/d46.jpg",
-  "planned_date": "needs-bw-partner",
-  "column": "middle"
+  "caption": "The hill keeps its shadow.\n\nAbsence · 3/3\n\nWhat do you keep after the light goes?\n\n♪ music: Beneath the Skin · ree_raa\n\n#silenceinframes #sokout #silence #absence #antonioni #blackandwhite #cinematic #filmstill #slowcinema #reels",
+  "planned_date": "2027-01-29",
+  "set": 16,
+  "column": "right",
+  "cover_old": "abs04_cover.jpg"
  },
  {
-  "week": 5,
-  "file": "palette_IMG_5746_grey-towers_reel.mp4",
-  "planned_date": "needs-bw-partner",
+  "day": 3,
+  "file": "d03_IMG_1368_wenders_reel.mp4",
+  "caption": "“Whereof one cannot speak, thereof one must be silent.” — Ludwig Wittgenstein\n\nDesert Light · 3/7\n\nWhat do you keep silent about?\n\n♪ music: Ocean at Sunset · ree_raa\n\n#silenceinframes #sokout #silence #wimwenders #cinematic #americana #desert #filmstill #moodygram #reels",
   "posted": false,
-  "caption": "Towers in a fog of their own making.\n\nPalette · Grey Towers · 5/8\n\nIs grey a colour or a mood?\n\n♪ music: The Weight of Absence · ree_raa\n\n#silenceinframes #colorpalette #cinematicphotography #slowcinema #arizona #colourstudy #reels",
-  "image": "palette_IMG_5746_grey-towers.jpg",
-  "cover": "palette_IMG_5746_grey-towers.jpg",
-  "song": "The Weight of Absence",
-  "dir": "palette",
-  "column": "middle"
+  "cover": "shelf/d03_IMG_1368_wenders_reel.jpg",
+  "planned_date": "2027-01-29",
+  "set": 16,
+  "column": "middle",
+  "cover_old": "covers_col/d03.jpg"
  },
  {
-  "day": 47,
-  "file": "d47_IMG_5752_reel.mp4",
+  "day": 9,
+  "file": "bw/d09_bw.mp4",
+  "caption": "“The most political decision you make is where you direct people's eyes.” — Wim Wenders\n\nConcrete & Sky · 2/7\n\nWhere did your eyes go first?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
   "posted": false,
-  "caption": "The lake burns quietly.\n\nColour Field · 13/20\n\nDo you trust reflections?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
-  "cover": "covers_col/d47.jpg",
-  "planned_date": "needs-bw-partner",
-  "column": "middle"
+  "cover": "shelf/d09_bw.jpg",
+  "planned_date": "2027-02-01",
+  "set": 17,
+  "column": "right",
+  "cover_old": "bw/d09_bw.jpg"
  },
  {
-  "day": 49,
-  "file": "d49_IMG_5743_reel.mp4",
+  "day": 48,
+  "file": "d48_IMG_5727_reel.mp4",
   "posted": false,
-  "caption": "A monument nobody stops for.\n\nColour Field · 15/20\n\nWhat do you pass every day without seeing?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
-  "cover": "covers_col/d49.jpg",
-  "planned_date": "needs-bw-partner",
-  "column": "middle"
+  "caption": "A bench saved for someone.\n\nColour Field · 14/20\n\nWho would you sit here with?\n\n♪ music: Dust on the Cobblestones · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
+  "cover": "shelf/d48_IMG_5727_reel.jpg",
+  "planned_date": "2027-02-01",
+  "column": "middle",
+  "set": 17,
+  "cover_old": "covers_col/d48.jpg"
+ },
+ {
+  "day": 17,
+  "file": "bw/d17_bw.mp4",
+  "caption": "Fence lines at night.\n\nNight Roads · 3/6\n\nWhat waits on the other side of the fence?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "posted": false,
+  "cover": "shelf/d17_bw.jpg",
+  "planned_date": "2027-02-04",
+  "set": 18,
+  "column": "right",
+  "cover_old": "bw/d17_bw.jpg"
+ },
+ {
+  "day": 33,
+  "file": "d33_weight_of_absence_teaser.mp4",
+  "posted": false,
+  "caption": "From afternoon to night, a city slowly empties.\n\nThe Weight of Absence, a short film in my own music.\nWatch the full film on YouTube: search \"The Weight of Absence Silence in Frames\" (link in bio).\n\nWhat does absence feel like to you?\n\n♪ music: The Weight of Absence · ree_raa\n\n#silenceinframes #sokout #shortfilm #deleuze #philosophy #cinematic #wimwenders #filmstill #reels",
+  "cover": "shelf/d33_weight_of_absence_teaser.jpg",
+  "planned_date": "2027-02-04",
+  "set": 18,
+  "column": "middle",
+  "cover_old": "covers_col/d33.jpg"
+ },
+ {
+  "day": 10,
+  "file": "bw/d10_bw.mp4",
+  "caption": "Office hours are over.\n\nConcrete & Sky · 3/7\n\nWhat do buildings dream of after hours?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "posted": false,
+  "cover": "shelf/d10_bw.jpg",
+  "planned_date": "2027-02-07",
+  "set": 19,
+  "column": "right",
+  "cover_old": "bw/d10_bw.jpg"
+ },
+ {
+  "day": 4,
+  "file": "d04_IMG_0182_wenders_reel.mp4",
+  "caption": "Rooftops burning out.\n\nDesert Light · 4/7\n\nWhich rooftop would you climb?\n\n♪ music: Beneath the Skin · ree_raa\n\n#silenceinframes #sokout #silence #wimwenders #cinematic #americana #desert #filmstill #moodygram #reels",
+  "posted": false,
+  "cover": "shelf/d04_IMG_0182_wenders_reel.jpg",
+  "planned_date": "2027-02-07",
+  "set": 19,
+  "column": "middle",
+  "cover_old": "covers_col/d04.jpg"
+ },
+ {
+  "day": 18,
+  "file": "bw/d18_bw.mp4",
+  "caption": "Somewhere a TV is on.\n\nNight Roads · 4/6\n\nWhat do you think they are watching?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "posted": false,
+  "cover": "shelf/d18_bw.jpg",
+  "planned_date": "2027-02-10",
+  "set": 20,
+  "column": "right",
+  "cover_old": "bw/d18_bw.jpg"
+ },
+ {
+  "day": 52,
+  "file": "d52_IMG_5738_reel.mp4",
+  "posted": false,
+  "caption": "The road keeps going after the sky gives up.\n\nColour Field · 18/20\n\nWhere does this road end for you?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
+  "cover": "shelf/d52_IMG_5738_reel.jpg",
+  "planned_date": "2027-02-10",
+  "column": "middle",
+  "set": 20,
+  "cover_old": "covers_col/d52.jpg"
+ },
+ {
+  "day": 11,
+  "file": "bw/d11_bw.mp4",
+  "caption": "A long day, folded into windows.\n\nConcrete & Sky · 4/7\n\nWhich window would be yours?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "posted": false,
+  "cover": "shelf/d11_bw.jpg",
+  "planned_date": "2027-02-13",
+  "set": 21,
+  "column": "right",
+  "cover_old": "bw/d11_bw.jpg"
  },
  {
   "day": 50,
@@ -792,16 +601,257 @@
   "cover_old": "covers_col/d50.jpg"
  },
  {
+  "day": 19,
+  "file": "bw/d19_bw.mp4",
+  "caption": "“The camera is an instrument that teaches people how to see without a camera.” — Dorothea Lange\n\nNight Roads · 5/6\n\nWhat has a camera taught you to see?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "posted": false,
+  "cover": "shelf/d19_bw.jpg",
+  "planned_date": "2027-02-16",
+  "set": 22,
+  "column": "right",
+  "cover_old": "bw/d19_bw.jpg"
+ },
+ {
+  "week": 1,
+  "file": "palette_IMG_0175_grey-dusk_reel.mp4",
+  "planned_date": "2027-02-16",
+  "posted": false,
+  "caption": "One lamp is enough to keep a house awake.\n\nPalette · Grey Dusk · 1/8\n\nWhat colour is your evening?\n\n♪ music: Autumn Tea · ree_raa\n\n#silenceinframes #colorpalette #cinematicphotography #slowcinema #arizona #colourstudy #reels",
+  "image": "palette_IMG_0175_grey-dusk.jpg",
+  "cover": "palette_IMG_0175_grey-dusk.jpg",
+  "song": "Autumn Tea",
+  "dir": "palette",
+  "column": "middle",
+  "set": 22
+ },
+ {
+  "day": 12,
+  "file": "bw/d12_bw.mp4",
+  "caption": "Roofline, last light.\n\nConcrete & Sky · 5/7\n\nDo you like the last light or the first?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "posted": false,
+  "cover": "shelf/d12_bw.jpg",
+  "planned_date": "2027-02-19",
+  "set": 23,
+  "column": "right",
+  "cover_old": "bw/d12_bw.jpg"
+ },
+ {
+  "week": 2,
+  "file": "palette_IMG_0168_blue-tower_reel.mp4",
+  "planned_date": "2027-02-19",
+  "posted": false,
+  "caption": "Steel, sky, and the blue between them.\n\nPalette · Blue Tower · 2/8\n\nWhich colour would you keep?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #colorpalette #cinematicphotography #slowcinema #arizona #colourstudy #reels",
+  "image": "palette_IMG_0168_blue-tower.jpg",
+  "cover": "palette_IMG_0168_blue-tower.jpg",
+  "song": "Empty Architecture",
+  "dir": "palette",
+  "column": "middle",
+  "set": 23
+ },
+ {
+  "day": 20,
+  "file": "bw/d20_bw.mp4",
+  "caption": "The watchtower sleeps.\n\nNight Roads · 6/6\n\nWhat is the watchtower guarding?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "posted": false,
+  "cover": "shelf/d20_bw.jpg",
+  "planned_date": "2027-02-22",
+  "set": 24,
+  "column": "right",
+  "cover_old": "bw/d20_bw.jpg"
+ },
+ {
+  "day": 34,
+  "file": "d34_IMG_5748_reel.mp4",
+  "posted": false,
+  "caption": "Wires carrying the last of the sun.\n\nColour Field · 1/20\n\nWhat message would you send down these wires?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
+  "cover": "covers_col/d34.jpg",
+  "planned_date": "2027-02-22",
+  "column": "middle",
+  "set": 24
+ },
+ {
+  "day": 13,
+  "file": "bw/d13_bw.mp4",
+  "caption": "“Life can only be understood backwards; but it must be lived forwards.” — Søren Kierkegaard\n\nConcrete & Sky · 6/7\n\nWhat do you understand now that you did not before?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "posted": false,
+  "cover": "shelf/d13_bw.jpg",
+  "planned_date": "2027-02-25",
+  "set": 25,
+  "column": "right",
+  "cover_old": "bw/d13_bw.jpg"
+ },
+ {
+  "week": 3,
+  "file": "palette_IMG_5731_rail-lines_reel.mp4",
+  "planned_date": "2027-02-25",
+  "posted": false,
+  "caption": "The tracks remember every train that left.\n\nPalette · Rail Lines · 3/8\n\nWhere would you go from here?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #colorpalette #cinematicphotography #slowcinema #arizona #colourstudy #reels",
+  "image": "palette_IMG_5731_rail-lines.jpg",
+  "cover": "palette_IMG_5731_rail-lines.jpg",
+  "song": "I Became the Road",
+  "dir": "palette",
+  "column": "middle",
+  "set": 25
+ },
+ {
+  "day": 14,
+  "file": "bw/d14_bw.mp4",
+  "caption": "Trees growing in the shadow of glass.\n\nConcrete & Sky · 7/7\n\nWho wins in the end, glass or trees?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #antonioni #cinematic #blackandwhite #desert #filmstill #moodygram #reels",
+  "posted": false,
+  "cover": "shelf/d14_bw.jpg",
+  "planned_date": "2027-02-28",
+  "set": 26,
+  "column": "right",
+  "cover_old": "bw/d14_bw.jpg"
+ },
+ {
+  "day": 7,
+  "file": "d07_IMG_0160_wenders_reel.mp4",
+  "caption": "Palms against the fading heat.\n\nDesert Light · 7/7\n\nDo you love the heat, or the moment it fades?\n\n♪ music: Beneath the Skin · ree_raa\n\n#silenceinframes #sokout #silence #wimwenders #cinematic #americana #desert #filmstill #moodygram #reels",
+  "posted": false,
+  "cover": "covers_col/d07.jpg",
+  "planned_date": "2027-02-28",
+  "column": "middle",
+  "set": 26
+ },
+ {
+  "day": 35,
+  "file": "d35_IMG_5745_reel.mp4",
+  "posted": false,
+  "caption": "Grey afternoon, the city exhales.\n\nColour Field · 2/20\n\nColour or black and white?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
+  "cover": "covers_col/d35.jpg",
+  "planned_date": "needs-partner",
+  "column": "middle",
+  "set": null
+ },
+ {
+  "day": 37,
+  "file": "d37_IMG_5753_reel.mp4",
+  "posted": false,
+  "caption": "The railing keeps us from the water, not from the sky.\n\nColour Field · 4/20\n\nWhat keeps you at a distance?\n\n♪ music: Ocean at Sunset · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
+  "cover": "covers_col/d37.jpg",
+  "planned_date": "needs-partner",
+  "column": "middle",
+  "set": null
+ },
+ {
+  "day": 38,
+  "file": "d38_IMG_5744_reel.mp4",
+  "posted": false,
+  "caption": "Palms waiting for a bus that never comes.\n\nColour Field · 5/20\n\nWhere would you go if it came?\n\n♪ music: Dust on the Cobblestones · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
+  "cover": "covers_col/d38.jpg",
+  "planned_date": "needs-partner",
+  "column": "middle",
+  "set": null
+ },
+ {
+  "day": 39,
+  "file": "d39_IMG_5728_reel.mp4",
+  "posted": false,
+  "caption": "“Friendship is measured not by how long it lasts, but by how freely it keeps reshaping itself within.”\n\nWith Levinas, friendship begins where the “I” lets go of its self-love and receives the other as infinite.\nWith Blanchot, it is a distance without distance: being beside someone who is never fully present.\nWith Derrida, it rests on a “perhaps”: perhaps you, perhaps me, perhaps even now, in each other's absence.\n\nPerhaps this is what makes friendship the only possible shelter from the dogmatism of love.\n\nWho is the friend you still carry in silence?\n\n♪ music: The Weight of Absence · ree_raa\n\n#silenceinframes #sokout #philosophy #friendship #levinas #blanchot #derrida #cinematic #reels",
+  "cover": "covers_col/d39.jpg",
+  "planned_date": "needs-partner",
+  "column": "middle",
+  "set": null
+ },
+ {
+  "day": 40,
+  "file": "d40_IMG_5746_reel.mp4",
+  "posted": false,
+  "caption": "Towers seen from underneath.\n\nColour Field · 6/20\n\nWhich floor would you live on?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
+  "cover": "covers_col/d40.jpg",
+  "planned_date": "needs-partner",
+  "column": "middle",
+  "set": null
+ },
+ {
+  "day": 41,
+  "file": "d41_IMG_5749_reel.mp4",
+  "posted": false,
+  "caption": "The world tilts at sunset.\n\nColour Field · 7/20\n\nDo you drive toward the sun or away from it?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
+  "cover": "covers_col/d41.jpg",
+  "planned_date": "needs-partner",
+  "column": "middle",
+  "set": null
+ },
+ {
+  "week": 4,
+  "file": "palette_IMG_5738_evening-road_reel.mp4",
+  "planned_date": "needs-partner",
+  "posted": false,
+  "caption": "The road turns pink just before it forgets the day.\n\nPalette · Evening Road · 4/8\n\nWhat does your road look like tonight?\n\n♪ music: Ocean at Sunset · ree_raa\n\n#silenceinframes #colorpalette #cinematicphotography #slowcinema #arizona #colourstudy #reels",
+  "image": "palette_IMG_5738_evening-road.jpg",
+  "cover": "palette_IMG_5738_evening-road.jpg",
+  "song": "Ocean at Sunset",
+  "dir": "palette",
+  "column": "middle",
+  "set": null
+ },
+ {
+  "day": 43,
+  "file": "d43_IMG_5742_reel.mp4",
+  "posted": false,
+  "caption": "White on white, and a little blue.\n\nColour Field · 9/20\n\nDo you see the cloud or the building first?\n\n♪ music: Autumn Tea · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
+  "cover": "covers_col/d43.jpg",
+  "planned_date": "needs-partner",
+  "column": "middle",
+  "set": null
+ },
+ {
+  "day": 46,
+  "file": "d46_IMG_5741_reel.mp4",
+  "posted": false,
+  "caption": "A wall holding up the sky.\n\nColour Field · 12/20\n\nWhat would you write on this wall?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
+  "cover": "covers_col/d46.jpg",
+  "planned_date": "needs-partner",
+  "column": "middle",
+  "set": null
+ },
+ {
+  "week": 5,
+  "file": "palette_IMG_5746_grey-towers_reel.mp4",
+  "planned_date": "needs-partner",
+  "posted": false,
+  "caption": "Towers in a fog of their own making.\n\nPalette · Grey Towers · 5/8\n\nIs grey a colour or a mood?\n\n♪ music: The Weight of Absence · ree_raa\n\n#silenceinframes #colorpalette #cinematicphotography #slowcinema #arizona #colourstudy #reels",
+  "image": "palette_IMG_5746_grey-towers.jpg",
+  "cover": "palette_IMG_5746_grey-towers.jpg",
+  "song": "The Weight of Absence",
+  "dir": "palette",
+  "column": "middle",
+  "set": null
+ },
+ {
+  "day": 47,
+  "file": "d47_IMG_5752_reel.mp4",
+  "posted": false,
+  "caption": "The lake burns quietly.\n\nColour Field · 13/20\n\nDo you trust reflections?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
+  "cover": "covers_col/d47.jpg",
+  "planned_date": "needs-partner",
+  "column": "middle",
+  "set": null
+ },
+ {
+  "day": 49,
+  "file": "d49_IMG_5743_reel.mp4",
+  "posted": false,
+  "caption": "A monument nobody stops for.\n\nColour Field · 15/20\n\nWhat do you pass every day without seeing?\n\n♪ music: Empty Architecture · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
+  "cover": "covers_col/d49.jpg",
+  "planned_date": "needs-partner",
+  "column": "middle",
+  "set": null
+ },
+ {
   "week": 6,
   "file": "palette_IMG_5747_city-noon_reel.mp4",
-  "planned_date": "needs-bw-partner",
+  "planned_date": "needs-partner",
   "posted": false,
   "caption": "Noon in the city: warm stone, cold glass.\n\nPalette · City Noon · 6/8\n\nWhich colour feels like home?\n\n♪ music: Dust on the Cobblestones · ree_raa\n\n#silenceinframes #colorpalette #cinematicphotography #slowcinema #arizona #colourstudy #reels",
   "image": "palette_IMG_5747_city-noon.jpg",
   "cover": "palette_IMG_5747_city-noon.jpg",
   "song": "Dust on the Cobblestones",
   "dir": "palette",
-  "column": "middle"
+  "column": "middle",
+  "set": null
  },
  {
   "day": 51,
@@ -809,8 +859,9 @@
   "posted": false,
   "caption": "Steel forest, quiet current.\n\nColour Field · 17/20\n\nDo you find beauty in machines?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
   "cover": "covers_col/d51.jpg",
-  "planned_date": "needs-bw-partner",
-  "column": "middle"
+  "planned_date": "needs-partner",
+  "column": "middle",
+  "set": null
  },
  {
   "day": 53,
@@ -818,8 +869,9 @@
   "posted": false,
   "caption": "Green holding on in a dry land.\n\nColour Field · 19/20\n\nWhat keeps you green?\n\n♪ music: Autumn Tea · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
   "cover": "covers_col/d53.jpg",
-  "planned_date": "needs-bw-partner",
-  "column": "middle"
+  "planned_date": "needs-partner",
+  "column": "middle",
+  "set": null
  },
  {
   "day": 54,
@@ -827,31 +879,67 @@
   "posted": false,
   "caption": "A railing between fire and water.\n\nColour Field · 20/20\n\nWhich side are you on?\n\n♪ music: Dust on the Cobblestones · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
   "cover": "covers_col/d54.jpg",
-  "planned_date": "needs-bw-partner",
-  "column": "middle"
+  "planned_date": "needs-partner",
+  "column": "middle",
+  "set": null
  },
  {
   "week": 7,
   "file": "palette_IMG_0147_night-path_reel.mp4",
-  "planned_date": "needs-bw-partner",
+  "planned_date": "needs-partner",
   "posted": false,
   "caption": "Night has only a few colours, and it uses them slowly.\n\nPalette · Night Path · 7/8\n\nWhich light would you follow?\n\n♪ music: The Unsettling Beauty · ree_raa\n\n#silenceinframes #colorpalette #cinematicphotography #slowcinema #arizona #colourstudy #reels",
   "image": "palette_IMG_0147_night-path.jpg",
   "cover": "palette_IMG_0147_night-path.jpg",
   "song": "The Unsettling Beauty",
   "dir": "palette",
-  "column": "middle"
+  "column": "middle",
+  "set": null
  },
  {
   "week": 8,
   "file": "palette_IMG_0121_last-sun_reel.mp4",
-  "planned_date": "needs-bw-partner",
+  "planned_date": "needs-partner",
   "posted": false,
   "caption": "The last sun, in five colours.\n\nPalette · Last Sun · 8/8\n\nWhat would you call these colours?\n\n♪ music: Ocean at Sunset · ree_raa\n\n#silenceinframes #colorpalette #cinematicphotography #slowcinema #arizona #colourstudy #reels",
   "image": "palette_IMG_0121_last-sun.jpg",
   "cover": "palette_IMG_0121_last-sun.jpg",
   "song": "Ocean at Sunset",
   "dir": "palette",
-  "column": "middle"
+  "column": "middle",
+  "set": null
+ },
+ {
+  "day": "cc1",
+  "dir": "cafe",
+  "file": "cc1.mp4",
+  "cover": "cc1.jpg",
+  "posted": false,
+  "column": "middle",
+  "caption": "an afternoon with no plans.\nthe ashtray waits, too.\n\nCoffee & Cigarettes · 1/3\n\nWhat does an empty afternoon hold?\n\n♪ music: Coffee & Cigarettes · ree_raa\n\n#silenceinframes #sokout #silence #claudesautet #coffee #cafe #cinematic #filmstill #moodygram #slowcinema #reels",
+  "planned_date": "needs-bw-partner",
+  "note": "repeats Two Cups photo; do not schedule"
+ },
+ {
+  "day": "cc2",
+  "dir": "cafe",
+  "file": "cc2.mp4",
+  "cover": "cc2.jpg",
+  "posted": false,
+  "column": "middle",
+  "caption": "two cups.\none of them is getting cold.\n\nCoffee & Cigarettes · 2/3\n\nWho is the second cup for?\n\n♪ music: Coffee & Cigarettes · ree_raa\n\n#silenceinframes #sokout #silence #claudesautet #coffee #cafe #cinematic #filmstill #moodygram #slowcinema #reels",
+  "planned_date": "needs-bw-partner",
+  "note": "repeats Two Cups photo; do not schedule"
+ },
+ {
+  "day": "cc3",
+  "dir": "cafe",
+  "file": "cc3.mp4",
+  "cover": "cc3.jpg",
+  "posted": false,
+  "column": "middle",
+  "caption": "the café closes at midnight.\nwe stay until it doesn't.\n\nCoffee & Cigarettes · 3/3\n\nWhere do you stay until it closes?\n\n♪ music: Coffee & Cigarettes · ree_raa\n\n#silenceinframes #sokout #silence #claudesautet #coffee #cafe #cinematic #filmstill #moodygram #slowcinema #reels",
+  "planned_date": "needs-bw-partner",
+  "note": "repeats Two Cups photo; do not schedule"
  }
 ]
