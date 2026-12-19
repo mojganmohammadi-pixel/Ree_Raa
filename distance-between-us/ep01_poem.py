@@ -29,7 +29,7 @@ C=[
 ]
 INTRO=6.0; OUTRO=5.0
 # photo for each card index range
-PH=[('5854',0,3),('5858',3,5),('5855',5,9),('5856',9,13),('5857',13,18)]
+PH=[('5854',0,3),('5858',3,5),('5855',5,9),('5856',9,13),('5854',13,18)]
 starts=[];t=INTRO
 for l,d in C: starts.append(t); t+=d
 DUR=t+OUTRO
