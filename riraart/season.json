@@ -1,0 +1,142 @@
+[
+ {
+  "n": 1,
+  "src": "/mnt/project-files/IMG_0123.jpeg",
+  "look": "bw",
+  "world": "I \u00b7 THE HUMAN CONDITION",
+  "coord": "LONELINESS",
+  "title": "The Architecture of Loneliness",
+  "lines": [
+   "Loneliness is not always the absence of another.",
+   "Sometimes it is the space between two presences,",
+   "a space no architecture",
+   "is able to fill."
+  ],
+  "out": "/tmp/ra/out/RiraArt_001.jpg",
+  "sound": true
+ },
+ {
+  "n": 2,
+  "src": "/mnt/project-files/IMG_0120.jpeg",
+  "look": "sepia",
+  "world": "IV \u00b7 MATHEMATICS OF BEING",
+  "coord": "TIME",
+  "title": "The Hour That Stays",
+  "lines": [
+   "The sun does not set. It only moves",
+   "to someone else's window.",
+   "Time is not what passes;",
+   "it is what remains with us."
+  ],
+  "out": "/tmp/ra/out/RiraArt_002.jpg",
+  "fy": 0.62
+ },
+ {
+  "n": 3,
+  "src": "/mnt/project-files/IMG_0175.jpeg",
+  "look": "bw",
+  "world": "II \u00b7 GEOGRAPHY OF MEMORY",
+  "coord": "MEMORY",
+  "title": "The Street Remembers",
+  "lines": [
+   "Every city keeps two maps:",
+   "the one we walk,",
+   "and the one that walks in us",
+   "long after we have left."
+  ],
+  "out": "/tmp/ra/out/RiraArt_003.jpg"
+ },
+ {
+  "n": 4,
+  "src": "/mnt/project-files/IMG_0178.jpeg",
+  "look": "bw",
+  "world": "V \u00b7 SOUND OF EXISTENCE",
+  "coord": "SILENCE",
+  "title": "Still Water",
+  "lines": [
+   "Silence is not the end of sound.",
+   "It is the place",
+   "where sound learns",
+   "to listen."
+  ],
+  "out": "/tmp/ra/out/RiraArt_004.jpg",
+  "sound": true
+ },
+ {
+  "n": 5,
+  "src": "/mnt/project-files/IMG_0127.jpeg",
+  "look": "bw",
+  "world": "I \u00b7 THE HUMAN CONDITION",
+  "coord": "ABSENCE",
+  "title": "Where Something Was",
+  "lines": [
+   "Absence has a shape.",
+   "It is drawn exactly",
+   "by what is no longer",
+   "standing there."
+  ],
+  "out": "/tmp/ra/out/RiraArt_005.jpg"
+ },
+ {
+  "n": 6,
+  "src": "/mnt/project-files/IMG_0147.jpeg",
+  "look": "color",
+  "world": "II \u00b7 GEOGRAPHY OF MEMORY",
+  "coord": "MOVEMENT",
+  "title": "A Path Lit from Below",
+  "lines": [
+   "We do not move toward a place.",
+   "We move away from",
+   "the person we were",
+   "a moment ago."
+  ],
+  "out": "/tmp/ra/out/RiraArt_006.jpg",
+  "fy": 0.55
+ },
+ {
+  "n": 7,
+  "src": "/mnt/project-files/IMG_0182.jpeg",
+  "look": "bw",
+  "world": "III \u00b7 CINEMA AS THOUGHT",
+  "coord": "WAITING",
+  "title": "An Afternoon Without Event",
+  "lines": [
+   "Antonioni filmed the minutes",
+   "after the story had left.",
+   "Nothing happens here,",
+   "and that is the film."
+  ],
+  "out": "/tmp/ra/out/RiraArt_007.jpg"
+ },
+ {
+  "n": 8,
+  "src": "/mnt/project-files/IMG_0179.jpeg",
+  "look": "sepia",
+  "world": "IV \u00b7 MATHEMATICS OF BEING",
+  "coord": "RETURN",
+  "title": "The Same Lake, Twice",
+  "lines": [
+   "We never step twice",
+   "into the same moment.",
+   "The lake is the same.",
+   "The one who looks is not."
+  ],
+  "out": "/tmp/ra/out/RiraArt_008.jpg"
+ },
+ {
+  "n": 9,
+  "src": "/mnt/project-files/IMG_0153.jpeg",
+  "look": "color",
+  "world": "I \u00b7 THE HUMAN CONDITION",
+  "coord": "DESIRE",
+  "title": "A Small Fire",
+  "lines": [
+   "Desire is not a flame",
+   "that wants to be seen.",
+   "It is the small warmth",
+   "that keeps the dark awake."
+  ],
+  "out": "/tmp/ra/out/RiraArt_009.jpg",
+  "sound": true
+ }
+]
