@@ -8,7 +8,9 @@ def sans(sz,w='ExtraLight'): return ImageFont.truetype(f'/usr/share/fonts/openty
 PAPER=(236,230,218); INK=(28,26,24); MUTE=(120,112,100)
 rng=np.random.default_rng(7)
 def grade(im,look):
-    im=ImageOps.exif_transpose(im).convert('RGB')
+    im=ImageOps.exif_transpose(im).convert("RGB")
+    g0=np.asarray(im.convert("L"));r=np.where(g0.mean(1)>14)[0];c=np.where(g0.mean(0)>14)[0]
+    if len(r) and len(c): im=im.crop((c[0],r[0],c[-1]+1,r[-1]+1))
     a=np.asarray(im).astype(np.float32)/255
     if look in('bw','sepia'):
         g=a@[0.3,0.59,0.11]; g=np.clip((g-0.5)*1.12+0.5,0,1); g=0.07+g**0.85*0.9

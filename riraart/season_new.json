@@ -1,0 +1,158 @@
+[
+ {
+  "n": 1,
+  "src": "/mnt/user-data/uploads/37f4a23f-IMG_5863.jpeg",
+  "look": "sepia",
+  "world": "I \u00b7 THE HUMAN CONDITION",
+  "coord": "BODY \u00b7 MEMORY",
+  "title": "The Body Remembers",
+  "lines": [
+   "The body keeps what the mind lets go.",
+   "A street, a cold hand, a way of turning:",
+   "we forget the day,",
+   "the skin does not."
+  ],
+  "out": "/tmp/ra/new/RiraArt_001.jpg",
+  "fy": 0.6,
+  "fx": 0.5
+ },
+ {
+  "n": 2,
+  "src": "/mnt/user-data/uploads/736c0198-IMG_5854.jpeg",
+  "look": "color",
+  "world": "II \u00b7 GEOGRAPHY OF MEMORY",
+  "coord": "ABSENCE",
+  "title": "A Geography of Absence",
+  "lines": [
+   "Absence is not empty.",
+   "It has borders, roads and weather,",
+   "and we live inside it",
+   "like a country with no name."
+  ],
+  "out": "/tmp/ra/new/RiraArt_002.jpg",
+  "fx": 0.5,
+  "fy": 0.75
+ },
+ {
+  "n": 3,
+  "src": "/mnt/user-data/uploads/638ab325-IMG_5858.jpeg",
+  "look": "bw",
+  "world": "II \u00b7 GEOGRAPHY OF MEMORY",
+  "coord": "CITY \u00b7 IDENTITY",
+  "title": "The City Inside Me",
+  "lines": [
+   "I left the city long ago.",
+   "It did not leave me.",
+   "Its windows still open",
+   "somewhere behind my eyes."
+  ],
+  "out": "/tmp/ra/new/RiraArt_003.jpg",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "n": 4,
+  "src": "/mnt/user-data/uploads/22bcaf23-IMG_5868.jpeg",
+  "look": "sepia",
+  "world": "IV \u00b7 MATHEMATICS OF BEING",
+  "coord": "TIME",
+  "title": "The Weight of Time",
+  "lines": [
+   "Time is not heavy because it passes.",
+   "It is heavy because",
+   "everything it touched",
+   "stays with us."
+  ],
+  "out": "/tmp/ra/new/RiraArt_004.jpg",
+  "fy": 0.5,
+  "sound": true,
+  "fx": 0.5
+ },
+ {
+  "n": 5,
+  "src": "/mnt/user-data/uploads/7d53ac06-IMG_5866.jpeg",
+  "look": "bw",
+  "world": "III \u00b7 CINEMA AS THOUGHT",
+  "coord": "THE SELF \u00b7 THE OTHER",
+  "title": "Almost Human",
+  "lines": [
+   "The other is never fully there,",
+   "and never fully gone.",
+   "Between us, a distance",
+   "that makes us human."
+  ],
+  "out": "/tmp/ra/new/RiraArt_005.jpg",
+  "fx": 0.5,
+  "fy": 0.6
+ },
+ {
+  "n": 6,
+  "src": "/mnt/user-data/uploads/fd4c22ec-IMG_5864.jpeg",
+  "look": "bw",
+  "world": "IV \u00b7 MATHEMATICS OF BEING",
+  "coord": "DESIRE",
+  "title": "The Geometry of Desire",
+  "lines": [
+   "Desire draws a line",
+   "from what we are",
+   "to what we are missing,",
+   "and calls it a direction."
+  ],
+  "out": "/tmp/ra/new/RiraArt_006.jpg",
+  "sound": true,
+  "fx": 0.5,
+  "fy": 0.6
+ },
+ {
+  "n": 7,
+  "src": "/mnt/user-data/uploads/8e7e2646-IMG_5856.jpeg",
+  "look": "bw",
+  "world": "I \u00b7 THE HUMAN CONDITION",
+  "coord": "LONELINESS",
+  "title": "Nobody's Landscape",
+  "lines": [
+   "A tree that belongs to no one",
+   "belongs a little to the lonely.",
+   "It holds the last light",
+   "and asks for nothing back."
+  ],
+  "out": "/tmp/ra/new/RiraArt_007.jpg",
+  "fx": 0.5,
+  "fy": 0.45
+ },
+ {
+  "n": 8,
+  "src": "/mnt/user-data/uploads/812faa41-IMG_5869.jpeg",
+  "look": "sepia",
+  "world": "IV \u00b7 MATHEMATICS OF BEING",
+  "coord": "BECOMING",
+  "title": "The Art of Becoming",
+  "lines": [
+   "We are not things; we are passages.",
+   "Each step quietly erases",
+   "the one who took",
+   "the step before."
+  ],
+  "out": "/tmp/ra/new/RiraArt_008.jpg",
+  "fy": 0.6,
+  "fx": 0.5
+ },
+ {
+  "n": 9,
+  "src": "/mnt/user-data/uploads/47ec4e04-IMG_5850.jpeg",
+  "look": "color",
+  "world": "V \u00b7 SOUND OF EXISTENCE",
+  "coord": "AN UNFINISHED LIFE",
+  "title": "An Unfinished Life",
+  "lines": [
+   "Nothing here is complete:",
+   "not the evening, not the map,",
+   "not us.",
+   "That is how it stays alive."
+  ],
+  "out": "/tmp/ra/new/RiraArt_009.jpg",
+  "sound": true,
+  "fx": 0.5,
+  "fy": 0.6
+ }
+]
