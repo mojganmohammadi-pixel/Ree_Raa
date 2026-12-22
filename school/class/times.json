@@ -1,0 +1,272 @@
+{
+ "segs": [
+  {
+   "name": "hook",
+   "start": 0.6,
+   "s": [
+    [
+     0.6,
+     1.7805,
+     "Look at this photo."
+    ],
+    [
+     2.2805,
+     3.76575,
+     "Nothing is happening in it."
+    ],
+    [
+     4.26575,
+     6.189708333333333,
+     "And still, it holds you. Why?"
+    ]
+   ],
+   "end": 7.139708333333333
+  },
+  {
+   "name": "title",
+   "start": 7.139708333333333,
+   "s": [
+    [
+     7.139708333333333,
+     8.865916666666667,
+     "Welcome to A School of Looking."
+    ],
+    [
+     9.365916666666667,
+     12.214625,
+     "This is lesson one: how to photograph silence."
+    ],
+    [
+     12.714625,
+     15.822916666666666,
+     "You do not need a special camera. Your phone is enough."
+    ]
+   ],
+   "end": 16.772916666666667
+  },
+  {
+   "name": "close",
+   "start": 16.772916666666667,
+   "s": [
+    [
+     16.772916666666667,
+     18.660916666666665,
+     "First, let us do it the wrong way."
+    ],
+    [
+     19.160916666666665,
+     20.528208333333332,
+     "Here, we are too close."
+    ],
+    [
+     21.028208333333332,
+     23.639041666666667,
+     "A roof. Two arches. A lamp. A tree."
+    ],
+    [
+     24.139041666666667,
+     28.365083333333335,
+     "Every part of the picture is talking, and they are all talking at the same time."
+    ]
+   ],
+   "end": 29.315083333333334
+  },
+  {
+   "name": "back",
+   "start": 29.315083333333334,
+   "s": [
+    [
+     29.315083333333334,
+     30.49125,
+     "Now, step back."
+    ],
+    [
+     30.99125,
+     32.648625,
+     "Let the sky come in, slowly."
+    ],
+    [
+     33.148625,
+     36.074,
+     "The building is still there. But now, it is quiet."
+    ]
+   ],
+   "end": 37.024
+  },
+  {
+   "name": "rule",
+   "start": 37.024,
+   "s": [
+    [
+     37.024,
+     38.033,
+     "Here is the rule."
+    ],
+    [
+     38.533,
+     40.84925,
+     "Two parts empty. One part world."
+    ],
+    [
+     41.34925,
+     45.43579166666667,
+     "Above the line, almost only sky. Below the line, everything else."
+    ],
+    [
+     45.93579166666667,
+     50.755625,
+     "Most phones can show a grid on the camera screen. Turn it on, and let it help you."
+    ]
+   ],
+   "end": 51.705625
+  },
+  {
+   "name": "rest",
+   "start": 51.705625,
+   "s": [
+    [
+     51.705625,
+     53.21895833333333,
+     "But empty is not enough."
+    ],
+    [
+     53.71895833333333,
+     55.889208333333336,
+     "The eye needs one small place to rest."
+    ],
+    [
+     56.389208333333336,
+     58.59429166666666,
+     "In this photo, it is the palm tree."
+    ],
+    [
+     59.09429166666666,
+     61.57320833333333,
+     "Cover it with your finger, and see what you lose."
+    ]
+   ],
+   "end": 62.523208333333336
+  },
+  {
+   "name": "water",
+   "start": 62.523208333333336,
+   "s": [
+    [
+     62.523208333333336,
+     64.62525,
+     "Sky is only one kind of silence."
+    ],
+    [
+     65.12525,
+     68.41945833333334,
+     "Water is another. It repeats the trees, but softly."
+    ]
+   ],
+   "end": 69.36945833333333
+  },
+  {
+   "name": "wall",
+   "start": 69.36945833333333,
+   "s": [
+    [
+     69.36945833333333,
+     70.75308333333334,
+     "A wall can do it too."
+    ],
+    [
+     71.25308333333334,
+     75.70795833333334,
+     "The stones fill half of the frame, and the mountains stay small, and far away."
+    ]
+   ],
+   "end": 76.65795833333334
+  },
+  {
+   "name": "mistake",
+   "start": 76.65795833333334,
+   "s": [
+    [
+     76.65795833333334,
+     78.241875,
+     "There is one common mistake."
+    ],
+    [
+     78.741875,
+     83.055,
+     "We try to fill the empty part. We wait for a bird, a car, a person."
+    ],
+    [
+     83.555,
+     84.81675,
+     "Let it stay empty."
+    ],
+    [
+     85.31675,
+     88.92620833333334,
+     "The empty part is not missing something. It is the subject."
+    ]
+   ],
+   "end": 89.87620833333334
+  },
+  {
+   "name": "exercise",
+   "start": 89.87620833333334,
+   "s": [
+    [
+     89.87620833333334,
+     91.817875,
+     "Now, your exercise for today."
+    ],
+    [
+     92.317875,
+     94.67079166666667,
+     "One. Find a sky, a wall, or water."
+    ],
+    [
+     95.17079166666667,
+     97.437125,
+     "Two. Fill two thirds of your frame with it."
+    ],
+    [
+     97.937125,
+     99.680375,
+     "Three. Keep one small thing."
+    ],
+    [
+     100.180375,
+     102.86825,
+     "Then breathe once, and take only one photo."
+    ]
+   ],
+   "end": 103.81825
+  },
+  {
+   "name": "end",
+   "start": 103.81825,
+   "s": [
+    [
+     103.81825,
+     107.00583333333333,
+     "Tonight, look at your photo again, and ask one question."
+    ],
+    [
+     107.50583333333333,
+     108.6695,
+     "What did I leave out?"
+    ],
+    [
+     109.1695,
+     110.71529166666667,
+     "That is where the silence is."
+    ],
+    [
+     111.21529166666667,
+     113.65941666666667,
+     "Thank you for looking. See you in lesson two."
+    ]
+   ],
+   "end": 114.60941666666666
+  }
+ ],
+ "dur": 115.80941666666666
+}
