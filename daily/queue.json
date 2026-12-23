@@ -203,7 +203,9 @@
   "posted": false,
   "series": "On Living",
   "planned_date": "2026-12-24",
-  "set": 4
+  "set": 4,
+  "hold_once": true,
+  "hold_reason": "Dec 23 extra Notes 20 post shifted grid by 1; Dec 24 set posts only middle + Notes"
  },
  {
   "day": "tc3",
