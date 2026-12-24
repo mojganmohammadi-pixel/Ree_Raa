@@ -1,0 +1,23 @@
+# (scene key, [ (kind, text) ]) ; pause numbers are seconds of music only
+SC=[
+("beam",[0.4,"Can a film think?",1.0,"Not the director. Not the person in the seat.","The film itself. The light, the cut, the silence.",1.2]),
+("title",[8.0]),
+("class",[1.0,"In November 1981, in a classroom just outside Paris, a philosopher began to talk about films.","His name was Gilles Deleuze. He was fifty-six years old.","Week after week, for almost four years, he came back to cinema.",1.2]),
+("books",[0.8,"Then came two books. The Movement-Image, in 1983. The Time-Image, in 1985.","They are not a history of cinema. He does not rank films, or explain them.","He asks something else. What did cinema discover, that philosophy did not know?",1.2]),
+("train",[1.0,"In December 1895, in the basement of a café in Paris, people paid one franc to see something new.","Not a painting. Not a photograph. The world itself, moving, on a wall.",0.5,"A machine had learned to show movement. Nobody had drawn it. Nobody had described it.",1.4]),
+("cave",[1.0,"Philosophy was always afraid of images.","In Plato's cave, prisoners watch shadows on a wall, and believe the shadows are the world.","To think, they must leave the cave, and walk toward the sun.",1.0]),
+("cinema",[1.0,"Twenty-three centuries later, we built the cave again.","We bought tickets. We sat in the dark, facing the wall.","And something unexpected happened.",0.6,"In the dark, we began to think.",2.0]),
+("four",[0.8,"Deleuze's answer is simple, and strange.","A philosopher thinks with concepts.","A painter thinks with lines and colours.","A musician thinks with sounds.","And a filmmaker thinks with movement, and with time.",1.2]),
+("q1",[1.0,"In 1987, he told a room of film students:",0.3,"A creator only does what he or she absolutely needs to do.",2.2]),
+("nottalk",[1.0,"This does not mean a film where people talk about philosophy.","Characters can speak about death for two hours, and the film can think nothing at all.","Another film shows a wall, a window, an evening sky.",0.5,"And something in us has to stop, and begin again.",1.6]),
+("encounter",[0.8,"Fifteen years before his books on cinema, Deleuze had already written:",0.3,"Something in the world forces us to think.",1.6,"Not something we recognise. Something we meet.","A real thought begins like that, with an encounter. A film can be this encounter.",1.6]),
+("cliche",[0.8,"But most images do not think.","We see thousands of them every day. They sell. They explain. They hurry.","Deleuze calls them clichés. A cliché is an image that shows us only what we already know.",0.8,"Then, sometimes, a film makes a hole in the cliché.","For a few seconds we see the thing itself. Too beautiful, or too terrible, to be used for anything.",2.6]),
+("ecl1",[1.0,"Take one example. The end of L'Eclisse, by Michelangelo Antonioni.","Two lovers promise to meet that evening, at a street corner.","Evening comes. He does not arrive. She does not arrive.",0.6,"But the camera does.",1.0]),
+("ecl2",[1.0,"For several minutes, it looks at the place where they are not.",0.5,"A fence.",0.9,"Some water.",0.9,"A building.",0.9,"A lamp.",1.0,"Nobody says the word absence.","The film thinks it, with a street.",2.4]),
+("vase",[1.2,"Or take Late Spring, by Yasujiro Ozu.","A daughter lies awake near her father. Soon she will marry, and leave him.","She smiles. Then we see a vase, in the dark room.","Then we see her again, and she is close to tears.",0.6,"The vase does nothing. It stays, while everything changes.","For Deleuze, this is time itself.",2.2]),
+("brain",[1.0,"So where does a film happen? On the wall, or in us?","Deleuze answered in five words. The brain is the screen.",0.8,"A film does not only show us a path. It opens one, inside us.","From one image to another. From one thought to a thought we never had.",1.2]),
+("q2",[0.8,"Cinema not only puts movement in the image. It also puts movement in the mind.",2.4]),
+("map",[0.8,"In this series, we will follow him, step by step.","First, the image that moves. Then, the face.","Then the moment when people in films stop acting, and begin to look.","Then the crystal, where the present and the past shine together.","And at the end, one question. How can we believe in this world again?",1.2]),
+("exercise",[1.0,"Before the next part, try one thing.","Take a film you love. Watch one minute of it, without sound.","Do not ask what it means.",0.4,"Ask what it is thinking.",2.4]),
+("end",[12.0]),
+]
