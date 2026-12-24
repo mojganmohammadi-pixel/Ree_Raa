@@ -70,10 +70,11 @@
    "Wim Wenders",
    "film analysis"
   ],
-  "uploaded": false,
-  "video_id": null,
+  "uploaded": true,
+  "video_id": "qYdkvjmOrxE",
   "planned_date": "2026-12-24",
-  "n": 4
+  "n": 4,
+  "uploaded_at": "2026-12-24T08:13:00Z"
  },
  {
   "video_url": "https://raw.githubusercontent.com/mojganmohammadi-pixel/Ree_Raa/claude/project-thread-l6on6c/shorts/notes04_bertolucci.mp4",
