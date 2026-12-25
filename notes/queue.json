@@ -33,6 +33,14 @@
   "posted_at": "2026-12-25T00:22Z"
  },
  {
+  "n": 24,
+  "title": "Eastwood farewell",
+  "planned_date": "2026-12-25",
+  "approved": false,
+  "posted": false,
+  "note": "Extra set Dec 25 5:20 PM posted by the City Remembers thread (not this task). approved=false so the scheduled task never posts it; mark posted after it is live."
+ },
+ {
   "n": 21,
   "video_url": "https://raw.githubusercontent.com/mojganmohammadi-pixel/Ree_Raa/ea19891cf540bdd3a4b3898f44df1da5edb906e9/film-notes/nc21_bergman_question.mp4",
   "caption": "Why does Bergman stay so long on a face?\n\nBecause for him, the human face is the true landscape of cinema. With his cinematographer Sven Nykvist, light falls slowly, almost softly, on the skin. In Persona (1966), an actress stops speaking, and her face must say everything. The longer we look, the less we are sure who we are looking at.\n\nA close-up is not a detail. It is a question.\n\nAnd you? What does your face say when you say nothing?\n\nNotes on Cinema · Ingmar Bergman\nVoice: a reading of my notes · ♪ music: Erosion of Silence · ree_raa\nFilm stills belong to their owners; shared here for commentary.\n\n#ingmarbergman #persona #svennykvist #closeup #livullmann #bibiandersson #filmanalysis #notesoncinema #silenceinframes",
@@ -41,20 +49,12 @@
   "planned_date": "2026-12-27"
  },
  {
-  "n": 15,
-  "video_url": "https://raw.githubusercontent.com/mojganmohammadi-pixel/Ree_Raa/a24db917/film-notes/nc15_out_of_season.mp4",
-  "caption": "Notes on Cinema · 15 — Out of Season (Hors-saison), Stéphane Brizé, 2023\n\nSometimes people meet at the wrong time: too late to build something new, too early to forget the past.\n\nMathieu, an actor in a personal and professional crisis, retreats to a quiet seaside town. There he meets Alice, a woman who was once part of his life.\n\nThe film does not show love as a big, loud event. It stays with small moments: pauses, glances, silences, words left unsaid, memories still alive in the body. You can feel a trace of In the Mood for Love and the Before trilogy, in a language all its own. The music, variations on a simple whistled melody, explains nothing; it only keeps a memory alive.\n\nDo we ever really pass beyond each other, or do we only learn to live with each other's absence?\n\nWith Guillaume Canet and Alba Rohrwacher. France, 2023.\n♪ music: Plage, Des gens comme moi · Vincent Delerm (from the film)\nFilm images and music belong to their owners; shared here for commentary.\n\n#horssaison #outofseason #stephanebrize #albarohrwacher #guillaumecanet #frenchcinema #notesoncinema #cinephile #silenceinframes",
-  "approved": true,
-  "posted": false,
-  "planned_date": "2026-12-30"
- },
- {
   "n": 16,
   "video_url": "https://raw.githubusercontent.com/mojganmohammadi-pixel/Ree_Raa/b23f6fd5205d6738830c3d35a8465f01e1651e7d/film-notes/nc16_red_desert_ea.mp4",
   "caption": "Notes on Cinema · 16\nRed Desert (Il deserto rosso) · Michelangelo Antonioni · 1964\nWhen the world no longer speaks to the body\n\nRed Desert cannot be understood only by following its story. The real event happens in the distance between a person and the world: in colours, sounds, spaces, movements, even in the way a body stands.\n\nGiuliana (Monica Vitti) lives in a world where everything seems in place. Factories work, machines move, people talk. But she cannot live in it with certainty. Her surroundings press on her body and take away her calm. Is her anxiety only inside her, or does the world help to make it?\n\nFor Merleau-Ponty, the body is how we are present in the world, before any thought. In Antonioni's first colour feature, colour is not decoration but a state of perception. The factories seem to know what to do; the people no longer know how to live. A desert can be made of factories too: everything built, nothing home.\n\nSometimes the world is not sick. Our body can no longer understand its language.\n\nFurther reading: Merleau-Ponty, Phenomenology of Perception (1945) · Bergson, Time and Free Will (1889) · Deleuze, Cinema 2 (1985) · Foucault, Discipline and Punish (1975) · Levinas, Totality and Infinity (1961). These are philosophical readings of the film, not claims about Antonioni's influences.\n\n♪ music: Empty Architecture · ree_raa\nFilm stills belong to their owners; shared here for commentary.\n\n#antonioni #reddesert #ildesertorosso #monicavitti #merleauponty #philosophyoffilm #italiancinema #notesoncinema #silenceinframes",
   "approved": true,
   "posted": false,
-  "planned_date": "2027-01-02"
+  "planned_date": "2026-12-30"
  },
  {
   "n": 17,
@@ -62,12 +62,20 @@
   "caption": "Notes on Cinema · 17\nManchester by the Sea · Kenneth Lonergan · 2016\nA geography of loss: when a person cannot return to life\n\nThis is a film about a man to whom something happened, long ago. Time has passed, but for him the past is not over.\n\nLee Chandler does not really live in the past. The past lives in his body. And perhaps this difference is the key to the world of the film.\n\n\"I can't beat it.\" (Lee Chandler)\n\nWith Casey Affleck, Michelle Williams and Lucas Hedges.\nVoice: a reading of my notes · ♪ music: Memory at the Water's Edge · ree_raa\nFilm stills belong to their owners; shared here for commentary.\n\n#manchesterbythesea #kennethlonergan #caseyaffleck #michellewilliams #grief #filmanalysis #notesoncinema #cinephile #silenceinframes",
   "approved": true,
   "posted": false,
-  "planned_date": "2027-01-05"
+  "planned_date": "2027-01-02"
  },
  {
   "n": 18,
   "video_url": "https://raw.githubusercontent.com/mojganmohammadi-pixel/Ree_Raa/30dd4404b1588ef6e7102e5c0bad3656236e8f27/film-notes/nc18_art_of_silence_voice.mp4",
   "caption": "Notes on Cinema · 18\nThe art of silence in cinema\n\nFive films, five silences.\nPersona (Ingmar Bergman, 1966): an actress stops speaking, and her silence becomes louder than any dialogue.\nNuri Bilge Ceylan: silence is not the absence of words. It is a language.\nRed Desert (Michelangelo Antonioni, 1964): the world itself has gone quiet; it no longer speaks to the body.\nOut of Season (Stéphane Brizé, 2023): love lives in pauses, glances, and the words two people never say.\nManchester by the Sea (Kenneth Lonergan, 2016): a man cannot say his grief. His silence says it for him.\n\nSilence is not empty. It is where we finally listen.\n\nWhich film taught you to listen to silence?\n\nVoice: a reading of my notes · ♪ music: Erosion of Silence · ree_raa\nFilm stills belong to their owners; shared here for commentary.\n\n#artofsilence #slowcinema #bergman #persona #nuribilgeceylan #antonioni #manchesterbythesea #notesoncinema #silenceinframes",
+  "approved": true,
+  "posted": false,
+  "planned_date": "2027-01-05"
+ },
+ {
+  "n": 15,
+  "video_url": "https://raw.githubusercontent.com/mojganmohammadi-pixel/Ree_Raa/a24db917/film-notes/nc15_out_of_season.mp4",
+  "caption": "Notes on Cinema · 15 — Out of Season (Hors-saison), Stéphane Brizé, 2023\n\nSometimes people meet at the wrong time: too late to build something new, too early to forget the past.\n\nMathieu, an actor in a personal and professional crisis, retreats to a quiet seaside town. There he meets Alice, a woman who was once part of his life.\n\nThe film does not show love as a big, loud event. It stays with small moments: pauses, glances, silences, words left unsaid, memories still alive in the body. You can feel a trace of In the Mood for Love and the Before trilogy, in a language all its own. The music, variations on a simple whistled melody, explains nothing; it only keeps a memory alive.\n\nDo we ever really pass beyond each other, or do we only learn to live with each other's absence?\n\nWith Guillaume Canet and Alba Rohrwacher. France, 2023.\n♪ music: Plage, Des gens comme moi · Vincent Delerm (from the film)\nFilm images and music belong to their owners; shared here for commentary.\n\n#horssaison #outofseason #stephanebrize #albarohrwacher #guillaumecanet #frenchcinema #notesoncinema #cinephile #silenceinframes",
   "approved": true,
   "posted": false,
   "planned_date": "2027-01-08"
