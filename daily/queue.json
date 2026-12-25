@@ -203,21 +203,21 @@
   "posted": false,
   "series": "On Living",
   "planned_date": "2026-12-24",
-  "set": 4,
-  "hold_once": true,
-  "hold_reason": "Dec 23 extra Notes 20 post shifted grid by 1; Dec 24 set posts only middle + Notes"
+  "set": 4
  },
  {
   "day": "tc3",
   "dir": "cafe",
   "file": "tc03.mp4",
   "cover": "shelf/tc03.jpg",
-  "posted": false,
+  "posted": true,
   "column": "middle",
   "caption": "she quit smoking\nthe day he left.\nthe smoke stayed a little longer.\n\nTwo Cups · episode 3/6 — the smoke\n\nWhat stays after someone leaves?\n\n♪ music: Coffee & Cigarettes · ree_raa\n\n#silenceinframes #sokout #silence #claudesautet #coffee #cafe #cinematic #filmstill #moodygram #slowcinema #reels",
   "planned_date": "2026-12-24",
   "set": 4,
-  "cover_old": "tc03.jpg"
+  "cover_old": "tc03.jpg",
+  "media_id": "18037100510911385",
+  "posted_at": "2026-12-25T00:22Z"
  },
  {
   "day": "tfo",
