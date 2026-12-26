@@ -233,6 +233,15 @@
  },
  {
   "column": "middle",
+  "file": null,
+  "title": "The Only Light",
+  "manual": true,
+  "posted": false,
+  "planned_date": "manual-by-person-Dec-27",
+  "note": "Person posts this by hand on Dec 27 (with C'est la vie in the app). Placeholder makes the scheduled task skip; the layout thread posts the right Reel at 5:20 PM and Notes 21 after this is live, then marks this posted."
+ },
+ {
+  "column": "middle",
   "dir": "on-living",
   "file": "On-Living_03_Waiting.mp4",
   "cover": "shelf/ol03.jpg",
