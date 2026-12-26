@@ -108,10 +108,11 @@
    "Godard",
    "Deleuze"
   ],
-  "uploaded": false,
-  "video_id": null,
+  "uploaded": true,
+  "video_id": "WDZ_xiuDcAc",
   "planned_date": "2026-12-26",
-  "n": 6
+  "n": 6,
+  "uploaded_at": "2026-12-26T08:13:00Z"
  },
  {
   "video_url": "https://raw.githubusercontent.com/mojganmohammadi-pixel/Ree_Raa/claude/project-thread-l6on6c/shorts/notes06_bela_tarr.mp4",
