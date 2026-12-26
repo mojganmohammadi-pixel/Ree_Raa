@@ -95,5 +95,15 @@
   "approved": true,
   "posted": false,
   "planned_date": "2027-01-14"
+ },
+ {
+  "n": 25,
+  "title": "Winter's Tale",
+  "planned_date": "2027-01-17",
+  "video_url": "https://raw.githubusercontent.com/mojganmohammadi-pixel/Ree_Raa/50b1fdba/notes/nc25_winters_tale.mp4",
+  "caption": null,
+  "approved": false,
+  "posted": false,
+  "note": "Person said yes Dec 26. Waiting for final caption (no poem author named yet); set approved=true once caption is filled."
  }
 ]
