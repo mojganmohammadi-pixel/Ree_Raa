@@ -37,8 +37,10 @@
   "title": "Eastwood farewell",
   "planned_date": "2026-12-25",
   "approved": false,
-  "posted": false,
-  "note": "Extra set Dec 25 5:20 PM posted by the City Remembers thread (not this task). approved=false so the scheduled task never posts it; mark posted after it is live."
+  "posted": true,
+  "note": "Extra set Dec 25 5:20 PM posted by the City Remembers thread (not this task). approved=false so the scheduled task never posts it; mark posted after it is live.",
+  "media_id": "18497140234119047",
+  "posted_at": "2026-12-26T00:28Z"
  },
  {
   "n": 21,
