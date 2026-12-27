@@ -107,5 +107,35 @@
   "approved": false,
   "posted": false,
   "note": "Person said yes Dec 26. Waiting for final caption (no poem author named yet); set approved=true once caption is filled."
+ },
+ {
+  "n": 26,
+  "video_url": "https://raw.githubusercontent.com/mojganmohammadi-pixel/Ree_Raa/562bef5bcdb16f92ddf7e649ee028dce29c2e1bd/film-notes/nc26_anatolia.mp4",
+  "caption": null,
+  "approved": false,
+  "posted": true,
+  "planned_date": "posted-manually-2026-12-27",
+  "media_id": "17989014981136769",
+  "note": "Ceylan row posted by hand 21:21Z Dec 27, outside the sets (one full row)"
+ },
+ {
+  "n": 27,
+  "video_url": "https://raw.githubusercontent.com/mojganmohammadi-pixel/Ree_Raa/562bef5bcdb16f92ddf7e649ee028dce29c2e1bd/film-notes/nc27_ceylan_moods.mp4",
+  "caption": null,
+  "approved": false,
+  "posted": true,
+  "planned_date": "posted-manually-2026-12-27",
+  "media_id": "17913467853672778",
+  "note": "Ceylan row posted by hand 21:23Z Dec 27, outside the sets (one full row)"
+ },
+ {
+  "n": 28,
+  "video_url": "https://raw.githubusercontent.com/mojganmohammadi-pixel/Ree_Raa/562bef5bcdb16f92ddf7e649ee028dce29c2e1bd/film-notes/nc28_dry_grasses.mp4",
+  "caption": null,
+  "approved": false,
+  "posted": true,
+  "planned_date": "posted-manually-2026-12-27",
+  "media_id": "18117793661197660",
+  "note": "Ceylan row posted by hand 21:23Z Dec 27, outside the sets (one full row)"
  }
 ]
