@@ -328,37 +328,13 @@
  },
  {
   "column": "right",
-  "dir": "on-living",
-  "file": "On-Living_10_Disappearing.mp4",
-  "cover": "shelf/ol10.jpg",
-  "caption": "One more step, and the light takes you.\n\nOn Living · Disappearing\nTo disappear is to become the landscape.\n\nWhere would you like to disappear for a while?\n\n♪ music: Lumière dans la pénombre · ree_raa\n\n#silenceinframes #onliving #philosophy #slowliving #cinematic #filmmood #poetry #reels",
-  "posted": false,
-  "series": "On Living",
-  "planned_date": "2027-01-11",
-  "set": null,
-  "row_idea": true
- },
- {
-  "column": "middle",
-  "dir": "on-living",
-  "file": "On-Living_06_Forgetting.mp4",
-  "cover": "shelf/ol06.jpg",
-  "caption": "The city goes soft at the edges.\n\nOn Living · Forgetting\nForgetting is how the heart makes room.\n\nWhat would you let the city forget?\n\n♪ music: Lumière dans la pénombre · ree_raa\n\n#silenceinframes #onliving #philosophy #slowliving #cinematic #filmmood #poetry #reels",
-  "posted": false,
-  "series": "On Living",
-  "planned_date": "2027-01-11",
-  "set": null,
-  "row_idea": true
- },
- {
-  "column": "right",
   "dir": "rows",
   "file": "acc_right.mp4",
   "cover": "shelf/acc_right.jpg",
   "caption": "Dust, stone, a hard sun.\nAnd still, something holy.\n\nAfter Accattone · i\nPasolini filmed the poorest streets of Rome as if they were sacred.\n\nWhere have you seen something holy in a poor place?\n\n♪ original music for this film\n\n#silenceinframes #minimalism #pasolini #accattone #slowcinema #blackandwhite",
   "posted": false,
   "series": "After the film",
-  "planned_date": "2027-01-14",
+  "planned_date": "2027-01-11",
   "set": null,
   "note": "made Dec 27; waiting for Reeraa to see it",
   "row_idea": true
@@ -371,9 +347,37 @@
   "caption": "The street is still here. You are not.\n\nOn Living · Losing\nLoss has the shape of an empty place.\n\nWhat shape does your absence take?\n\n♪ music: Lumière dans la pénombre · ree_raa\n\n#silenceinframes #onliving #philosophy #slowliving #cinematic #filmmood #poetry #reels",
   "posted": false,
   "series": "On Living",
-  "planned_date": "2027-01-14",
+  "planned_date": "2027-01-11",
   "set": null,
   "row_idea": true
+ },
+ {
+  "column": "right",
+  "dir": "on-living",
+  "file": "On-Living_10_Disappearing.mp4",
+  "cover": "shelf/ol10.jpg",
+  "caption": "One more step, and the light takes you.\n\nOn Living · Disappearing\nTo disappear is to become the landscape.\n\nWhere would you like to disappear for a while?\n\n♪ music: Lumière dans la pénombre · ree_raa\n\n#silenceinframes #onliving #philosophy #slowliving #cinematic #filmmood #poetry #reels",
+  "posted": false,
+  "series": "On Living",
+  "planned_date": "waits-for-matching-film",
+  "set": null,
+  "row_idea": true,
+  "planned_date_before": "2027-01-11",
+  "note": "film moved to Dec 29 (Reeraa: post all film-sound Reels); wait for a new film"
+ },
+ {
+  "column": "middle",
+  "dir": "on-living",
+  "file": "On-Living_06_Forgetting.mp4",
+  "cover": "shelf/ol06.jpg",
+  "caption": "The city goes soft at the edges.\n\nOn Living · Forgetting\nForgetting is how the heart makes room.\n\nWhat would you let the city forget?\n\n♪ music: Lumière dans la pénombre · ree_raa\n\n#silenceinframes #onliving #philosophy #slowliving #cinematic #filmmood #poetry #reels",
+  "posted": false,
+  "series": "On Living",
+  "planned_date": "waits-for-matching-film",
+  "set": null,
+  "row_idea": true,
+  "planned_date_before": "2027-01-11",
+  "note": "film moved to Dec 29 (Reeraa: post all film-sound Reels); wait for a new film"
  },
  {
   "column": "right",
@@ -383,9 +387,11 @@
   "caption": "What if the question is enough?\n\nWhich question stays with you?\n\n♪ original music for this film\n\n#silenceinframes #philosophy #silence #minimalism #slowcinema",
   "posted": false,
   "series": "Questions",
-  "planned_date": "2027-01-17",
+  "planned_date": "waits-for-matching-film",
   "set": null,
-  "row_idea": true
+  "row_idea": true,
+  "planned_date_before": "2027-01-17",
+  "note": "film moved to Dec 29 (Reeraa: post all film-sound Reels); wait for a new film"
  },
  {
   "column": "middle",
@@ -395,9 +401,11 @@
   "caption": "The same road. You are not the same.\n\nOn Living · Returning\nEvery return is a first time.\n\nWhat did you find when you came back?\n\n♪ music: Lumière dans la pénombre · ree_raa\n\n#silenceinframes #onliving #philosophy #slowliving #cinematic #filmmood #poetry #reels",
   "posted": false,
   "series": "On Living",
-  "planned_date": "2027-01-17",
+  "planned_date": "waits-for-matching-film",
   "set": null,
-  "row_idea": true
+  "row_idea": true,
+  "planned_date_before": "2027-01-17",
+  "note": "film moved to Dec 29 (Reeraa: post all film-sound Reels); wait for a new film"
  },
  {
   "column": "right",
@@ -407,11 +415,11 @@
   "caption": "Who is looking, when you look?\n\nTwo eyes, one world. Who puts them together?\n\n♪ original music for this film\n\n#silenceinframes #philosophy #perception #minimalism #slowcinema",
   "posted": false,
   "series": "Questions",
-  "planned_date": "2027-01-20",
+  "planned_date": "waits-for-matching-film",
   "set": null,
-  "planned_date_before": "2027-01-23",
+  "planned_date_before": "2027-01-20",
   "row_idea": true,
-  "note": "Wenders row (Notes 14b); restyle to framed look before posting"
+  "note": "film moved to Dec 29 (Reeraa: post all film-sound Reels); wait for a new film"
  },
  {
   "day": 45,
@@ -419,13 +427,13 @@
   "posted": false,
   "caption": "The desert passing at sixty miles an hour.\n\nColour Field · 11/20\n\nWhat do you think about on long drives?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
   "cover": "shelf/d45_IMG_5725_reel.jpg",
-  "planned_date": "2027-01-20",
+  "planned_date": "waits-for-matching-film",
   "column": "middle",
   "set": null,
   "cover_old": "covers_col/d45.jpg",
-  "planned_date_before": "2027-02-19",
+  "planned_date_before": "2027-01-20",
   "row_idea": true,
-  "note": "Wenders row (Notes 14b); restyle to framed look before posting"
+  "note": "film moved to Dec 29 (Reeraa: post all film-sound Reels); wait for a new film"
  },
  {
   "column": "right",
