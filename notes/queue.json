@@ -47,8 +47,10 @@
   "video_url": "https://raw.githubusercontent.com/mojganmohammadi-pixel/Ree_Raa/ea19891cf540bdd3a4b3898f44df1da5edb906e9/film-notes/nc21_bergman_question.mp4",
   "caption": "Why does Bergman stay so long on a face?\n\nBecause for him, the human face is the true landscape of cinema. With his cinematographer Sven Nykvist, light falls slowly, almost softly, on the skin. In Persona (1966), an actress stops speaking, and her face must say everything. The longer we look, the less we are sure who we are looking at.\n\nA close-up is not a detail. It is a question.\n\nAnd you? What does your face say when you say nothing?\n\nNotes on Cinema · Ingmar Bergman\nVoice: a reading of my notes · ♪ music: Erosion of Silence · ree_raa\nFilm stills belong to their owners; shared here for commentary.\n\n#ingmarbergman #persona #svennykvist #closeup #livullmann #bibiandersson #filmanalysis #notesoncinema #silenceinframes",
   "approved": true,
-  "posted": false,
-  "planned_date": "2026-12-27"
+  "posted": true,
+  "planned_date": "2026-12-27",
+  "media_id": "18658228126059979",
+  "posted_at": "2026-12-28T15:35Z"
  },
  {
   "n": 16,
@@ -146,5 +148,15 @@
   "posted": false,
   "planned_date": "2027-01-20",
   "note": "Wenders with the film's own sound, new opening; Reeraa said yes Dec 28. File + caption coming from the film-analysis thread; set approved=true when they arrive."
+ },
+ {
+  "n": "27c",
+  "video_url": "https://raw.githubusercontent.com/mojganmohammadi-pixel/Ree_Raa/358e0931b5a6c0e291223da739032cac00796619/rows/moods_own.mp4",
+  "caption": null,
+  "approved": false,
+  "posted": true,
+  "planned_date": "posted-manually-2026-12-28",
+  "media_id": "18664413994010721",
+  "note": "Moods own version (no Ceylan name), replaces 18122672147023585 after Reeraa archives it and drags this into the Ceylan wall"
  }
 ]
