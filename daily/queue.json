@@ -402,6 +402,34 @@
  {
   "column": "right",
   "dir": "minimal",
+  "file": "q04.mp4",
+  "cover": "shelf/q04.jpg",
+  "caption": "Who is looking, when you look?\n\nTwo eyes, one world. Who puts them together?\n\n♪ original music for this film\n\n#silenceinframes #philosophy #perception #minimalism #slowcinema",
+  "posted": false,
+  "series": "Questions",
+  "planned_date": "2027-01-20",
+  "set": null,
+  "planned_date_before": "2027-01-23",
+  "row_idea": true,
+  "note": "Wenders row (Notes 14b); restyle to framed look before posting"
+ },
+ {
+  "day": 45,
+  "file": "d45_IMG_5725_reel.mp4",
+  "posted": false,
+  "caption": "The desert passing at sixty miles an hour.\n\nColour Field · 11/20\n\nWhat do you think about on long drives?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
+  "cover": "shelf/d45_IMG_5725_reel.jpg",
+  "planned_date": "2027-01-20",
+  "column": "middle",
+  "set": null,
+  "cover_old": "covers_col/d45.jpg",
+  "planned_date_before": "2027-02-19",
+  "row_idea": true,
+  "note": "Wenders row (Notes 14b); restyle to framed look before posting"
+ },
+ {
+  "column": "right",
+  "dir": "minimal",
   "file": "q01.mp4",
   "cover": "shelf/q01.jpg",
   "caption": "This is water, holding a tree.\nAnd this is you, holding both.\n\nHolding\nWhat are you holding right now?\n\n♪ original music for this film\n\n#silenceinframes #minimalism #philosophy #slowcinema #blackandwhite",
@@ -509,18 +537,6 @@
   "set": null,
   "cover_old": "tc05.jpg",
   "planned_date_before": "2027-01-20"
- },
- {
-  "column": "right",
-  "dir": "minimal",
-  "file": "q04.mp4",
-  "cover": "shelf/q04.jpg",
-  "caption": "Who is looking, when you look?\n\nTwo eyes, one world. Who puts them together?\n\n♪ original music for this film\n\n#silenceinframes #philosophy #perception #minimalism #slowcinema",
-  "posted": false,
-  "series": "Questions",
-  "planned_date": "waits-for-matching-film",
-  "set": null,
-  "planned_date_before": "2027-01-23"
  },
  {
   "column": "right",
@@ -707,18 +723,6 @@
   "series": "Questions",
   "planned_date": "waits-for-matching-film",
   "set": null,
-  "planned_date_before": "2027-02-19"
- },
- {
-  "day": 45,
-  "file": "d45_IMG_5725_reel.mp4",
-  "posted": false,
-  "caption": "The desert passing at sixty miles an hour.\n\nColour Field · 11/20\n\nWhat do you think about on long drives?\n\n♪ music: I Became the Road · ree_raa\n\n#silenceinframes #sokout #silence #arizona #desert #cinematic #filmstill #moodygram #colourfield #reels",
-  "cover": "shelf/d45_IMG_5725_reel.jpg",
-  "planned_date": "waits-for-matching-film",
-  "column": "middle",
-  "set": null,
-  "cover_old": "covers_col/d45.jpg",
   "planned_date_before": "2027-02-19"
  },
  {
