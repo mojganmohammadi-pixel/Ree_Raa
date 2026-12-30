@@ -18,7 +18,7 @@ def text(im,items):
     return im
 a=src('0121',.5,.40,1)
 x=np.asarray(a.filter(ImageFilter.GaussianBlur(.7))).astype(float)/255
-l=x@np.array([.5,.45,.05]); l=np.asarray(Image.fromarray((l*255).astype('float32')).filter(ImageFilter.GaussianBlur(1.6)))/255*(l<.12)+l*(l>=.12); l=np.clip(l/np.percentile(l,99.7),0,1)**.8
+l=x.max(2); l=np.clip(l/np.percentile(l,99.7),0,1)**.8
 K=np.array([[0,8,5,4],[.25,92,30,14],[.5,196,84,28],[.75,240,146,58],[.92,255,206,128],[1,255,244,214]])
 a=Image.fromarray(np.stack([np.interp(l,K[:,0],K[:,i]) for i in(1,2,3)],2).astype('uint8'))
 yy,xx=np.mgrid[0:H,0:W]; v=1-.30*np.clip(1-yy/360,0,1)*np.clip(1.2-xx/W,0,1)-.55*np.clip((yy-430)/290,0,1)
