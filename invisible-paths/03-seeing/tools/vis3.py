@@ -100,7 +100,7 @@ def s_patch(u,S):
 # ---- a hundred and fifty sittings: small brush marks on paper
 def tally_t(S): return 1.2+(S['D']-5.5)*(np.arange(150)/150)**.62
 def s_tally(u,S):
-    T=tally_t(S); m=np.zeros((H,W),np.uint8); r=memo('tl',lambda:R(21).normal(size=(6,150)))
+    T=tally_t(S); m=np.zeros((H,W),np.uint8); r=memo('tally',lambda:R(21).normal(size=(6,150)))
     for i in range(150):
         a=min(1,max(0,(u-T[i])/.28))
         if a<=0: break

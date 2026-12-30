@@ -21,7 +21,7 @@ PLAN=[
  (("shadow",dict(n=1,water=1)),2,4.8),(("clip",dict(k="driveC")),1,0),(("patch",dict(t="mt",c=(.3,1.))),2,0),(("clip",dict(k="lakeA")),1,0),(("branch",{}),1,0),
  (("bench",dict(g=(0,.5))),2,0),(("path",dict(grow=1)),2,0)]),
 ("c07","What makes us blind",[
- (("clip",dict(k="rainD")),2,4.8),(("feed",dict(v=0)),1,0),(("snail",{}),1,0),(("aperture",dict(k="pondD")),1,0),(("feed",dict(v=1)),2,0),
+ (("clip",dict(k="rainD")),2,4.8),(("feed",dict(v=0)),1,0),(("snail",{}),1,0),(("aperture",dict(k="pondC")),1,0),(("feed",dict(v=1)),2,0),
  (("nine",dict(hi=6)),1,0),(("bench",dict(g=(.3,1))),1,0),(("floor",dict(drift=1)),1,0)]),
 ("c08","An exercise",[(("wide",{}),8,5.2),(("fog",{}),1,0),(("water",dict(env="moon",drops=[2.0])),2,0)]),
 ("c09","The window again",[
