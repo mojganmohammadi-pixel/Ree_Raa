@@ -1,0 +1,75 @@
+python3 score6.py c02
+python3 score6.py c04
+python3 score6.py c05
+python3 score6.py c06
+python3 score6.py c07
+python3 score6.py c08
+python3 score6.py c09
+python3 score6.py c10
+python3 film6.py part c02 0 419 parts/c02_00.mp4
+python3 film6.py part c02 419 839 parts/c02_01.mp4
+python3 film6.py part c02 839 1259 parts/c02_02.mp4
+python3 film6.py part c02 1259 1679 parts/c02_03.mp4
+python3 film6.py part c02 1679 2099 parts/c02_04.mp4
+python3 film6.py part c02 2099 2519 parts/c02_05.mp4
+python3 film6.py part c02 2519 2939 parts/c02_06.mp4
+python3 film6.py part c02 2939 3359 parts/c02_07.mp4
+python3 film6.py part c02 3359 3779 parts/c02_08.mp4
+python3 film6.py part c03 0 403 parts/c03_00.mp4
+python3 film6.py part c03 403 806 parts/c03_01.mp4
+python3 film6.py part c03 806 1209 parts/c03_02.mp4
+python3 film6.py part c03 1209 1612 parts/c03_03.mp4
+python3 film6.py part c03 1612 2015 parts/c03_04.mp4
+python3 film6.py part c03 2015 2418 parts/c03_05.mp4
+python3 film6.py part c03 2418 2821 parts/c03_06.mp4
+python3 film6.py part c03 2821 3224 parts/c03_07.mp4
+python3 film6.py part c03 3224 3627 parts/c03_08.mp4
+python3 film6.py part c03 3627 4030 parts/c03_09.mp4
+python3 film6.py part c04 0 442 parts/c04_00.mp4
+python3 film6.py part c04 442 885 parts/c04_01.mp4
+python3 film6.py part c04 885 1327 parts/c04_02.mp4
+python3 film6.py part c04 1327 1770 parts/c04_03.mp4
+python3 film6.py part c04 1770 2213 parts/c04_04.mp4
+python3 film6.py part c04 2213 2655 parts/c04_05.mp4
+python3 film6.py part c04 2655 3098 parts/c04_06.mp4
+python3 film6.py part c04 3098 3541 parts/c04_07.mp4
+python3 film6.py part c05 0 401 parts/c05_00.mp4
+python3 film6.py part c05 401 802 parts/c05_01.mp4
+python3 film6.py part c05 802 1203 parts/c05_02.mp4
+python3 film6.py part c05 1203 1605 parts/c05_03.mp4
+python3 film6.py part c05 1605 2006 parts/c05_04.mp4
+python3 film6.py part c05 2006 2407 parts/c05_05.mp4
+python3 film6.py part c05 2407 2808 parts/c05_06.mp4
+python3 film6.py part c05 2808 3210 parts/c05_07.mp4
+python3 film6.py part c06 0 407 parts/c06_00.mp4
+python3 film6.py part c06 407 814 parts/c06_01.mp4
+python3 film6.py part c06 814 1221 parts/c06_02.mp4
+python3 film6.py part c06 1221 1628 parts/c06_03.mp4
+python3 film6.py part c06 1628 2035 parts/c06_04.mp4
+python3 film6.py part c06 2035 2442 parts/c06_05.mp4
+python3 film6.py part c06 2442 2850 parts/c06_06.mp4
+python3 film6.py part c07 0 402 parts/c07_00.mp4
+python3 film6.py part c07 402 804 parts/c07_01.mp4
+python3 film6.py part c07 804 1206 parts/c07_02.mp4
+python3 film6.py part c07 1206 1608 parts/c07_03.mp4
+python3 film6.py part c07 1608 2010 parts/c07_04.mp4
+python3 film6.py part c07 2010 2412 parts/c07_05.mp4
+python3 film6.py part c07 2412 2814 parts/c07_06.mp4
+python3 film6.py part c08 0 403 parts/c08_00.mp4
+python3 film6.py part c08 403 807 parts/c08_01.mp4
+python3 film6.py part c08 807 1211 parts/c08_02.mp4
+python3 film6.py part c08 1211 1615 parts/c08_03.mp4
+python3 film6.py part c08 1615 2019 parts/c08_04.mp4
+python3 film6.py part c08 2019 2423 parts/c08_05.mp4
+python3 film6.py part c08 2423 2827 parts/c08_06.mp4
+python3 film6.py part c09 0 423 parts/c09_00.mp4
+python3 film6.py part c09 423 846 parts/c09_01.mp4
+python3 film6.py part c09 846 1270 parts/c09_02.mp4
+python3 film6.py part c09 1270 1693 parts/c09_03.mp4
+python3 film6.py part c09 1693 2117 parts/c09_04.mp4
+python3 film6.py part c10 0 409 parts/c10_00.mp4
+python3 film6.py part c10 409 819 parts/c10_01.mp4
+python3 film6.py part c10 819 1228 parts/c10_02.mp4
+python3 film6.py part c10 1228 1638 parts/c10_03.mp4
+python3 film6.py part c10 1638 2047 parts/c10_04.mp4
+python3 film6.py part c10 2047 2457 parts/c10_05.mp4
