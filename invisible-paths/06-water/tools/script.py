@@ -1,0 +1,15 @@
+SC=[
+("drop",[4.2,"It is night.","The rain has just stopped.",1.2,"In a narrow lane, water drips from the edge of a roof.","A drop falls on the stone. It trembles for a moment, and disappears into a small crack.",2.2]),
+("stream",[0.6,"A little further on, a stream crosses the street.","A tree is reflected in it. And with every small movement of the water, the tree changes.",2.2]),
+("river",[0.6,"Further still, a river passes through the land.",2.4]),
+("four",[0.4,"None of these waters has the same shape.","A drop. A stream. A river. The sea.","One substance, in four different states.",2.2]),
+("vessel",[0.6,"To exist, water does not depend on one fixed shape.","In a small vessel, it takes the shape of the vessel.",0.5,"In a narrow path, it finds its way between the stones.",0.5,"In an open space, it seems to have no end.",2.6]),
+("question",[0.6,"But if it can take any shape, does it have a nature of its own?","Does everything that changes its shape lose itself?",0.6,"Or can something last, precisely because it is not tied to one form?",2.0]),
+("title",[1.0,"After earth, water.",4.6]),
+("measure",[0.4,"In the first scroll, Musashi showed us the structure of the way. Its measures, its tools, its architecture.",0.5,"But life never stays faithful to the measures we set for it.",2.0]),
+("change",[0.4,"The situation changes. The other person changes. The body grows tired.","What worked yesterday may stand in our way today.",2.0]),
+("ink",[0.4,"In the water scroll, he writes about the mind, the body, the gaze, the hand, the foot.","As if strategy could not live only in the mind. It has to flow through the whole body.",2.2]),
+("states",[0.6,"But water, here, does not always mean softness.","Sometimes it is calm.",0.7,"Sometimes heavy.",0.7,"Sometimes quick.",0.7,"Sometimes silent.",0.7,"And sometimes, strong.",2.6]),
+("ask",[0.6,"So perhaps this is the question.","Instead of repeating one answer, how do we keep the ability to answer?",0.8,"How can we change, without losing ourselves?",2.2]),
+("welcome",[0.4,"Welcome to The Invisible Paths.",6.0]),
+]
