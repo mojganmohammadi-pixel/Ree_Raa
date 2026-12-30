@@ -1,0 +1,2 @@
+# phone copy of one chapter with the Persian line on the picture: hvfa.sh source chapter NN   (run inside epN)
+mkdir -p hvfa; ffmpeg -v error -y -threads 1 -i $1 -an -vf "scale=1280:720:flags=lanczos,hqdn3d=2.5:1.8:6:6,ass=/tmp/w/fa/ass/$3_$2.ass:fontsdir=/tmp/w/fa/fonts,format=yuv420p" -r 24 -c:v libx265 -preset veryfast -crf 28 -x265-params "log-level=error:pools=none:frame-threads=1:keyint=120:open-gop=0:vbv-maxrate=900:vbv-bufsize=3600" -tag:v hvc1 -video_track_timescale 12288 hvfa/$2.tmp.mp4 && mv hvfa/$2.tmp.mp4 hvfa/$2.mp4

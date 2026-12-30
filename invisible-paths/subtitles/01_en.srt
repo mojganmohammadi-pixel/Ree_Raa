@@ -1,0 +1,944 @@
+1
+00:00:03,000 --> 00:00:06,959
+It is early. The light has not yet decided to be day.
+
+2
+00:00:07,559 --> 00:00:09,837
+An old man is climbing a mountain.
+
+3
+00:00:10,537 --> 00:00:15,425
+He walks slowly. He knows this kind of path: stone, root, wet leaves.
+
+4
+00:00:15,445 --> 00:00:17,867
+He has walked most of his life.
+
+5
+00:00:19,600 --> 00:00:24,496
+Near the top there is a cave. He goes in. He bows. He sits down.
+
+6
+00:00:25,096 --> 00:00:28,225
+In front of him there is paper, a brush, and ink.
+
+7
+00:00:29,975 --> 00:00:33,329
+For almost fifty years, this man has held a sword.
+
+8
+00:00:33,349 --> 00:00:35,880
+Now he holds something much lighter.
+
+9
+00:00:36,150 --> 00:00:38,192
+And perhaps much more difficult.
+
+10
+00:00:38,792 --> 00:00:41,607
+Because a sword asks: who is in front of you?
+
+11
+00:00:42,407 --> 00:00:45,219
+And an empty page asks: who are you?
+
+12
+00:00:46,975 --> 00:00:53,094
+His name is Miyamoto Musashi. It is the year 1643, in the south of Japan.
+
+13
+00:00:53,114 --> 00:00:55,912
+He says he is sixty years old.
+
+14
+00:00:56,182 --> 00:00:58,712
+In less than two years he will be dead.
+
+15
+00:00:59,312 --> 00:01:01,866
+He is about to write a book on strategy.
+
+16
+00:01:02,136 --> 00:01:05,553
+But before he explains anything, before the first rule,
+
+17
+00:01:05,573 --> 00:01:09,460
+the first position, the first strike, he does something simple.
+
+18
+00:01:10,060 --> 00:01:11,311
+He looks back.
+
+19
+00:01:13,058 --> 00:01:16,287
+He asks how he became the person who is sitting there.
+
+20
+00:01:16,887 --> 00:01:20,216
+We often think that a path begins with the first step.
+
+21
+00:01:20,236 --> 00:01:22,021
+But maybe it begins later.
+
+22
+00:01:22,291 --> 00:01:26,881
+Maybe it begins on the day we turn around, and see that we have been walking.
+
+23
+00:01:28,642 --> 00:01:32,578
+In this season, we will follow one man, and one small book.
+
+24
+00:01:32,598 --> 00:01:34,364
+Not to become warriors.
+
+25
+00:01:34,634 --> 00:01:36,512
+We will not learn how to win.
+
+26
+00:01:37,112 --> 00:01:41,798
+We will ask what a person can learn by staying with one thing for a whole life.
+
+27
+00:01:43,558 --> 00:01:48,398
+There are paths we can see. A road. A profession. A name on a door.
+
+28
+00:01:50,142 --> 00:01:54,386
+And there are paths that nobody sees, not even the one who walks them.
+
+29
+00:01:55,586 --> 00:01:58,025
+Welcome to The Invisible Paths.
+
+30
+00:02:07,767 --> 00:02:10,464
+Before we go further, we should be careful.
+
+31
+00:02:11,064 --> 00:02:16,291
+Musashi is one of those people who have almost disappeared behind their own story.
+
+32
+00:02:18,058 --> 00:02:20,786
+There are novels about him. There are films.
+
+33
+00:02:20,806 --> 00:02:23,993
+There are prints in which he fights giant creatures.
+
+34
+00:02:24,263 --> 00:02:26,757
+There is the famous duel on an island,
+
+35
+00:02:26,777 --> 00:02:31,060
+where he is said to arrive late, with a wooden sword cut from an oar.
+
+36
+00:02:31,660 --> 00:02:36,017
+Much of this was written long after he died. Some of it may be true.
+
+37
+00:02:36,037 --> 00:02:38,107
+Some of it is only beautiful.
+
+38
+00:02:39,850 --> 00:02:45,503
+Even simple facts are uncertain. We do not know exactly when he was born.
+
+39
+00:02:45,523 --> 00:02:47,965
+It was probably around 1584.
+
+40
+00:02:48,235 --> 00:02:52,902
+We are not sure where. He himself says that he is a warrior from Harima.
+
+41
+00:02:52,922 --> 00:02:55,445
+Other traditions give another place.
+
+42
+00:02:56,045 --> 00:02:58,221
+So who is the real Musashi?
+
+43
+00:02:59,975 --> 00:03:04,278
+This is not only a problem for historians. It is a small mirror.
+
+44
+00:03:04,878 --> 00:03:08,818
+Think of your own life. There is the person your mother describes.
+
+45
+00:03:08,838 --> 00:03:11,258
+There is the person your friends know.
+
+46
+00:03:11,528 --> 00:03:13,763
+There is the one in the photographs.
+
+47
+00:03:13,783 --> 00:03:17,381
+There is the one in your documents, with a date and a number.
+
+48
+00:03:19,142 --> 00:03:23,733
+And there is the story that you tell yourself, at night, when you cannot sleep.
+
+49
+00:03:24,533 --> 00:03:26,204
+Which one of them is you?
+
+50
+00:03:27,933 --> 00:03:33,250
+We usually believe that others have a false picture of us, and that we have the true one.
+
+51
+00:03:33,520 --> 00:03:38,418
+But our own story was also written afterwards. We also remove some scenes.
+
+52
+00:03:38,438 --> 00:03:40,835
+We also make some battles bigger.
+
+53
+00:03:41,435 --> 00:03:45,574
+To know yourself does not mean to find the one correct legend.
+
+54
+00:03:46,274 --> 00:03:49,531
+Perhaps it begins when you notice that you have one.
+
+55
+00:03:56,392 --> 00:04:00,712
+In the opening of his book, Musashi tells his life in a few lines.
+
+56
+00:04:00,732 --> 00:04:03,626
+It is very short. He does not decorate it.
+
+57
+00:04:04,226 --> 00:04:07,943
+He says that he turned his heart to strategy when he was young.
+
+58
+00:04:09,683 --> 00:04:13,173
+He says that at thirteen he fought for the first time,
+
+59
+00:04:13,193 --> 00:04:16,351
+against a swordsman called Arima Kihei, and won.
+
+60
+00:04:16,951 --> 00:04:18,725
+At sixteen he won again.
+
+61
+00:04:18,745 --> 00:04:23,948
+At twenty-one he went to the capital, and met fighters who were known everywhere.
+
+62
+00:04:24,218 --> 00:04:25,214
+He won.
+
+63
+00:04:26,975 --> 00:04:33,190
+He says that he went from province to province, and fought more than sixty times, and never lost.
+
+64
+00:04:33,460 --> 00:04:39,528
+And all this, he says, was between the age of thirteen and the age of twenty-eight or twenty-nine.
+
+65
+00:04:40,128 --> 00:04:42,555
+We have only his word for much of this.
+
+66
+00:04:42,825 --> 00:04:47,794
+He was writing as an old man, about a boy who had been gone for a long time.
+
+67
+00:04:49,558 --> 00:04:51,502
+But let us stay with the picture.
+
+68
+00:04:52,102 --> 00:04:55,990
+A child of thirteen, standing in front of a grown man.
+
+69
+00:04:56,010 --> 00:04:59,006
+A real death is possible, on both sides.
+
+70
+00:04:59,276 --> 00:05:03,049
+We should not make this beautiful. Someone did not go home.
+
+71
+00:05:04,100 --> 00:05:07,355
+And then, victory. Then another. Then sixty.
+
+72
+00:05:07,955 --> 00:05:11,452
+What does a person learn about himself, when he always wins?
+
+73
+00:05:13,183 --> 00:05:18,026
+It seems that he should learn everything. He has been tested more than anyone.
+
+74
+00:05:18,296 --> 00:05:22,637
+The world has answered him sixty times, and each time it said yes.
+
+75
+00:05:23,337 --> 00:05:27,435
+But success has a strange quality. It closes the question.
+
+76
+00:05:29,183 --> 00:05:34,386
+When something goes wrong, we ask why. We lie awake. We look at every detail.
+
+77
+00:05:34,656 --> 00:05:38,558
+When something goes well, we say: of course. That is who I am.
+
+78
+00:05:39,158 --> 00:05:45,543
+A student who always has good marks may not know if she loves the subject, or only the marks.
+
+79
+00:05:47,308 --> 00:05:52,876
+A photographer whose pictures are admired may begin to repeat the admired picture.
+
+80
+00:05:53,476 --> 00:05:57,704
+A person who is always strong may not know what is under the strength.
+
+81
+00:05:58,404 --> 00:06:03,882
+Failure hurts, but it opens a door. Success is warm, and it can lock one.
+
+82
+00:06:05,642 --> 00:06:08,646
+This is our reading, not Musashi's sentence.
+
+83
+00:06:08,666 --> 00:06:11,873
+But something like this seems to happen to him.
+
+84
+00:06:12,143 --> 00:06:17,542
+Because the most important moment in his short story is not one of the sixty fights.
+
+85
+00:06:18,142 --> 00:06:20,545
+It is a moment when nothing happens.
+
+86
+00:06:27,592 --> 00:06:30,870
+He passes the age of thirty. And he looks back.
+
+87
+00:06:31,470 --> 00:06:33,635
+He looks at all those victories.
+
+88
+00:06:33,655 --> 00:06:37,279
+And he comes to a conclusion that few winners ever reach.
+
+89
+00:06:37,979 --> 00:06:42,710
+He says that he did not win because he had truly understood strategy.
+
+90
+00:06:44,475 --> 00:06:49,442
+Perhaps, he says, it was a natural gift. Perhaps it was the order of heaven.
+
+91
+00:06:49,712 --> 00:06:52,564
+Perhaps the others were simply not good enough.
+
+92
+00:06:53,564 --> 00:06:55,665
+Listen to how quiet this is.
+
+93
+00:06:57,433 --> 00:07:01,805
+Nobody had defeated him. No one had told him that he was wrong.
+
+94
+00:07:02,075 --> 00:07:06,713
+He could have lived for the rest of his life as the man of sixty victories.
+
+95
+00:07:06,733 --> 00:07:08,745
+The world had already agreed.
+
+96
+00:07:09,345 --> 00:07:11,375
+And he took it apart himself.
+
+97
+00:07:13,142 --> 00:07:16,986
+He separated two things that we almost always mix together:
+
+98
+00:07:17,006 --> 00:07:19,385
+the result, and the understanding.
+
+99
+00:07:19,985 --> 00:07:21,990
+It worked. That is one thing.
+
+100
+00:07:22,490 --> 00:07:25,135
+I know why it worked. That is another.
+
+101
+00:07:25,735 --> 00:07:27,890
+Between these two there is a gap.
+
+102
+00:07:28,160 --> 00:07:33,116
+Most of the time we do not see it, because the result is standing in front of it.
+
+103
+00:07:34,850 --> 00:07:38,865
+Have you ever done something well, and secretly known that it was luck?
+
+104
+00:07:39,465 --> 00:07:43,248
+Have you ever been praised for something, and felt a little cold,
+
+105
+00:07:43,268 --> 00:07:46,267
+because you did not know if you could do it again?
+
+106
+00:07:46,967 --> 00:07:51,881
+That cold feeling is not weakness. It may be the beginning of honesty.
+
+107
+00:07:53,642 --> 00:07:59,830
+To know yourself does not always mean discovering something hidden and wonderful inside.
+
+108
+00:08:00,100 --> 00:08:04,805
+Sometimes it means giving something back. Saying: this was not mine.
+
+109
+00:08:04,825 --> 00:08:07,315
+This was a gift. This was chance.
+
+110
+00:08:07,585 --> 00:08:09,291
+This was other people.
+
+111
+00:08:09,891 --> 00:08:11,933
+And then looking at what is left.
+
+112
+00:08:13,683 --> 00:08:15,294
+It may be very small.
+
+113
+00:08:15,994 --> 00:08:18,219
+But it is a place where you can stand.
+
+114
+00:08:24,675 --> 00:08:26,460
+What does he do after that?
+
+115
+00:08:27,060 --> 00:08:29,428
+Here the text becomes almost silent.
+
+116
+00:08:29,698 --> 00:08:34,639
+He says that he went on, morning and evening, searching for a deeper principle.
+
+117
+00:08:35,239 --> 00:08:39,079
+And that he came to the way of strategy when he was about fifty.
+
+118
+00:08:40,808 --> 00:08:45,286
+Read that again. At thirty he understood that he did not understand.
+
+119
+00:08:45,306 --> 00:08:47,493
+And then it took twenty years.
+
+120
+00:08:48,093 --> 00:08:52,180
+One sentence in a book. Seven thousand mornings in a life.
+
+121
+00:08:53,933 --> 00:08:57,767
+We do not like this part of the story. A film would skip it.
+
+122
+00:08:58,037 --> 00:09:02,865
+We would see a man with a sword, a little music, a few seasons passing,
+
+123
+00:09:02,885 --> 00:09:06,537
+and then the same man with grey hair, and wise eyes.
+
+124
+00:09:07,137 --> 00:09:11,535
+But the invisible path is exactly there, in the part that is cut.
+
+125
+00:09:13,267 --> 00:09:18,371
+Think of a pianist who can already play the piece, and begins again with one hand.
+
+126
+00:09:18,971 --> 00:09:25,129
+Think of someone who learns a new language at forty, and becomes a child again in every sentence.
+
+127
+00:09:26,892 --> 00:09:32,725
+Think of someone after a separation, or a loss, who is learning a thing that has no name:
+
+128
+00:09:32,745 --> 00:09:36,011
+how to be this new person, in the same kitchen.
+
+129
+00:09:36,811 --> 00:09:39,423
+From outside, nothing is happening.
+
+130
+00:09:40,023 --> 00:09:44,135
+Nobody congratulates you for the morning when you did not give up.
+
+131
+00:09:45,892 --> 00:09:49,619
+We live in a time that asks us to know ourselves quickly.
+
+132
+00:09:49,639 --> 00:09:52,375
+Answer ten questions, and see your type.
+
+133
+00:09:52,645 --> 00:09:57,237
+Find your passion. Write yourself in one line under your photograph.
+
+134
+00:09:57,837 --> 00:10:01,750
+Musashi's answer is slower. It is almost impolite.
+
+135
+00:10:02,650 --> 00:10:03,892
+Twenty years.
+
+136
+00:10:05,642 --> 00:10:07,415
+Not because he was slow.
+
+137
+00:10:07,685 --> 00:10:13,766
+Perhaps because the self is not an object that is waiting to be found, like a key under a stone.
+
+138
+00:10:14,366 --> 00:10:19,056
+Perhaps it is more like a path across a field. It was not there before.
+
+139
+00:10:19,326 --> 00:10:21,852
+It appears because someone keeps walking.
+
+140
+00:10:28,308 --> 00:10:31,662
+After fifty, Musashi says something surprising.
+
+141
+00:10:32,262 --> 00:10:37,710
+He says that since then he has passed his days without searching for any special way.
+
+142
+00:10:37,980 --> 00:10:42,935
+And that, with what strategy taught him, he practises many arts and skills.
+
+143
+00:10:43,205 --> 00:10:46,052
+In all of them, he says, he has no teacher.
+
+144
+00:10:46,652 --> 00:10:50,369
+This is a proud sentence. We can hear the old fighter in it.
+
+145
+00:10:50,389 --> 00:10:52,880
+But we should not read it too quickly.
+
+146
+00:10:54,642 --> 00:10:59,880
+We know that he painted. Some ink paintings that carry his name have survived.
+
+147
+00:11:00,150 --> 00:11:05,200
+In one of them, a small bird sits on a long, thin, dead branch. A shrike.
+
+148
+00:11:05,220 --> 00:11:07,082
+The branch is one line.
+
+149
+00:11:07,352 --> 00:11:09,630
+Almost the whole picture is empty.
+
+150
+00:11:10,230 --> 00:11:14,482
+Look at that line. It cannot be corrected. Ink does not allow it.
+
+151
+00:11:14,502 --> 00:11:17,150
+The hand either knows, or it does not.
+
+152
+00:11:18,892 --> 00:11:23,112
+To have no teacher does not have to mean: I owe nothing to anyone.
+
+153
+00:11:23,382 --> 00:11:27,479
+Everyone who holds a brush has received the brush from somebody.
+
+154
+00:11:28,079 --> 00:11:33,040
+It may mean that there is a moment when nobody else can take the next step for you.
+
+155
+00:11:34,808 --> 00:11:39,225
+A teacher can show you how to hold the camera. She cannot see for you.
+
+156
+00:11:39,825 --> 00:11:42,157
+A friend can listen for a whole night.
+
+157
+00:11:42,177 --> 00:11:44,636
+He cannot decide for you in the morning.
+
+158
+00:11:45,236 --> 00:11:49,029
+And a book, even this one, can only bring you to the door.
+
+159
+00:11:50,767 --> 00:11:58,029
+In the same opening, Musashi says that he will not borrow the old words of Buddhism or of Confucius,
+
+160
+00:11:58,049 --> 00:12:01,759
+or old stories of war, to explain what he means.
+
+161
+00:12:02,029 --> 00:12:04,403
+He wants to say it in his own words.
+
+162
+00:12:05,003 --> 00:12:07,754
+This, too, is a way of knowing yourself.
+
+163
+00:12:09,517 --> 00:12:12,942
+Try it once. Take something that you believe deeply.
+
+164
+00:12:13,212 --> 00:12:17,286
+And try to say it without any sentence that you have heard before.
+
+165
+00:12:18,286 --> 00:12:20,212
+There may be a long silence.
+
+166
+00:12:23,412 --> 00:12:26,805
+Stay in it for a moment. It is an honest silence.
+
+167
+00:12:26,825 --> 00:12:30,301
+It shows us where our own voice has not yet begun.
+
+168
+00:12:36,142 --> 00:12:42,007
+In the first scroll of the book, Musashi gives nine short rules to those who want to learn his way.
+
+169
+00:12:42,607 --> 00:12:47,857
+Most of them are plain. Do not have crooked thoughts. Train. Touch every art.
+
+170
+00:12:48,127 --> 00:12:51,021
+Pay attention, even to small things.
+
+171
+00:12:51,621 --> 00:12:53,396
+The seventh is different.
+
+172
+00:12:53,896 --> 00:12:56,639
+It says: perceive what the eye cannot see.
+
+173
+00:12:57,892 --> 00:13:01,680
+Our series takes its name from the neighbourhood of this sentence.
+
+174
+00:13:02,280 --> 00:13:05,303
+In a fight, it is probably a practical rule.
+
+175
+00:13:05,323 --> 00:13:08,671
+The intention of the other person is not visible.
+
+176
+00:13:08,941 --> 00:13:12,820
+Neither is a change in rhythm, before it becomes a movement.
+
+177
+00:13:13,090 --> 00:13:17,308
+Whoever sees only what has already appeared will always be late.
+
+178
+00:13:19,058 --> 00:13:23,741
+But let us turn the rule around for a moment, and point it at ourselves.
+
+179
+00:13:23,761 --> 00:13:25,690
+This is our step, not his.
+
+180
+00:13:26,290 --> 00:13:28,553
+What is it in me that I do not see?
+
+181
+00:13:29,153 --> 00:13:32,001
+There is a simple reason why this is hard.
+
+182
+00:13:32,021 --> 00:13:35,007
+The eye sees the whole room, but not itself.
+
+183
+00:13:35,607 --> 00:13:38,060
+I can see your habit in one evening.
+
+184
+00:13:38,080 --> 00:13:42,318
+I may live with my own for thirty years, and call it my character.
+
+185
+00:13:44,058 --> 00:13:48,299
+So we need detours. We need mirrors that are not made of glass.
+
+186
+00:13:48,899 --> 00:13:53,938
+The work we do is a mirror. It shows how we behave when it becomes boring.
+
+187
+00:13:55,683 --> 00:14:00,247
+Other people are mirrors. Not when they praise us. When they irritate us.
+
+188
+00:14:00,847 --> 00:14:03,564
+Tiredness is a mirror. So is waiting.
+
+189
+00:14:03,584 --> 00:14:07,912
+So is the way we close a door when we think that we are alone.
+
+190
+00:14:09,642 --> 00:14:12,595
+For Musashi, strategy was such a mirror.
+
+191
+00:14:12,865 --> 00:14:17,501
+He looked into it every day, for a whole life, and it did not flatter him.
+
+192
+00:14:18,101 --> 00:14:22,517
+Each of us may need one thing like that. It does not have to be great.
+
+193
+00:14:22,787 --> 00:14:27,365
+It may be a garden, a language, a camera, a child, a loaf of bread.
+
+194
+00:14:27,965 --> 00:14:32,772
+One thing that we stay with for long enough, so that it begins to tell us the truth.
+
+195
+00:14:38,842 --> 00:14:41,289
+Now we can return to our question.
+
+196
+00:14:41,789 --> 00:14:46,812
+How can I know myself, when the one who looks is also the one who is changing?
+
+197
+00:14:48,558 --> 00:14:52,112
+The boy of thirteen could not know the man of thirty.
+
+198
+00:14:52,382 --> 00:14:57,280
+The man of thirty looked back at the boy, and saw something the boy had never seen.
+
+199
+00:14:57,550 --> 00:15:00,862
+The man of sixty, in the cave, looked back at both.
+
+200
+00:15:01,562 --> 00:15:03,834
+Which of them was the real one?
+
+201
+00:15:05,600 --> 00:15:07,786
+Perhaps we ask the wrong way.
+
+202
+00:15:07,806 --> 00:15:13,099
+We ask as if there were a statue inside us, and time were only the dust on it.
+
+203
+00:15:13,699 --> 00:15:18,232
+But if you wait until you are finished to know yourself, you will never begin.
+
+204
+00:15:18,502 --> 00:15:23,817
+And if you decide too early who you are, you will spend your life defending a photograph.
+
+205
+00:15:25,558 --> 00:15:29,596
+Maybe there is a third way. To know yourself as you know a path.
+
+206
+00:15:29,616 --> 00:15:32,456
+Not all of it. You know where your foot is.
+
+207
+00:15:32,726 --> 00:15:35,144
+You know a little of what is behind you.
+
+208
+00:15:35,164 --> 00:15:38,078
+You see a few metres ahead, if the light is good.
+
+209
+00:15:38,878 --> 00:15:40,775
+And this is enough to walk.
+
+210
+00:15:42,517 --> 00:15:47,632
+A few days before he died, Musashi is said to have given his book to a student,
+
+211
+00:15:47,652 --> 00:15:50,855
+together with a page of twenty-one short lines.
+
+212
+00:15:51,125 --> 00:15:54,520
+It is called Dokkodo, the way of walking alone.
+
+213
+00:15:55,120 --> 00:15:57,872
+One of those lines says, in simple words:
+
+214
+00:15:57,892 --> 00:16:00,605
+about what I have done, I do not regret.
+
+215
+00:16:02,350 --> 00:16:06,107
+We can hear it as hardness. A man who does not look back.
+
+216
+00:16:06,707 --> 00:16:08,803
+But we know that he did look back.
+
+217
+00:16:08,823 --> 00:16:11,996
+The whole beginning of his book is a man looking back.
+
+218
+00:16:12,596 --> 00:16:14,679
+So perhaps it means something else.
+
+219
+00:16:14,949 --> 00:16:17,287
+To look at everything that you were:
+
+220
+00:16:17,307 --> 00:16:20,676
+the child, the winner, the one who did not understand.
+
+221
+00:16:20,946 --> 00:16:23,033
+And not to send any of them away.
+
+222
+00:16:29,267 --> 00:16:32,112
+The cave again. It is still dark outside.
+
+223
+00:16:32,712 --> 00:16:37,567
+Musashi writes that he took up his brush in the night, at the hour of the tiger.
+
+224
+00:16:37,837 --> 00:16:41,393
+For us, that is before dawn, about four in the morning.
+
+225
+00:16:43,142 --> 00:16:44,789
+The page is empty.
+
+226
+00:16:45,589 --> 00:16:49,151
+He has a whole life behind him, and he is a beginner.
+
+227
+00:16:49,951 --> 00:16:52,814
+The brush comes down. It touches the paper.
+
+228
+00:16:52,834 --> 00:16:55,600
+For a moment there is only a black point.
+
+229
+00:16:56,600 --> 00:16:59,158
+Not yet a word. Not yet a way.
+
+230
+00:16:59,758 --> 00:17:01,529
+But it is a beginning.
+
+231
+00:17:03,267 --> 00:17:06,380
+In the next episode, the point becomes a line.
+
+232
+00:17:06,400 --> 00:17:10,558
+And the line has to be drawn again tomorrow, and the day after.
+
+233
+00:17:10,828 --> 00:17:15,616
+We will speak about discipline, and about the quiet, stubborn beauty of practice.
+
+234
+00:17:17,350 --> 00:17:20,616
+Until then, one small question to take with you.
+
+235
+00:17:21,416 --> 00:17:25,817
+What have you been walking towards, all this time, without giving it a name?
+
+236
+00:17:28,517 --> 00:17:30,180
+The Invisible Paths.
+

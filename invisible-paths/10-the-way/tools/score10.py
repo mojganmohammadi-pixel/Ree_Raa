@@ -308,8 +308,8 @@ for s in SS:
     if k=='turncup': m=t0+vis10.capt(s,'turns the handle',D_*.45); hiss(m-.3,1.9,.16,.1,1500,5000); [drop(m+x,n,.05,.2) for x,n in((.1,'E6'),(1.8,'A6'))]
     if k=='copies': [(hiss(t0+1+(D_-3)*i/5+.2,1.4,.18,(i-2)*.25,900,4600)) for i in range(1,5)]
     if k=='ten':
-        T=[vis10.capt(s,w,i*4.) for i,(a,b,w,o) in enumerate(vis10.TEN)]
-        [bell(t0+max(.4,t-.4),.35,0,146.8 if i%2 else 196) for i,t in enumerate(T)]; drop(t0+T[5]+.2,'D5',.12);fire(t0+T[6]-.5,t0+T[7],.8);crackle(t0+T[6],t0+T[7],.4);wind(t0+T[7]-1,t0+T[8]+1,1.);[hiss(t0+T[1]+x,.7,.3,-.2+.2*x) for x in(.2,1.6)];cricket(t0+T[3],t0+T[4],.4)
+        T9=[vis10.capt(s,w,i*4.) for i,(a,b,w,o) in enumerate(vis10.TEN)]
+        [bell(t0+max(.4,t-.4),.35,0,146.8 if i%2 else 196) for i,t in enumerate(T9)]; drop(t0+T9[5]+.2,'D5',.12);fire(t0+T9[6]-.5,t0+T9[7],.8);crackle(t0+T9[6],t0+T9[7],.4);wind(t0+T9[7]-1,t0+T9[8]+1,1.);[hiss(t0+T9[1]+x,.7,.3,-.2+.2*x) for x in(.2,1.6)];cricket(t0+T9[3],t0+T9[4],.4)
 TH=['D4','A4','B4','E5','D5']      # the small theme of the series
 if cid=='c01':     # Down the Hill
     bow('D3',1,end,.18,8,8);bow('A3',6,end,.10);bow('F#4',t_('b'),end,.05);bow('D2',t_('c'),end,.20);motif(TH,3,1.5,.34);spare(['A4','D5','F#5','E5','B4'],'b','h',4.8,.27);cl(('D3',t_('c')+3,7),('F#3',t_('d')+2,6),('G3',t_('e')+2,6),('A3',t_('g')+2,6));e=X('h')['t0']+X('h')['cap'][-1][0];motif(TH,e+.3,1.4,.42);bell(e-.3,.6,0,146.8)
@@ -333,7 +333,7 @@ if cid=='c07':     # Copies: one line, passed on
     [f(n,q+2+j*dt+i*1.1,g,(j-1.5)*.3) for j,(f,g,sh_) in enumerate(((pluck,.30,0),(lambda n,t,g,p:cello(n[:-1]+str(int(n[-1])-1),t,t+1.5,g,p),.42,0),(lambda n,t,g,p:bell(t,g,p,hz(n)),.26,0),(piano,.30,0))) for i,n in enumerate(L_)]
     bed(['D2 A2 F3','Bb1 F2 D3','F2 C3 A3','C2 G2 E3 C4','D2 A2 F#3'],.55);spare(['A4','D5','C5','F4'],'c',None,5.6,.26);cl(('F3',t_('c')+3,8),('A3',t_('c')+17,7),('G3',t_('d')+4,8),('D3',t_('e')+3,8))
 if cid=='c08':     # Ten Doors
-    bow('D2',.5,end,.30,8,8);bow('A2',6,end,.17);s=X('a');T=[s['t0']+max(1.5,vis10.capt(s,w,i*4.)) for i,(a,b,w,o) in enumerate(vis10.TEN)];CC=('D3','A3','F#3','E3','G3','B3','A3','E3','F#3');[(piano(n,t+.3,.34,.2*(-1)**i),bow(CC[i],t,(T[i+1] if i<8 else s['t0']+s['D']),.13,2,3)) for i,(n,t) in enumerate(zip(('D4','A4','B4','E5','D5','F#5','E5','B4','A4'),T))];cl(('D3',t_('b')+4,8),('G3',t_('c')+3,7),('A3',t_('d')+3,7),('D3',t_('e')+3,7));bow('F#3',t_('b'),end,.10);spare(['D5','A4','F#5','E5'],'b',None,5.,.27);motif(TH,X('c')['t0']+3,1.5,.32)
+    bow('D2',.5,end,.30,8,8);bow('A2',6,end,.17);s=X('a');T9=[s['t0']+max(1.5,vis10.capt(s,w,i*4.)) for i,(a,b,w,o) in enumerate(vis10.TEN)];CC=('D3','A3','F#3','E3','G3','B3','A3','E3','F#3');[(piano(n,t+.3,.34,.2*(-1)**i),bow(CC[i],t,(T9[i+1] if i<8 else s['t0']+s['D']),.13,2,3)) for i,(n,t) in enumerate(zip(('D4','A4','B4','E5','D5','F#5','E5','B4','A4'),T9))];cl(('D3',t_('b')+4,8),('G3',t_('c')+3,7),('A3',t_('d')+3,7),('D3',t_('e')+3,7));bow('F#3',t_('b'),end,.10);spare(['D5','A4','F#5','E5'],'b',None,5.,.27);motif(TH,X('c')['t0']+3,1.5,.32)
 if cid=='c09':     # The Path: the full theme, and then only air
     bed(['D2 A2 F#3','G2 D3 B3','E2 B2 G3 D4','A2 E3 B3','D2 A2 F#3 E4'],.62,7);motif(TH,X('b')['t0']+2,1.6,.36);spare(['D5','A4','F#5','E5','B4'],'b','e',4.6,.29);cl(('D3',5,7),('F#3',t_('b')+10,8),('B3',t_('b')+24,8),('A3',t_('c')+4,8),('G3',t_('d')+3,8),('F#3',t_('d')+14,8),('D3',t_('e')+3,8));e=SS[-1]['t0']+SS[-1]['cap'][-1][0];motif(TH+['A4','D5'],e+.3,1.5,.44);bell(e-.3,.7,0,146.8);wind(e-4,T,.7)
 P=sosfilt(butter(1,2300,'low',fs=SR,output='sos'),P,axis=0);Q=sosfilt(butter(1,3000,'low',fs=SR,output='sos'),Q,axis=0)
