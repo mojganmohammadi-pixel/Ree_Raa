@@ -1,0 +1,1 @@
+ffmpeg -v error -y -threads 1 -i $1 -an -vf "scale=1280:720:flags=lanczos,hqdn3d=2.5:1.8:6:6,format=yuv420p" -r 24 -c:v libx265 -preset veryfast -crf ${3:-28} -x265-params "log-level=error:pools=none:frame-threads=1:keyint=120:open-gop=0:vbv-maxrate=900:vbv-bufsize=3600" -tag:v hvc1 -video_track_timescale 12288 hv/$2.tmp.mp4 && mv hv/$2.tmp.mp4 hv/$2.mp4
