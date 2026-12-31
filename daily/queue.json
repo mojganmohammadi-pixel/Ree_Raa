@@ -308,15 +308,16 @@
  },
  {
   "column": "right",
-  "dir": "minimal",
-  "file": "q03.mp4",
-  "cover": "shelf/q03.jpg",
-  "caption": "Where does a moment go?\n\nWhich moment is still in you?\n\n♪ original music for this film\n\n#silenceinframes #philosophy #memory #minimalism #slowcinema",
+  "dir": "rows",
+  "file": "one_glass.mp4",
+  "cover": "shelf/one_glass.jpg",
+  "caption": "One glass, the whole day\n\nI poured the whole day into one glass.\nThe sky, the rain, the unsaid words:\nI drank them slowly.\nAt the bottom of the glass\na little light was left.\n\nWhat would be in your glass tonight?\n\n#collageart #poetry #evening #visualpoetry #philosophy",
   "posted": false,
-  "series": "Questions",
+  "series": "collage",
   "planned_date": "2027-01-08",
   "set": null,
-  "row_idea": true
+  "row_idea": true,
+  "note": "Reeraa chose Jan 8 on a card (Dec 31)"
  },
  {
   "column": "middle",
@@ -1371,5 +1372,18 @@
   "note": "repeats Two Cups photo; do not schedule",
   "set": null,
   "planned_date_before": "needs-partner"
+ },
+ {
+  "column": "right",
+  "dir": "minimal",
+  "file": "q03.mp4",
+  "cover": "shelf/q03.jpg",
+  "caption": "Where does a moment go?\n\nWhich moment is still in you?\n\n♪ original music for this film\n\n#silenceinframes #philosophy #memory #minimalism #slowcinema",
+  "posted": false,
+  "series": "Questions",
+  "planned_date": "waits-for-matching-film",
+  "set": null,
+  "row_idea": true,
+  "planned_date_before": "2027-01-08"
  }
 ]
