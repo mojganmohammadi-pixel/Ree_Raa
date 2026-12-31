@@ -1,0 +1,2 @@
+# hd.sh source chapter NN: 1080p copy with the Persian line, for YouTube (run inside epN)
+mkdir -p hd; ffmpeg -v error -y -threads 1 -i $1 -an -vf "hqdn3d=1.5:1.2:4:4,ass=/tmp/w/fa/ass/$3_$2.ass:fontsdir=/tmp/w/fa/fonts,format=yuv420p" -r 24 -c:v libx265 -preset veryfast -crf 25 -x265-params "log-level=error:pools=none:frame-threads=1:keyint=120:open-gop=0:vbv-maxrate=1500:vbv-bufsize=6000" -tag:v hvc1 -video_track_timescale 12288 hd/$2.tmp.mp4 && mv hd/$2.tmp.mp4 hd/$2.mp4
