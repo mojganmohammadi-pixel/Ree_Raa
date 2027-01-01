@@ -146,10 +146,11 @@
    "Cassavetes",
    "independent cinema"
   ],
-  "uploaded": false,
-  "video_id": null,
+  "uploaded": true,
+  "video_id": "XogkEpa8jQA",
   "planned_date": "2027-01-01",
-  "n": 8
+  "n": 8,
+  "uploaded_at": "2027-01-01T08:13:00Z"
  },
  {
   "video_url": "https://raw.githubusercontent.com/mojganmohammadi-pixel/Ree_Raa/claude/project-thread-l6on6c/shorts/notes08_pulp_fiction.mp4",
