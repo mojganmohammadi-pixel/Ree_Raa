@@ -165,10 +165,11 @@
    "Pulp Fiction",
    "Tarantino"
   ],
-  "uploaded": false,
-  "video_id": null,
+  "uploaded": true,
+  "video_id": "R7HtX1RHYjo",
   "planned_date": "2027-01-02",
-  "n": 9
+  "n": 9,
+  "uploaded_at": "2027-01-02T08:13:00Z"
  },
  {
   "video_url": "https://raw.githubusercontent.com/mojganmohammadi-pixel/Ree_Raa/claude/project-thread-l6on6c/shorts/notes09_sautet.mp4",
